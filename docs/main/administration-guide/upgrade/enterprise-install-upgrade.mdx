@@ -1,0 +1,54 @@
+﻿---
+title: "Upgrade Team Edition to Enterprise Edition"
+---
+If you're evaluating Workspace using Team Edition, you'll need to upgrade to Workspace Enterprise Edition before you can start a trial or upload a license that enables Enterprise features. The open source Workspace Team Edition is functionally identical to the commercial Enterprise Edition, but there is no ability to start a trial or unlock paid features.
+
+## Upgrade to Enterprise Edition
+
+### Check your edition and version
+
+Open **Product menu \> About Workspace** to check your edition and version from the web or desktop interface.
+
+- **Workspace Entry** indicates you're using the licensed edition of Workspace without a paid license.
+- **Workspace Professional** indicates you're using the licensed edition of Workspace with a paid professional license.
+- **Workspace Enterprise** indicates you're using the licensed edition of Workspace with a paid enterprise license.
+- **Workspace Enterprise Advanced** indicates you're using the licensed edition of Workspace with a paid enterprise advanced license.
+- **Workspace Team Edition** indicates you're using the open source version and need to upgrade to a licensed edition before a license key can be applied.
+
+### Upgrade manually
+
+Replace the Workspace Team Edition binary with a Workspace Enterprise Edition binary by following this [upgrade procedure](/administration-guide/upgrade/upgrading-workspace-server).
+
+We recommend backing up Workspace prior to upgrading. The [migration guide](/administration-guide/onboard/migrating-to-workspace) documentation outlines the process required to back up and restore your database.
+
+## Troubleshooting
+
+### Permissions and limitations
+
+If the Workspace system user doesn't have permission to replace the binary, you'll need to change the file permissions manually.
+
+Changing the permissions in this way doesn't affect your Workspace deployment or impact any data. The permission change is done solely for the upgrade.
+
+To change the permissions using the command line on the Workspace server, you need access to the command line tool as *workspace* user:
+
+1.  Open the command line tool on the Workspace server and `cd` to the Workspace installation directory.
+2.  Run the following commands, replacing `<PathToBinaryFile>` with the appropriate path—typically `/opt/workspace/bin/workspace`—to change the ownership of the binary file to the *workspace* user and grant write access:
+
+> ``` sh
+> chown workspace <PathToBinaryFile>
+> chmod +w <PathToBinaryFile>
+> ```
+
+3.  Perform the manual upgrade using the [upgrade procedure](#upgrade-manually).
+4.  When the upgrade is complete, return to the command prompt on the Workspace server and run the following command to restore the file permissions, replacing `<OriginalFileOwner>` with the appropriate value:
+
+> ``` sh
+> chown <OriginalFileOwner> <PathToBinaryFile>
+> chmod -w <PathToBinaryFile>
+> ```
+
+### Workspace has reverted to Team Edition
+
+On a managed deployment, a subsequent upgrade may overwrite Enterprise Edition with the latest version of Team Edition.
+
+Follow the manual upgrade steps above to replace it with Enterprise Edition again. If you plan to use Workspace Enterprise Edition permanently, we recommend migrating your server to a self-hosted deployment.

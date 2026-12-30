@@ -1,0 +1,81 @@
+﻿// See LICENSE.txt for license information.
+
+package slashcommands
+
+import (
+	"strings"
+
+	"github.com/workspace/workspace/server/public/model"
+	"github.com/workspace/workspace/server/public/shared/i18n"
+	"github.com/workspace/workspace/server/public/shared/request"
+	"github.com/workspace/workspace/server/v8/channels/app"
+)
+
+type MuteProvider struct {
+}
+
+const (
+	CmdMute = "mute"
+)
+
+func init() {
+	app.RegisterCommandProvider(&MuteProvider{})
+}
+
+func (*MuteProvider) GetTrigger() string {
+	return CmdMute
+}
+
+func (*MuteProvider) GetCommand(a *app.App, T i18n.TranslateFunc) *model.Command {
+	return &model.Command{
+		Trigger:          CmdMute,
+		AutoComplete:     true,
+		AutoCompleteDesc: T("api.command_mute.desc"),
+		AutoCompleteHint: T("api.command_mute.hint"),
+		DisplayName:      T("api.command_mute.name"),
+	}
+}
+
+func (*MuteProvider) DoCommand(a *app.App, rctx request.CTX, args *model.CommandArgs, message string) *model.CommandResponse {
+	var channel *model.Channel
+	var noChannelErr *model.AppError
+
+	if channel, noChannelErr = a.GetChannel(rctx, args.ChannelId); noChannelErr != nil {
+		return &model.CommandResponse{Text: args.T("api.command_mute.no_channel.error"), ResponseType: model.CommandResponseTypeEphemeral}
+	}
+
+	channelName := ""
+	firstWord, _, _ := strings.Cut(message, " ")
+	// Overwrite channel with channel-handle if set
+	if strings.HasPrefix(message, "~") {
+		channelName = firstWord[1:]
+	} else {
+		channelName = firstWord
+	}
+
+	if channelName != "" && message != "" {
+		channel, _ = a.Srv().Store().Channel().GetByName(channel.TeamId, channelName, true)
+
+		if channel == nil {
+			return &model.CommandResponse{Text: args.T("api.command_mute.error", map[string]any{"Channel": channelName}), ResponseType: model.CommandResponseTypeEphemeral}
+		}
+	}
+
+	channelMember, err := a.ToggleMuteChannel(rctx, channel.Id, args.UserId)
+	if err != nil {
+		return &model.CommandResponse{Text: args.T("api.command_mute.error", map[string]any{"Channel": channelName}), ResponseType: model.CommandResponseTypeEphemeral}
+	}
+
+	// Direct and Group messages won't have a nice channel title, omit it
+	if channel.Type == model.ChannelTypeDirect || channel.Type == model.ChannelTypeGroup {
+		if channelMember.NotifyProps[model.MarkUnreadNotifyProp] == model.ChannelNotifyMention {
+			return &model.CommandResponse{Text: args.T("api.command_mute.success_mute_direct_msg"), ResponseType: model.CommandResponseTypeEphemeral}
+		}
+		return &model.CommandResponse{Text: args.T("api.command_mute.success_unmute_direct_msg"), ResponseType: model.CommandResponseTypeEphemeral}
+	}
+
+	if channelMember.NotifyProps[model.MarkUnreadNotifyProp] == model.ChannelNotifyMention {
+		return &model.CommandResponse{Text: args.T("api.command_mute.success_mute", map[string]any{"Channel": channel.DisplayName}), ResponseType: model.CommandResponseTypeEphemeral}
+	}
+	return &model.CommandResponse{Text: args.T("api.command_mute.success_unmute", map[string]any{"Channel": channel.DisplayName}), ResponseType: model.CommandResponseTypeEphemeral}
+}

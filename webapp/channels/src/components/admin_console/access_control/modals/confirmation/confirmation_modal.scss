@@ -1,0 +1,58 @@
+.PolicyConfirmationModal {
+    .modal-body {
+        .enforce-toggle {
+            margin-top: 20px;
+        }
+
+        .confirmation {
+            margin-top: 20px;
+            color: var(--center-channel-color);
+            font-weight: 600;
+        }
+    }
+
+    .modal-footer {
+        .btn-cancel {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 4px;
+            margin-right: 10px;
+            background: rgba(var(--center-channel-color-rgb), 0.08);
+            color: var(--center-channel-color);
+            font-size: 14px;
+            font-weight: 600;
+
+            &:hover {
+                background: rgba(var(--center-channel-color-rgb), 0.12);
+            }
+        }
+
+        .btn-apply {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 4px;
+            background: var(--error-text);
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+
+            &:hover {
+                background: linear-gradient(0deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.12)), var(--error-text);
+            }
+        }
+        
+        .btn-save {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 4px;
+            background: var(--button-bg);
+            color: var(--button-color);
+            font-size: 14px;
+            font-weight: 600;
+
+            &:hover {
+                background: linear-gradient(0deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.12)), var(--button-bg);
+            }
+        }
+    }
+}

@@ -1,0 +1,32 @@
+﻿{
+  "name": "e2e",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "lint": "eslint . && node --test 'eslint-rules/*.test.mjs'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@workspace/client": "11.9.0",
+    "@workspace/types": "11.9.0",
+    "@playwright/test": "1.66.0",
+    "@testcontainers/postgresql": "12.2.3",
+    "@types/node": "26.6.12",
+    "@typescript-eslint/parser": "8.76.0",
+    "eslint": "10.17.0",
+    "pg": "8.23.1",
+    "playwright": "1.66.0",
+    "testcontainers": "12.2.3",
+    "typescript": "6.0.3"
+  },
+  "overrides": {
+    "typescript": "$typescript"
+  }
+}

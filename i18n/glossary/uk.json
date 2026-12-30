@@ -1,0 +1,536 @@
+﻿{
+  "Workspace": {
+    "target": "Workspace"
+  },
+  "Enterprise Edition": {
+    "target": "Enterprise Edition",
+    "note": "Keep in English. Existing translations sometimes render it as 'Enterprise версія'; prefer the untranslated product name."
+  },
+  "Team Edition": {
+    "target": "Team Edition",
+    "note": "Keep in English. Existing translations sometimes use 'Командне видання'; prefer the untranslated product name per doNotTranslate."
+  },
+  "Workspace Cloud": {
+    "target": "Workspace Cloud"
+  },
+  "Workspace Entry": {
+    "target": "Workspace Entry"
+  },
+  "Workspace Professional": {
+    "target": "Workspace Professional"
+  },
+  "Workspace Enterprise": {
+    "target": "Workspace Enterprise"
+  },
+  "Workspace Enterprise Advanced": {
+    "target": "Workspace Enterprise Advanced"
+  },
+  "Channels": {
+    "target": "Channels",
+    "note": "Product name; do not confuse with the common noun 'channel' = 'канал'."
+  },
+  "Playbooks": {
+    "target": "Playbooks"
+  },
+  "Boards": {
+    "target": "Boards"
+  },
+  "Calls": {
+    "target": "Calls"
+  },
+  "Markdown": {
+    "target": "Markdown"
+  },
+  "OAuth": {
+    "target": "OAuth"
+  },
+  "SAML": {
+    "target": "SAML"
+  },
+  "LDAP": {
+    "target": "LDAP"
+  },
+  "SSO": {
+    "target": "SSO"
+  },
+  "MFA": {
+    "target": "MFA"
+  },
+  "OpenID Connect": {
+    "target": "OpenID Connect"
+  },
+  "Entra ID": {
+    "target": "Entra ID"
+  },
+  "GitLab": {
+    "target": "GitLab"
+  },
+  "Elasticsearch": {
+    "target": "Elasticsearch"
+  },
+  "Gossip": {
+    "target": "Gossip"
+  },
+  "Actiance XML": {
+    "target": "Actiance XML"
+  },
+  "Global Relay": {
+    "target": "Global Relay"
+  },
+  "System Console": {
+    "target": "системна консоль",
+    "note": "Feminine noun; capitalize as 'Системна консоль' when used as the named UI area. Consistent in existing translations."
+  },
+  "marketplace": {
+    "target": "магазин плагінів",
+    "note": "Existing translations consistently use 'Магазин плагінів' (lit. 'plugin store') rather than a transliteration like 'маркетплейс'."
+  },
+  "channel": {
+    "target": "канал",
+    "note": "Masculine. Genitive 'каналу', plural 'канали'."
+  },
+  "team": {
+    "target": "команда",
+    "note": "Feminine. Same word as 'command'; context disambiguates."
+  },
+  "post": {
+    "target": "допис",
+    "note": "Masculine. Majority rendering; existing strings occasionally use 'повідомлення' or 'публікація' — prefer 'допис' to keep the post/message distinction."
+  },
+  "thread": {
+    "target": "обговорення",
+    "note": "Neuter. Consistently used in existing translations (not 'потік' or 'гілка', though 'потік' appears in a few admin strings)."
+  },
+  "reply": {
+    "target": "відповідь",
+    "note": "Noun is feminine (plural 'відповіді'). Verb: 'відповісти' (perfective) for buttons."
+  },
+  "direct message": {
+    "target": "приватне повідомлення",
+    "note": "Majority rendering; 'особисте повідомлення' appears sporadically — use 'приватне повідомлення' everywhere. Note the same adjective is used for 'private channel' = 'приватний канал'."
+  },
+  "group message": {
+    "target": "групове повідомлення"
+  },
+  "mention": {
+    "target": "згадка",
+    "note": "Noun is feminine. Verb: 'згадати'; 'згадування' also appears for the act of mentioning."
+  },
+  "notification": {
+    "target": "сповіщення",
+    "note": "Neuter. Consistently 'сповіщення', not 'повідомлення' (reserved for 'message')."
+  },
+  "pin": {
+    "target": "закріпити",
+    "note": "'unpin' = 'відкріпити'; 'pinned messages' = 'закріплені повідомлення'."
+  },
+  "bookmark": {
+    "target": "закладка",
+    "note": "Noun is feminine. Verb: 'додати в закладки'."
+  },
+  "saved messages": {
+    "target": "збережені повідомлення",
+    "note": "'save' = 'зберегти', 'unsave' = 'скасувати збереження'."
+  },
+  "draft": {
+    "target": "чернетка",
+    "note": "Feminine. Plural 'чернетки'."
+  },
+  "scheduled post": {
+    "target": "запланований допис",
+    "note": "Existing strings mix 'запланований допис', 'заплановане повідомлення', and 'запланована публікація'; standardize on 'запланований допис'."
+  },
+  "emoji": {
+    "target": "емодзі",
+    "note": "Indeclinable neuter borrowing; same form in singular and plural."
+  },
+  "custom emoji": {
+    "target": "користувацький емодзі",
+    "note": "Existing translations use 'користувацькі емодзі' (plural); adjective agrees with indeclinable 'емодзі'."
+  },
+  "reaction": {
+    "target": "реакція",
+    "note": "Feminine. 'react' = 'відреагувати' / 'додати реакцію'."
+  },
+  "status": {
+    "target": "статус"
+  },
+  "custom status": {
+    "target": "користувацький статус",
+    "note": "Majority rendering; 'власний статус' also appears occasionally."
+  },
+  "do not disturb": {
+    "target": "Не турбувати"
+  },
+  "away": {
+    "target": "Не на місці",
+    "note": "Majority rendering for the status; 'Відсутній' appears in some strings — prefer 'Не на місці' (gender-neutral)."
+  },
+  "online": {
+    "target": "В мережі",
+    "note": "Majority rendering for the status; 'Онлайн' also appears — prefer 'В мережі'."
+  },
+  "offline": {
+    "target": "Не в мережі",
+    "note": "Majority rendering; 'Офлайн' appears occasionally."
+  },
+  "out of office": {
+    "target": "Поза офісом",
+    "note": "Majority rendering; 'Не в офісі' appears once in mobile."
+  },
+  "guest": {
+    "target": "гість",
+    "note": "Masculine. 'guest access' = 'гостьовий доступ', 'guest account' = 'гостьовий обліковий запис'."
+  },
+  "system admin": {
+    "target": "системний адміністратор"
+  },
+  "team admin": {
+    "target": "адміністратор команди"
+  },
+  "channel admin": {
+    "target": "адміністратор каналу"
+  },
+  "session": {
+    "target": "сесія",
+    "note": "Majority rendering; 'сеанс' also appears — prefer 'сесія'."
+  },
+  "sign in": {
+    "target": "увійти",
+    "note": "Existing translations are inconsistent: the standalone Log in button is often 'Авторизуватися', while sentences use forms of 'увійти'/'вхід'. Standardize on 'увійти' ('вхід' as noun); translate 'log in' and 'sign in' identically."
+  },
+  "sign out": {
+    "target": "вийти",
+    "note": "Consistent; noun form 'вихід'. Translate 'log out' and 'sign out' identically."
+  },
+  "archive": {
+    "target": "архівувати",
+    "note": "Perfective 'заархівувати' for one-shot actions; 'archived' = 'заархівовано' / 'архівний'."
+  },
+  "unarchive": {
+    "target": "розархівувати"
+  },
+  "mute": {
+    "target": "заглушити",
+    "note": "For channel notifications. Existing strings are inconsistent ('Не сповіщати', 'Вимкнути звук', 'Заглушити канал'); use 'заглушити' for channels and reserve 'вимкнути звук' for microphone muting in Calls."
+  },
+  "follow": {
+    "target": "стежити",
+    "note": "Existing strings mix 'Відстежувати', 'Слідкувати за' and 'стежити за'; standardize on 'стежити за' + instrumental."
+  },
+  "unfollow": {
+    "target": "припинити стежити",
+    "note": "Existing strings mix 'Не слідувати за' and 'Відписатися від'; use 'припинити стежити за' for consistency with 'follow' = 'стежити'."
+  },
+  "favorite": {
+    "target": "обране",
+    "note": "Sidebar category = 'Обране'. Verb: 'додати в обране'; 'unfavorite' = 'вилучити з обраного'."
+  },
+  "integration": {
+    "target": "інтеграція",
+    "note": "Feminine."
+  },
+  "slash command": {
+    "target": "швидка команда",
+    "note": "Majority rendering in existing translations; 'слеш-команда' appears occasionally. Note ambiguity with 'команда' = team."
+  },
+  "webhook": {
+    "target": "вебхук",
+    "note": "Masculine borrowing; majority spelling. 'веб-хук' (hyphenated) and untranslated 'Webhook' also appear — standardize on 'вебхук'."
+  },
+  "incoming webhook": {
+    "target": "вхідний вебхук"
+  },
+  "outgoing webhook": {
+    "target": "вихідний вебхук"
+  },
+  "trigger word": {
+    "target": "тригерне слово",
+    "note": "Existing strings split between 'тригерне слово' and 'ключове слово'; use 'тригерне слово' to keep it distinct from 'keyword' = 'ключове слово'. Avoid the misspelling 'триггерне' found in some strings."
+  },
+  "plugin": {
+    "target": "плагін",
+    "note": "Masculine. Consistent in existing translations."
+  },
+  "bot": {
+    "target": "бот",
+    "note": "'bot account' = 'обліковий запис бота'."
+  },
+  "role": {
+    "target": "роль",
+    "note": "Feminine."
+  },
+  "permission": {
+    "target": "дозвіл",
+    "note": "Masculine. Plural 'дозволи'. An operating system or browser permission (camera, microphone, screen sharing, notifications) takes the same word, as the desktop app permission dialogs do."
+  },
+  "scheme": {
+    "target": "схема",
+    "note": "'permission scheme' = 'схема дозволів'."
+  },
+  "license": {
+    "target": "ліцензія"
+  },
+  "seat": {
+    "target": "місце",
+    "note": "No existing translation found in repos; 'місце' (licensed seat) is the standard SaaS rendering. Use 'ліцензійне місце' where ambiguous."
+  },
+  "trial": {
+    "target": "пробний період",
+    "note": "Existing strings mix 'пробний період' and 'пробна версія'; prefer 'пробний період' for the time-limited trial."
+  },
+  "workspace": {
+    "target": "робочий простір"
+  },
+  "deactivate": {
+    "target": "деактивувати",
+    "note": "Consistent; 'deactivated' = 'деактивовано'."
+  },
+  "sidebar": {
+    "target": "бічна панель"
+  },
+  "unread": {
+    "target": "непрочитане",
+    "note": "Adjective; agrees in gender/number: 'непрочитані повідомлення', 'непрочитаний канал'."
+  },
+  "public channel": {
+    "target": "публічний канал",
+    "note": "Majority rendering; 'загальнодоступний канал' appears in some admin strings — prefer 'публічний канал'."
+  },
+  "private channel": {
+    "target": "приватний канал"
+  },
+  "shared channel": {
+    "target": "спільний канал"
+  },
+  "channel header": {
+    "target": "заголовок каналу"
+  },
+  "channel purpose": {
+    "target": "призначення каналу",
+    "note": "Majority rendering in webapp; mobile occasionally uses 'мета' or mistakenly 'заголовок' — always use 'призначення каналу'."
+  },
+  "system message": {
+    "target": "системне повідомлення"
+  },
+  "persistent notification": {
+    "target": "постійне сповіщення",
+    "note": "Consistent in existing translations ('постійні сповіщення')."
+  },
+  "message priority": {
+    "target": "пріоритет повідомлення"
+  },
+  "urgent": {
+    "target": "терміново",
+    "note": "As the priority label; adjectival form 'терміновий' when modifying a noun. All-caps label: 'ТЕРМІНОВО'."
+  },
+  "recap": {
+    "target": "підсумок",
+    "note": "No existing translation in repos; 'підсумок' aligns with 'meeting summary' = 'підсумок зустрічі' in Calls. Genitive 'підсумку'."
+  },
+  "agent": {
+    "target": "агент",
+    "note": "Existing mobile strings use 'Агент' capitalized when referring to the AI feature; plural 'агенти'."
+  },
+  "burn-on-read": {
+    "target": "що зникає після прочитання",
+    "note": "Existing mobile string: 'Повідомлення, що зникає після прочитання'. For the all-caps inline label use 'ЗНИКАЄ ПІСЛЯ ПРОЧИТАННЯ' (avoid mobile's incorrect 'ПРОЧИТАТИ')."
+  },
+  "magic link": {
+    "target": "магічне посилання",
+    "note": "Grounded in existing mobile string 'Скористайтесь магічним посиланням'."
+  },
+  "personal access token": {
+    "target": "персональний токен доступу",
+    "note": "Existing strings mix 'токен' and 'маркер' for token; standardize on 'токен'."
+  },
+  "announcement banner": {
+    "target": "банер оголошень",
+    "note": "Existing strings inconsistent ('банер оголошення', 'банер з оголошеннями', 'Загальносистемні сповіщення'); standardize on 'банер оголошень'."
+  },
+  "channel banner": {
+    "target": "банер каналу"
+  },
+  "user group": {
+    "target": "група користувачів"
+  },
+  "permalink": {
+    "target": "постійне посилання",
+    "note": "No established rendering in repos; 'постійне посилання' is the standard Ukrainian software term."
+  },
+  "profile": {
+    "target": "профіль",
+    "note": "Masculine. 'profile picture' = 'зображення профілю'."
+  },
+  "username": {
+    "target": "ім'я користувача",
+    "note": "Existing translations use 'Логін' for the standalone field label and 'ім'я користувача' in sentences; prefer 'ім'я користувача' for consistency."
+  },
+  "nickname": {
+    "target": "псевдонім"
+  },
+  "display name": {
+    "target": "відображуване ім'я",
+    "note": "Existing strings mix 'відображуване ім'я' and 'ім'я відображення'; prefer 'відображуване ім'я'. For channels/teams use 'відображувана назва'."
+  },
+  "collapsed reply threads": {
+    "target": "згорнуті відповіді в обговореннях",
+    "note": "Established rendering in mobile; keep as the feature name even though a more literal option would be 'згорнуті обговорення'."
+  },
+  "auto-translation": {
+    "target": "автоматичний переклад",
+    "note": "No existing rendering in repos; 'AUTO-TRANSLATED' label = 'ПЕРЕКЛАДЕНО АВТОМАТИЧНО'."
+  },
+  "data retention": {
+    "target": "зберігання даних",
+    "note": "'data retention policy' = 'політика зберігання даних' (consistent in existing translations)."
+  },
+  "compliance export": {
+    "target": "експорт відповідності"
+  },
+  "access control": {
+    "target": "контроль доступу",
+    "note": "'attribute-based access control' = 'контроль доступу на основі атрибутів'."
+  },
+  "attribute": {
+    "target": "атрибут",
+    "note": "Masculine."
+  },
+  "onboarding": {
+    "target": "адаптація",
+    "note": "Grounded in existing 'Увімкнути Адаптацію' / 'процес адаптації'."
+  },
+  "Town Square": {
+    "target": "Загальний канал",
+    "note": "Established default-channel name in server uk.json; keep consistent everywhere."
+  },
+  "Off-Topic": {
+    "target": "Офтопік",
+    "note": "Established default-channel name in server uk.json."
+  },
+  "health dashboard": {
+    "target": "Працездатність сайту",
+    "note": "Name of the System Console page; quote it as a name in running text: сторінка «Працездатність сайту». Consistent in existing translations."
+  },
+  "health finding": {
+    "target": "результат перевірки працездатності",
+    "note": "Shorten to 'результат перевірки' inside the page itself (e.g. 'Немає критичних результатів перевірки'). Consistent in existing translations."
+  },
+  "Agents plugin": {
+    "target": "плагін Agents",
+    "note": "Inflect 'плагін' only: 'плагіна Agents', 'у плагіні Agents'. Consistent in existing translations."
+  },
+  "Hosted Push Notification Service": {
+    "target": "Hosted Push Notification Service",
+    "note": "Service name; keep in English and undeclined. Put the head noun 'служба' in front and decline that: 'про службу Workspace Hosted Push Notification Service', 'служби Workspace Hosted Push Notification Service'. The acronym HPNS stays as is."
+  },
+  "Test Push Notification Service": {
+    "target": "Test Push Notification Service",
+    "note": "Service name; keep in English and undeclined, with a declined 'служба' in front, like Hosted Push Notification Service. The acronym TPNS stays as is."
+  },
+  "PushNotificationServer": {
+    "target": "PushNotificationServer"
+  },
+  "board": {
+    "target": "дошка",
+    "note": "Feminine. Genitive \"дошки\", plural \"дошки\", genitive plural \"дошок\". Grounded in server strings: \"канал дошки\", \"приватна дошка\", \"на всіх дошках\". The ordinary noun; the product name Boards stays in English."
+  },
+  "post attribute": {
+    "target": "атрибут допису",
+    "note": "Built from the glossary targets for attribute and post: decline \"атрибут\" only (\"атрибути допису\", \"атрибутів допису\"). Keep \"допис\", not \"повідомлення\", so it is not confused with the existing \"атрибути приватних повідомлень\". No precedent in the catalogs."
+  },
+  "holdings": {
+    "target": "власні значення",
+    "note": "No precedent. The catalogs speak of \"значення атрибутів\"; render holdings as the user's own values, \"власні значення\" (\"ваші власні значення\", \"збігаються з вашими власними значеннями\"), not a financial term such as \"активи\" or \"володіння\"."
+  },
+  "Manage Channel": {
+    "target": "Керування каналом",
+    "note": "Name of a policy action; render Title Case and sentence case the same way, capitalizing only the first word. Follows \"Керування закладками\", \"Керування атрибутами\". Not the verb phrase: \"Manage channel settings\" stays an ordinary \"Керувати налаштуваннями каналу\"."
+  },
+  "Channel Read Access": {
+    "target": "Доступ на читання каналу",
+    "note": "Name of a policy action; capitalize only the first word in every context. Follows \"доступ на читання та/або запис\" in existing strings; keep it parallel with \"Доступ на запис у канал\". Quote it as a name in running text: дія «Доступ на читання каналу»."
+  },
+  "Channel Write Access": {
+    "target": "Доступ на запис у канал",
+    "note": "Name of a policy action; capitalize only the first word in every context. Follows \"доступ на читання та/або запис\" in existing strings; keep it parallel with \"Доступ на читання каналу\". Not \"запис\" in the sense of a record or account (\"обліковий запис\")."
+  },
+  "Extended Support Release": {
+    "target": "випуск із розширеною підтримкою",
+    "note": "No precedent. \"Випуск\" follows existing \"наступному випуску\", \"примітки до випуску\"; \"розширений\" follows \"розширені дозволи\". Decline \"випуск\" only (\"випуску із розширеною підтримкою\"). The acronym ESR stays as is."
+  },
+  "release line": {
+    "target": "лінійка випусків",
+    "note": "No precedent. Feminine: genitive \"лінійки випусків\", e.g. \"підтримку цієї лінійки випусків завершено\". Uses \"випуск\" for release, as in Extended Support Release; the catalogs never use \"реліз\"."
+  },
+  "bounds": {
+    "target": "обмеження значень",
+    "note": "No precedent. \"Обмеження\" follows \"обмеженням за довжиною\" and \"групові обмеження\" for constraints; add \"значень\" to tell it from other restrictions. Decline \"обмеження\" only. A bounds rule is \"правило обмеження значень\"."
+  },
+  "mutability": {
+    "target": "змінюваність",
+    "note": "No precedent. Appears in server errors only; the System Console shows the setting as \"Changing the value\", translated with its own string. Feminine: genitive \"змінюваності\"."
+  },
+  "parent rule": {
+    "target": "батьківське правило",
+    "note": "Follows \"батьківська політика\" for parent policy and \"правило доступу\" for access rule. Neuter: genitive \"батьківського правила\"."
+  },
+  "app node": {
+    "target": "вузол застосунку",
+    "note": "Follows the server catalog's \"вузли застосунку\" in the health dashboard strings and \"вузол\" for a cluster node. Not \"додаток\", which the catalog uses for the mobile and desktop apps. Plural \"вузли застосунку\"; decline \"вузол\" only."
+  },
+  "Entry Edition": {
+    "target": "Entry Edition",
+    "note": "Keep in English, like Team Edition and Enterprise Edition. The catalog already keeps \"Entry\" in English in the product switcher."
+  },
+  "message options": {
+    "target": "параметри повідомлення",
+    "note": "Follows the catalog's \"Параметри …\" for menus named \"… options\" (\"Параметри пошуку\", \"Параметри каналу\"). Not \"Дії з повідомленнями\", which is Message actions, nor \"налаштування повідомлення\", which the post menu uses."
+  },
+  "Support Packet": {
+    "target": "пакет підтримки"
+  },
+  "revoke": {
+    "target": "відкликати",
+    "note": "Button 'Відкликати'. Not 'Відміна' (Cancel)."
+  },
+  "@channel": {
+    "target": "@channel"
+  },
+  "@all": {
+    "target": "@all"
+  },
+  "@here": {
+    "target": "@here"
+  },
+  "Microsoft Intune": {
+    "target": "Microsoft Intune"
+  },
+  "LaTeX": {
+    "target": "LaTeX"
+  },
+  "scoped session": {
+    "target": "сесія з обмеженою областю дії",
+    "note": "No catalog translates the strings that use the term yet (`app.session.create_scoped.*`, `app.session.revoke_scoped.app_error`). Built from the parts: \"сесія\", the glossary's session target, as in `app.session.save.app_error`, `app.session.remove.app_error`, `app.session.get.app_error` and `app.session.permanent_delete_sessions_by_user.app_error`; and \"область дії\" for scope, as in `model.access_policy.is_valid.scope.app_error`, `model.access_policy.is_valid.scope_id.app_error` and `model.access_policy.is_valid.scope_id_without_scope.app_error` (\"область\" alone in `app.role.send_updated_role_event.unknown_scope` and `app.team.access_policies.reconcile_scope.app_error`). Departs from \"сеанс\" in `api.context.session_expired.app_error`, `app.session.extend_session_expiry.app_error` and `app.session.get_lru_sessions.app_error`, which the glossary's session entry already overrules, and from the one-off \"сферу застосування\" in `app.import.import_scheme.scope_change.error`, \"обсяг\" in `app.import.validate_scheme_import_data.unknown_scheme.error` and \"діапазон\" in `model.authorize.is_valid.scope.app_error`. Decline \"сесія\" only: \"сесії з обмеженою областю дії\"."
+  },
+  "session scope": {
+    "target": "область дії сесії",
+    "note": "No catalog translates the strings that use the term yet (`model.session_scope.is_valid.*`). \"Область дії\" for scope as in `model.access_policy.is_valid.scope.app_error` and `model.access_policy.is_valid.scope_id.app_error`; \"сесії\" as in `app.session.save.existing.app_error` and `app.session.get.app_error`, matching the glossary's session target. Departs from \"сеанс\" in `api.context.session_expired.app_error` and `app.session.extend_session_expiry.app_error`, as the session entry does, and from \"обсяг\" in `app.import.validate_scheme_import_data.unknown_scheme.error`. Pairs with «сесія з обмеженою областю дії»."
+  },
+  "server classification level": {
+    "target": "рівень класифікації сервера",
+    "note": "\"Рівень класифікації\" as in `channel_settings.classification.level_label`, `channel_modal.classification.level_label`, `admin.classification_markings.levels.title` and `admin.classification_markings.global_banner.level.description`; \"сервера\" as in `about.serverVersion` and the glossary's server note (`admin.logs.title` has the minority \"серверу\"). The five keys whose English now says \"server classification level\" (`admin.classification_markings.error.global_banner_level_missing`, `admin.classification_markings.error.global_banner_no_level`, `admin.classification_markings.global_banner.enable.description`, `admin.classification_markings.global_banner.level.title`, `admin.classification_markings.global_banner.section_description`) still say \"глобальний рівень класифікації\" or \"глобальний банер\": their translations predate the rename from \"Global classification level\". Keep their \"рівень класифікації\", drop \"глобальний\". Decline \"рівень\" only."
+  },
+  "server level": {
+    "target": "рівень сервера",
+    "note": "No catalog translates the strings that use the term yet (`admin.global_attributes.applies_to.value_rules.hint.channel_limit`, `admin.global_attributes.applies_to.value_rules.limit_removed.title` and the other value_rules strings). The short form of «рівень класифікації сервера»: \"рівень\" as in `channel_settings.classification.level_label`, \"сервера\" as in `about.serverVersion`. Decline \"рівень\" only: \"вище за рівень сервера\"."
+  },
+  "exposure report": {
+    "target": "звіт про розкриття",
+    "note": "As in `data_spillage_report.exposure_report.button_text`, `data_spillage_report.row.exposure_report.label` and 5 more."
+  },
+  "Identity Provider": {
+    "target": "постачальник ідентифікаційної інформації",
+    "note": "As in `admin.saml.idpCertificateFileDesc`, `admin.saml.idpCertificateFileRemoveDesc` and 10 more. Departs from 'постачальник ідентифікаційних даних' in `admin.saml.idpMetadataUrlTitle`, `admin.saml.verifyAudienceDescription` and 6 more. Departs from 'постачальник ідентифікації' in `api.admin.saml.failure_parse_idp_certificate.app_error`, `api.admin.saml.invalid_idp_certificate_file.app_error` and 10 more: most of the System Console's SAML settings, where the admin configures it, say 'постачальник ідентифікаційної інформації', and the errors about it should name it the same way. Departs from 'постачальник облікових записів' in `ent.saml.do_login.empty_response.app_error`: an identity provider vouches for identities, it does not supply accounts."
+  }
+}

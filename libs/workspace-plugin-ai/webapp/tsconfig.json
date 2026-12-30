@@ -1,0 +1,44 @@
+﻿{
+  "compilerOptions": {
+    "target": "esnext",
+    "rootDir": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "src/*": ["./src/*"],
+      "@workspace/types/*": ["./node_modules/@workspace/types/lib/*"],
+      "@workspace/shared/*": ["./node_modules/@workspace/shared/dist/*"]
+    },
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "types": [
+      "jest",
+      "node"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "strictNullChecks": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "experimentalDecorators": true,
+    "jsx": "react-jsx"
+  },
+  "include": [
+    "src",
+    "tests"
+  ],
+  "exclude": [
+    "dist",
+    "node_modules",
+    "!node_modules/@types"
+  ]
+}

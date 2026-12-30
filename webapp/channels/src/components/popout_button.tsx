@@ -1,0 +1,49 @@
+﻿// See LICENSE.txt for license information.
+
+import classNames from 'classnames';
+import React from 'react';
+import {FormattedMessage, useIntl} from 'react-intl';
+
+import {DockWindowIcon} from '@workspace/compass-icons/components';
+import {Icon} from '@workspace/compass-ui/components/icon';
+import {IconButton} from '@workspace/compass-ui/components/icon-button';
+import {WithTooltip} from '@workspace/shared/components/tooltip';
+
+import {canPopout} from 'utils/popouts/popout_windows';
+
+type Props = {
+    onClick: React.MouseEventHandler<HTMLButtonElement>;
+    className?: string;
+    size?: React.ComponentProps<typeof IconButton>['size'];
+};
+
+export default function PopoutButton({
+    onClick,
+    className,
+    size = 'small',
+}: Props) {
+    const intl = useIntl();
+
+    if (!canPopout()) {
+        return null;
+    }
+
+    return (
+        <WithTooltip
+            title={
+                <FormattedMessage
+                    id='new_window_button.tooltip'
+                    defaultMessage='Open in new window'
+                />
+            }
+        >
+            <IconButton
+                size={size}
+                className={classNames('PopoutButton', className)}
+                icon={<Icon glyph={<DockWindowIcon/>}/>}
+                aria-label={intl.formatMessage({id: 'new_window_button.tooltip', defaultMessage: 'Open in new window'})}
+                onClick={onClick}
+            />
+        </WithTooltip>
+    );
+}

@@ -1,0 +1,9 @@
+﻿// See LICENSE.txt for license information.
+
+// Override the default GenericModal header margin-top when used as a channel selector.
+.app__body,
+.console__body {
+    .modal .channel-selector-modal .modal-header .GenericModal__header__text_container {
+        margin-top: 0;
+    }
+}

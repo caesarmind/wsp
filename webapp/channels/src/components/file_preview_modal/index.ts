@@ -1,0 +1,39 @@
+﻿// See LICENSE.txt for license information.
+
+import {connect} from 'react-redux';
+
+import type {Post} from '@workspace/types/posts';
+
+import {getConfig} from 'workspace-redux/selectors/entities/general';
+import {getPost} from 'workspace-redux/selectors/entities/posts';
+
+import {getIsMobileView} from 'selectors/views/browser';
+
+import {makeAsyncComponent} from 'components/async_load';
+
+import {canDownloadFiles} from 'utils/file_utils';
+
+import type {GlobalState} from 'types/store';
+
+import type {Props} from './file_preview_modal';
+
+const FilePreviewModal = makeAsyncComponent<Props>('FilePreviewModal', () => import('./file_preview_modal'));
+
+type OwnProps = {
+    post?: Post;
+    postId?: string;
+};
+
+function mapStateToProps(state: GlobalState, ownProps: OwnProps) {
+    const config = getConfig(state);
+
+    return {
+        canDownloadFiles: canDownloadFiles(config),
+        enablePublicLink: config.EnablePublicLink === 'true',
+        isMobileView: getIsMobileView(state),
+        pluginFilePreviewComponents: state.plugins.components.FilePreview,
+        post: ownProps.post || getPost(state, ownProps.postId || ''),
+    };
+}
+
+export default connect(mapStateToProps)(FilePreviewModal);

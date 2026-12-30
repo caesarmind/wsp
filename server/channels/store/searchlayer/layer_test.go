@@ -1,0 +1,47 @@
+﻿// See LICENSE.txt for license information.
+
+package searchlayer_test
+
+import (
+	"cmp"
+	"os"
+	"sync"
+	"testing"
+
+	"github.com/workspace/workspace/server/public/model"
+	"github.com/workspace/workspace/server/public/shared/mlog"
+	"github.com/workspace/workspace/server/v8/channels/store/searchlayer"
+	"github.com/workspace/workspace/server/v8/channels/store/sqlstore"
+	"github.com/workspace/workspace/server/v8/channels/store/storetest"
+	"github.com/workspace/workspace/server/v8/channels/testlib"
+	"github.com/workspace/workspace/server/v8/platform/services/searchengine"
+	"github.com/stretchr/testify/require"
+)
+
+// Test to verify race condition on UpdateConfig. The test must run with -race flag in order to verify
+// that there is no race. Ref: (#WS-30868)
+func TestUpdateConfigRace(t *testing.T) {
+	logger := mlog.CreateTestLogger(t)
+
+	driverName := cmp.Or(os.Getenv("WS_SQLSETTINGS_DRIVERNAME"), model.DatabaseDriverPostgres)
+	settings := storetest.MakeSqlSettings(driverName)
+	store, err := sqlstore.New(*settings, logger, nil, sqlstore.DisableMorphLogging())
+	require.NoError(t, err)
+
+	cfg := &model.Config{}
+	cfg.SetDefaults()
+	cfg.ClusterSettings.GossipPort = new(9999)
+	searchEngine := searchengine.NewBroker(cfg)
+	layer := searchlayer.NewSearchLayer(&testlib.TestStore{Store: store}, searchEngine, cfg)
+	var wg sync.WaitGroup
+
+	wg.Add(5)
+	for range 5 {
+		go func() {
+			defer wg.Done()
+			layer.UpdateConfig(cfg.Clone())
+		}()
+	}
+
+	wg.Wait()
+}

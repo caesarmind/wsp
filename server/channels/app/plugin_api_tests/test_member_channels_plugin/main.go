@@ -1,0 +1,39 @@
+﻿// See LICENSE.txt for license information.
+
+package main
+
+import (
+	"github.com/workspace/workspace/server/public/model"
+	"github.com/workspace/workspace/server/public/plugin"
+	"github.com/workspace/workspace/server/v8/channels/app/plugin_api_tests"
+)
+
+type MyPlugin struct {
+	plugin.WorkspacePlugin
+	configuration plugin_api_tests.BasicConfig
+}
+
+func (p *MyPlugin) OnConfigurationChange() error {
+	if err := p.API.LoadPluginConfiguration(&p.configuration); err != nil {
+		return err
+	}
+	return nil
+}
+
+func (p *MyPlugin) MessageWillBePosted(_ *plugin.Context, _ *model.Post) (*model.Post, string) {
+	channelMembers, err := p.API.GetChannelMembersForUser(p.configuration.BasicTeamID, p.configuration.BasicUserID, 0, 10)
+
+	if err != nil {
+		return nil, err.Error() + "failed to get channel members"
+	} else if len(channelMembers) != 3 {
+		return nil, "Invalid number of channel members"
+	} else if channelMembers[0].UserId != p.configuration.BasicUserID {
+		return nil, "Invalid user id returned"
+	}
+
+	return nil, "OK"
+}
+
+func main() {
+	plugin.ClientMain(&MyPlugin{})
+}

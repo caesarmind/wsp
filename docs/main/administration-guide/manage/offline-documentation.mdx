@@ -1,0 +1,18 @@
+﻿---
+title: "Offline Documentation"
+description: Read the product documentation bundled with Workspace releases without internet access.
+---
+
+<EditionAvailability tiers="professional,enterprise,enterprise-advanced" />
+<DeploymentAvailability modes="self-hosted" />
+
+From Workspace v12.1, packaged releases include an offline documentation bundle, which is useful in [air-gapped environments](/deployment-guide/air-gapped-operations) or whenever the public documentation site isn't reachable. You can read it in two ways:
+
+- **From the running server** at `/_documentation/`, for example `https://workspace.example.com/_documentation/`.
+- **From the command line** with [`workspace docs`](/administration-guide/manage/command-line-tools#workspace-docs), which serves the same bundle on localhost without requiring a running server, database, or configuration. This is useful for reading installation and troubleshooting documentation when the server is down.
+
+<Note>
+
+The `/_documentation/` route is not supported when `SiteURL` includes a subpath, such as `https://example.com/workspace`. Use the [command line option](/administration-guide/manage/command-line-tools#workspace-docs) instead.
+
+</Note>

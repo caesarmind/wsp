@@ -1,0 +1,19 @@
+﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
+// See LICENSE.txt for license information.
+
+//go:build maincoverage
+
+package main
+
+import (
+	"testing"
+)
+
+// TestRunMain can be used to track code coverage in integration tests.
+// To run this:
+// go test -coverpkg="<>" -ldflags '<>' -tags maincoverage -c ./cmd/workspace/
+// ./workspace.test -test.run="^TestRunMain$" -test.coverprofile=coverage.out
+// And then run your integration tests.
+func TestRunMain(t *testing.T) {
+	main()
+}

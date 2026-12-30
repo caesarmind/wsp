@@ -1,0 +1,68 @@
+﻿// See LICENSE.txt for license information.
+
+import {useCallback} from 'react';
+import {useSelector} from 'react-redux';
+
+import type {PropertyField} from '@workspace/types/properties';
+
+import {Permissions} from 'workspace-redux/constants';
+import {getChannel} from 'workspace-redux/selectors/entities/channels';
+import {haveIChannelPermission} from 'workspace-redux/selectors/entities/roles';
+import {getCurrentUserId, isCurrentUserSystemAdmin} from 'workspace-redux/selectors/entities/users';
+import {isPropertyFieldSourceManaged} from 'workspace-redux/utils/property_utils';
+
+import type {GlobalState} from 'types/store';
+
+/**
+ * Whether the current user may set an attribute's value on a channel. Mirrors the
+ * server's source-managed gate and permission_values tier rather than replacing
+ * them — the server stays authoritative; this only decides whether to offer an
+ * affordance that would fail.
+ *
+ * Who may write, not what: a field's locks and bounds depend on the value and
+ * the write, so callers ask allowedOptions for them.
+ */
+export default function useCanSetChannelAttributes(channelId: string) {
+    const channel = useSelector((state: GlobalState) => getChannel(state, channelId));
+    const isSystemAdmin = useSelector(isCurrentUserSystemAdmin);
+    const currentUserId = useSelector(getCurrentUserId);
+
+    const canManageChannelRoles = useSelector((state: GlobalState) => (
+        channel ? haveIChannelPermission(state, channel.team_id, channelId, Permissions.MANAGE_CHANNEL_ROLES) : false
+    ));
+
+    const canReadChannel = useSelector((state: GlobalState) => (
+        channel ? haveIChannelPermission(state, channel.team_id, channelId, Permissions.READ_CHANNEL) : false
+    ));
+
+    return useCallback((field: PropertyField): boolean => {
+        if (!channel) {
+            return false;
+        }
+
+        // The integration that owns these values writes them itself, so the server
+        // refuses every session write before permission_values is reached.
+        if (isPropertyFieldSourceManaged(field)) {
+            return false;
+        }
+
+        // Empty means the server applies its default, which for a channel is admin.
+        switch (field.permission_values ?? '') {
+        case 'none':
+            return false;
+        case 'sysadmin':
+            return isSystemAdmin;
+        case 'admin':
+        case '':
+            return isSystemAdmin || canManageChannelRoles;
+        case 'creator':
+            return isSystemAdmin || canManageChannelRoles || channel.creator_id === currentUserId;
+        case 'member':
+            return isSystemAdmin || canReadChannel;
+        case 'everyone':
+            return true;
+        default:
+            return false;
+        }
+    }, [channel, isSystemAdmin, currentUserId, canManageChannelRoles, canReadChannel]);
+}

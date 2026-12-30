@@ -1,0 +1,42 @@
+.EELicenseModal {
+    .modal-header {
+        background: none !important;
+
+        button.close {
+            span {
+                color: rgba(var(--center-channel-color-rgb), 0.72) !important;
+            }
+        }
+    }
+
+    .title {
+        margin: 10px 0;
+        color: var(--center-channel-color);
+        font-family: Metropolis;
+        font-size: 22px;
+        font-weight: 600;
+        line-height: 28px;
+    }
+
+    .enterprise-license-text {
+        max-height: 200px;
+        padding: 10px;
+        background: var(--center-channel-bg);
+        overflow-y: auto;
+        text-align: justify;
+    }
+
+    .content-footer {
+        display: flex;
+
+        button {
+            border-radius: 4px;
+            margin-top: 15px !important;
+            margin-left: auto;
+        }
+    }
+
+    .modal-footer {
+        border-top: none !important;
+    }
+}

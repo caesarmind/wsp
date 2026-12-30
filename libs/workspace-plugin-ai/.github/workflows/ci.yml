@@ -1,0 +1,284 @@
+﻿name: ci
+on:
+  push:
+    branches:
+      - master
+    tags:
+      - "v[0-9]+.[0-9]+.[0-9]+"
+  pull_request:
+
+permissions:
+  contents: write
+
+# Set the CI_RUNNER repository or organization variable to a larger runner label
+# for the heavier e2e path jobs. Other CI jobs intentionally stay on the
+# standard GitHub-hosted Ubuntu runner.
+jobs:
+  e2e-build-artifact:
+    timeout-minutes: 30
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: 24.11.0
+    - name: Build plugin bundle for e2e jobs
+      run: make dist
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: e2e-plugin-dist
+        path: ./dist/*.tar.gz
+        retention-days: 1
+
+  e2e:
+    needs: e2e-build-artifact
+    timeout-minutes: 60
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        shard:
+          - name: shard-1
+            group: e2e-shard-1
+          - name: shard-2
+            group: e2e-shard-2
+          - name: shard-3
+            group: e2e-shard-3
+          - name: shard-4
+            group: e2e-shard-4
+    name: e2e-${{ matrix.shard.name }}
+    env:
+      # Needs 11.11+ for plugin EvaluateAccessControl (workspace#37509).
+      WS_IMAGE: ${{ vars.WS_IMAGE || 'workspace/workspace-enterprise-edition:latest' }}
+    defaults:
+      run:
+        working-directory: ./e2e
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: 24.11.0
+    - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+      with:
+        name: e2e-plugin-dist
+        path: ./dist/
+    - name: Install dependencies
+      run: npm ci
+    - name: Install Playwright Browsers
+      run: npx playwright install --with-deps
+    - name: Validate CI test groups
+      run: node ./scripts/ci-test-groups.mjs validate
+    - name: Run Playwright tests for ${{ matrix.shard.name }}
+      shell: bash
+      run: |
+        SPEC_OUTPUT="$(node ./scripts/ci-test-groups.mjs list "${{ matrix.shard.group }}")"
+        [[ -n "${SPEC_OUTPUT}" ]]
+        mapfile -t SPEC_FILES <<<"${SPEC_OUTPUT}"
+        npx playwright test --project=chromium "${SPEC_FILES[@]}"
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      if: always()
+      with:
+        name: playwright-report-${{ matrix.shard.name }}
+        path: ./e2e/playwright-report/
+        retention-days: 30
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      if: always()
+      with:
+        name: server-logs-${{ matrix.shard.name }}
+        path: ./e2e/logs/server-logs.log
+        retention-days: 30
+
+  plugin-tests:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg15
+        env:
+          POSTGRES_USER: mmuser
+          POSTGRES_PASSWORD: mostest
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: 'go.mod'
+
+      - name: Run tests
+        env:
+          PG_ROOT_DSN: "postgres://mmuser:mostest@localhost:5432/postgres?sslmode=disable"
+          WS_SERVICESETTINGS_ENABLEDEVELOPER: true
+        run: |
+          make test
+
+  # Pull request evals run from pr-evals.yml; these master results are the
+  # baseline they are compared against.
+  evals:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    uses: ./.github/workflows/evals.yml
+    with:
+      runs: ${{ vars.EVAL_RUNS || '1' }}
+    secrets: inherit
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: 'go.mod'
+      - uses: workspace/actions/plugin-ci/lint@c0ada8b00f7327ed11632cd85cd1a682a9df5362 # main
+
+  verify-no-drift:
+    name: Verify webapp i18n, package-lock, and editor contract are in sync
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: '.nvmrc'
+      - name: Install webapp dependencies
+        run: cd webapp && npm ci
+      - name: Check webapp i18n catalog drift
+        run: make check-i18n
+      - name: Check package-lock.json drift
+        run: make check-locks
+      - name: Check editor contract against the pinned host snapshot
+        run: cd webapp && npm run check-editor-contract
+
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: workspace/actions/plugin-ci/setup@c0ada8b00f7327ed11632cd85cd1a682a9df5362 # main
+        with:
+          golangci-lint-version: "v1.54.2"
+      - uses: workspace/actions/plugin-ci/build@c0ada8b00f7327ed11632cd85cd1a682a9df5362 # main
+      - uses: workspace/actions/plugin-ci/build-fips@c7a06bc642f72fc227deb2cae3af03cff72c0f0d
+        with:
+          chainguard-identity: ${{ secrets.CHAINGUARD_IDENTITY }}
+      - name: build/upload-all
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: all-plugin-artifacts
+          path: |
+            dist/*.tar.gz
+            dist/release-notes.md
+            dist-fips/*.tar.gz
+          if-no-files-found: error
+          retention-days: 7
+
+  # The nested Go modules (loadtest/controller, build/releasenotes) are invisible
+  # to the root-module lint/build jobs above, so run their lint, tests, and go.mod
+  # drift checks in a dedicated job.
+  nested-modules:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: 'go.mod'
+      - run: make install-go-tools
+      - run: make nested-modules-build nested-modules-lint nested-modules-test nested-modules-mod-check
+
+  upload-s3-pr:
+    needs: [lint]
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: ci/get-short-sha
+        id: short-sha
+        run: echo "sha=$(echo ${{ github.event.pull_request.head.sha }} | cut -c1-7)" >> $GITHUB_OUTPUT
+
+      - name: Build plugin
+        run: make dist-ci
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@a03048d87541d1d9fcf2ecf528a4a65ba9bd7838
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+
+      - name: Upload dist to S3
+        run: |
+          aws s3 cp dist/workspace-ai-*.tar.gz s3://${{ secrets.AWS_S3_BUCKET }}/workspace-plugin-agents/workspace-plugin-agents-${{ steps.short-sha.outputs.sha }}.tar.gz
+
+  deploy:
+    needs: [lint, build, plugin-tests, e2e]
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Build plugin
+        run: make dist
+
+      - name: Update latest-master release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          PLUGIN_FILE=$(ls dist/*.tar.gz)
+          # Get the commit message and hash
+          COMMIT_MSG=$(git log -1 --pretty=%B)
+          COMMIT_HASH=$(git rev-parse --short HEAD)
+
+          # Delete the old release if it exists
+          gh release delete latest-master --yes || true
+
+          # Delete the old tag if it exists
+          git tag -d latest-master || true
+          git push origin :refs/tags/latest-master || true
+
+          # Create new tag and release
+          git tag latest-master
+          git push origin latest-master
+
+          gh release create latest-master \
+            --title "Latest Master Build" \
+            --notes "Latest build from master branch - ${COMMIT_HASH}" \
+            --prerelease \
+            $PLUGIN_FILE
+
+      - name: Deploy to Workspace instances
+        env:
+          WS_SERVERS_CONFIG: ${{ secrets.WS_SERVERS_CONFIG }}
+        run: |
+          PLUGIN_FILE=$(ls dist/*.tar.gz)
+          echo "Found plugin bundle: $PLUGIN_FILE"
+
+          echo "$WS_SERVERS_CONFIG" | jq -c '.[]' | while read -r server; do
+            url=$(echo "$server" | jq -r '.url')
+            token=$(echo "$server" | jq -r '.token')
+
+            echo "Deploying to $url"
+            curl -H "Authorization: Bearer $token" \
+                 -X POST \
+                 -F "plugin=@$PLUGIN_FILE" \
+                 -F "force=true" \
+                 "$url/api/v4/plugins"
+          done

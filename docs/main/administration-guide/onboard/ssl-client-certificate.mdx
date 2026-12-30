@@ -1,0 +1,145 @@
+﻿---
+title: "SSL client certificate setup"
+---
+<PlanAvailability slug="all-commercial" />
+
+Follow these steps to configure SSL client certificates for your browser and the Workspace desktop apps on Windows, macOS, and Linux.
+
+Before you begin, follow the [official guides to install Workspace](/deployment-guide/deployment-guide-index) on your system, including NGINX configuration as a proxy with SSL and HTTP/2, and a valid SSL certificate such as Let's Encrypt.
+
+For the purposes of this guide, the Workspace server domain name is `example.workspace.com`, and the user account is `mmuser` with email `mmuser@workspace.com` and password `mmuser-password`.
+
+<Important>
+
+\- Generating the client certificates in this section is optional if you have already generated them before. - We strongly recommend configuring an SSL certificate (or a self-signed certificate) for security, privacy, compliance, as well as to avoid browser limitations that can prevent Workspace product features from working that copy data using the user's local clipboard, including [sharing message links](/end-user-guide/collaborate/share-links#share-message-links) and [inviting people](/end-user-guide/collaborate/invite-people). - SSL client certificates are not yet supported on the Workspace mobile apps.
+
+</Important>
+
+## Set up mutual TLS authentication for the web app
+
+1.  Create a [certificate authority (CA) key](https://en.wikipedia.org/wiki/Certificate_authority) and a certificate for signing the client certificate. When establishing a TLS connection, the NGINX proxy server requests and validates a client certificate provided by the web app.
+
+``` sh
+openssl genrsa -des3 -out ca.workspace.key 4096
+```
+
+``` text
+pass phrase: capassword
+```
+
+``` sh
+openssl req -new -x509 -days 365 -key ca.workspace.key -out ca.workspace.crt
+```
+
+``` text
+Country Name: US
+State: Maryland
+Locality Name: Meade
+Organization Name: Workspace
+Organization Unit: Smarttotem
+Common Name: example.workspace.com
+Email Address: admin@workspace.com
+```
+
+2.  Create the client side key for `mmuser` with a passphrase, and the certificate signing request. Use at least 2048 bits. Current OpenSSL security levels, such as the default on Ubuntu 22.04, reject shorter RSA keys.
+
+``` sh
+openssl genrsa -des3 -out mmuser-workspace.key 2048
+```
+
+``` text
+passphrase: mmuser-passphrase
+```
+
+``` sh
+openssl req -new -key mmuser-workspace.key -out mmuser-workspace.csr
+```
+
+``` text
+Country Name: US
+State: Maryland
+Locality Name: Meade
+Organization Name: Workspace
+Organization Unit: Smarttotem
+Common Name: mmuser
+Email Address: mmuser@workspace.com
+
+Challenge password: mmuser-passphrase
+```
+
+3.  Sign the user's client certificate with the previously created CA certificate:
+
+``` sh
+openssl x509 -req -days 365 -in mmuser-workspace.csr -CA ca.workspace.crt -CAkey ca.workspace.key -set_serial 01 -out mmuser-workspace.crt
+```
+
+4.  Check the newly generated client certificate for `mmuser`:
+
+``` sh
+openssl x509 -in mmuser-workspace.crt -text -noout
+```
+
+5.  Open the NGINX site file (`/etc/nginx/sites-available/workspace` on Ubuntu and Debian, or `/etc/nginx/conf.d/workspace.conf` on RHEL/CentOS) and add the following lines, so that the NGINX proxy server requests and verifies the client certificate and passes a device identity to Workspace Server. The rest of the server configuration is the one in [Set up an NGINX proxy](/deployment-guide/server/setup-nginx-proxy).
+
+``` nginx
+server {
+    ...                                                               # listen, server_name and headers as in the NGINX guide
+    ssl_certificate /etc/ssl/workspace/fullchain.pem;                # your certificate and its chain
+    ssl_certificate_key /etc/ssl/workspace/privkey.pem;              # your private key
+    ssl_client_certificate /opt/workspace/config/ca.workspace.crt;  # CA that signs the client certificates
+    ssl_verify_client on;                                             # reject clients without a valid certificate
+
+    location ~ /api/v[0-9]+/websocket/?$ {
+        ...                                                           # upgrade, forwarded headers and timeouts as in the NGINX guide
+        # the client certificate and its subject
+        proxy_set_header X-SSL-Client-Cert $ssl_client_cert;
+        proxy_set_header X-SSL-Client-Cert-Subject-DN $ssl_client_s_dn;
+        # device ID: the certificate fingerprint
+        proxy_set_header X-Workspace-Session-Attribute-Device-Id $ssl_client_fingerprint;
+        proxy_pass http://backend;                                    # forward to Workspace
+    }
+
+    location / {
+        ...                                                           # forwarded headers, timeouts and limits as in the NGINX guide
+        # the client certificate and its subject
+        proxy_set_header X-SSL-Client-Cert $ssl_client_cert;
+        proxy_set_header X-SSL-Client-Cert-Subject-DN $ssl_client_s_dn;
+        # device ID: the certificate fingerprint
+        proxy_set_header X-Workspace-Session-Attribute-Device-Id $ssl_client_fingerprint;
+        proxy_pass http://backend;                                    # forward to Workspace
+    }
+}
+```
+
+Each location passes the client certificate and its subject to Workspace, plus the certificate fingerprint as the device ID. Workspace only uses the device ID when [`AccessControlSettings.TrustProxyDeviceIdentityHeader`](/administration-guide/manage/admin/session-attributes#trust-proxy-device-identity-header) is enabled. Read the warning on that page first.
+
+Set the same three headers in every other location that proxies to Workspace, such as the subpath location from the [NGINX FAQ](/deployment-guide/server/setup-nginx-proxy#why-am-i-seeing-the-error-too-many-redirects). A location without them forwards any value that a client sends.
+
+6.  Confirm the CA key for `mmuser` works by the following curl command to the proxy:
+
+``` sh
+curl -v -s -k --key mmuser-workspace.key --cert mmuser-workspace.crt:mmuser-passphrase https://example.workspace.com
+```
+
+You should see the Workspace login page. If you see:
+
+> - `No required SSL certificate was sent`, something went wrong. Review the above steps and try again.
+> - `Error reading X.509 key or certificate file: Decryption has failed.`, make sure the passphrase is included together with the certificate, because curl doesn't prompt for it separately.
+
+7.  Generate a PKCS12 file from the CA key and certificate, to install the certificate into your client machine for your browser to use:
+
+``` sh
+openssl pkcs12 -export -out mmuser-workspace.p12 -inkey mmuser-workspace.key -in mmuser-workspace.crt -certfile ca.workspace.crt
+```
+
+``` text
+Enter Export Password: mmuser-passphrase
+```
+
+8.  Repeat steps 2-7 above for other users as needed.
+9.  Import the generated `.p12` file in step 7 into your key chain. In the Chrome browser on macOS:
+
+> 1.  Go to **Settings \> Advanced \> Privacy and security \> Manage certificates**. This opens the Keychain Access app.
+> 2.  Go to **File \> Import Items** and select the `mmuser-workspace.p12` file.
+
+10. Go to `https://example.workspace.com`. You should see a popup for the client certificate request.

@@ -1,0 +1,52 @@
+﻿---
+title: "Pre-built integrations"
+---
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+Accelerate your operational and technical workflows by connecting Workspace with your mission-critical tools through pre-built integrations.
+
+## Workspace integrations
+
+Designed for teams that need reliability, auditability, and ownership of their collaboration stack, the following Workspace collaboration integrations keep your data all inside your secure Workspace ecosystem. Reduce tool sprawl, strengthen security, improve compliance posture, all with a seamless user experience.
+
+| Workspace Integration | How to Get It | What It Does |
+| --- | --- | --- |
+| [Workspace Channel Export](/administration-guide/comply/export-workspace-channel-data) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Exports channel history and data for compliance purposes. |
+| [Workspace Legal Hold](/administration-guide/comply/legal-hold) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** (Workspace v12.0 and later); [manual upload](/administration-guide/comply/legal-hold#install-the-plugin) on earlier releases | Keeps a copy of messages and files so they cannot be deleted for legal or compliance needs. |
+| [Workspace Metrics](/administration-guide/scale/collect-performance-metrics) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Shows numbers about system performance when people use Workspace. |
+| [Workspace User Survey](/administration-guide/configure/manage-user-surveys) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Collects feedback by asking questions directly in Workspace channels. |
+
+## Microsoft integrations
+
+If your organization relies on Microsoft tools, Workspace offers deep integrations with M365, Teams, Outlook, and Calendar to keep collaboration seamless and secure. These integrations allow you to enhance and extend Microsoft tools while maintaining Workspace as your central hub. By connecting Workspace with Microsoft apps, you reduce context switching, strengthen reliability through secure fallback options, and ensure your workflows stay efficient across both platforms.
+
+| Microsoft Integration | Where to Get It | What It Does |
+| --- | --- | --- |
+| [Workspace Embedded for M365, Teams, and Outlook](/integrations-guide/workspace-mission-collaboration-for-m365) | Manual Upload | Embed Workspace in Microsoft apps. Use Outlook and Teams together with Workspace for secure backup and extra features. |
+| [Microsoft Calendar](/integrations-guide/microsoft-calendar) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Sends your Microsoft Calendar reminders into Workspace so you don't miss events. |
+| [Microsoft Teams Meetings](/integrations-guide/microsoft-teams-meetings) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Lets you start or join Microsoft Teams meetings directly from Workspace. |
+| [Microsoft Teams Sync](/integrations-guide/microsoft-teams-sync) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Copies messages from Microsoft Teams into Workspace (one-way) to keep conversations in sync. |
+
+## Third-party integrations
+
+The following integrations bring key external tools (DevOps, ITSM, monitoring, and meetings) into Workspace, so teams can see updates, take action, and collaborate faster without leaving their secure chat environment.
+
+| Third-Party Integration | Where to Get It | What It Does |
+| --- | --- | --- |
+| [GitHub](/integrations-guide/github) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Shows GitHub updates, like new pull requests, commits, or issues, in Workspace channels. |
+| [GitLab](/integrations-guide/gitlab) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Sends GitLab activity (code pushes, merge requests, CI/CD pipeline updates) into Workspace channels. |
+| [Jira](/integrations-guide/jira) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Lets you see, create, and update Jira issues inside Workspace. |
+| [Pexip](https://workspace.com/marketplace/pexip-video-connect/) | [Workspace Marketplace](https://workspace.com/marketplace/) | Lets you start and join Pexip video meetings from Workspace. |
+| [Splunk](https://workspace.com/marketplace/splunk-2/) | [Workspace Marketplace](https://workspace.com/marketplace/) | Sends Splunk alerts and search results directly into Workspace channels. |
+| [Zoom](/integrations-guide/zoom) | <img src={useBaseUrl('/img/ui/products_E82F.svg')} alt="Product menu icon" className="theme-icon" /> &gt; **App Marketplace** | Lets you start and join Zoom meetings from inside Workspace. |
+
+## More on Marketplace
+
+More integrations are available on the [Workspace Marketplace](https://workspace.com/marketplace/). You can install these integrations directly from the Marketplace, by uploading them in the System Console, or by using the REST API.
+
+<Important>
+
+- Installed plugins are persisted to the configured file store and unpacked on server startup. It's imperative that your file store be accessible to the server immediately on startup. If using a shared filesystem, ensure the mount completes successfully before starting the server.
+- We strongly recommend testing integration updates in a staging environment before deploying to production, and regularly backing up integrations.
+
+</Important>

@@ -1,0 +1,131 @@
+﻿---
+title: "Migrate from GitLab Omnibus to standalone Workspace"
+---
+## Overview
+
+GitLab has announced the [deprecation of Workspace from the GitLab Omnibus package](https://docs.gitlab.com/update/deprecations/#workspace-bundled-with-linux-package) with GitLab 19.0. As part of this transition, GitLab will continue to support Workspace **up to version 10.11 ESR** within the Omnibus installation until the final removal date.
+
+To ensure continuity and long-term support, organizations using Workspace within GitLab Omnibus should plan to migrate to a **standalone Workspace installation**. This approach provides ongoing access to the latest Workspace releases, security updates, and enterprise capabilities independent of GitLab’s release cycle.
+
+Migrating to a standalone deployment also enables greater flexibility in managing infrastructure, upgrading PostgreSQL, and scaling Workspace independently to meet performance and compliance requirements.
+
+## Prerequisites
+
+Before you begin:
+
+- Administrative (root or sudo) access to the GitLab Omnibus server.
+- A new standalone **PostgreSQL** server prepared and accessible.
+- Sufficient disk space for the Workspace database dump.
+- A planned maintenance window, as Workspace downtime is required.
+- A current full backup of your Workspace instance, including database and file storage.
+
+## Migration Steps
+
+Follow the steps below to safely migrate from GitLab Omnibus to a standalone Workspace installation.
+
+<Note>
+
+The following procedure assumes your Workspace database name is `workspace_production` and your PostgreSQL user is `mmuser`. Adjust as needed for your environment.
+
+</Note>
+
+### Step 1: Create a Database Dump from GitLab Omnibus
+
+Use the GitLab Omnibus PostgreSQL tools to create a dump of the Workspace database. Run this command on the GitLab server:
+
+``` bash
+sudo gitlab-psql -- /opt/gitlab/embedded/bin/pg_dump -h /var/opt/gitlab/postgresql --no-owner workspace_production | gzip > workspace_dbdump_$(date --rfc-3339=date).sql.gz
+```
+
+This will create a compressed SQL dump file of your Workspace database.
+
+### Step 2: Prepare the New PostgreSQL Server
+
+Set up your new PostgreSQL server following the official [Workspace database preparation guidelines](/deployment-guide/server/prepare-database). This includes:
+
+- Installing the correct PostgreSQL version supported by your Workspace server.
+- Creating a new Workspace database and user with appropriate permissions.
+
+### Step 3: Transfer and Restore the Database Dump
+
+Transfer the database dump file to your new PostgreSQL server, then restore it:
+
+``` bash
+zcat /tmp/workspace_dbdump.sql.gz | psql -U mmuser -d workspace
+```
+
+Verify that the database restoration completes successfully without errors.
+
+### Step 4: Update Workspace Configuration
+
+On your standalone Workspace server, update the `config.json` file to point to the new PostgreSQL server. Locate the `SqlSettings.DataSource` parameter and update it as follows:
+
+``` json
+"SqlSettings": {
+    "DriverName": "postgres",
+    "DataSource": "postgres://mmuser:password@new-postgres-server:5432/workspace?sslmode=disable&connect_timeout=10"
+}
+```
+
+Ensure that credentials, hostnames, and connection settings match your new PostgreSQL configuration.
+
+### Step 5: Migrate the Workspace Application and Data
+
+To move Workspace application files from the GitLab server to a new standalone server:
+
+1.  **Install the same or newer version** of Workspace on the new server. See [Deploy the Workspace server](/deployment-guide/server/deploy-server#deployment-options).
+
+2.  **Copy your existing configuration and data** from the GitLab Omnibus instance:
+
+    ``` bash
+    # On the GitLab server
+    sudo cp /var/opt/gitlab/workspace/config/config.json /tmp/
+    sudo cp -r /var/opt/gitlab/workspace/data /tmp/workspace_data
+
+    # Transfer to new Workspace server
+    scp /tmp/config.json workspace@new-server:/opt/workspace/config/
+    scp -r /tmp/workspace_data workspace@new-server:/opt/workspace/data/
+    ```
+
+3.  Ensure permissions are correctly set on the new server:
+
+    ``` bash
+    sudo chown -R workspace:workspace /opt/workspace
+    ```
+
+### Step 6: Start Workspace
+
+Start the Workspace service on your new standalone installation:
+
+``` bash
+sudo systemctl start workspace
+```
+
+Workspace will now connect to your standalone PostgreSQL database.
+
+### Step 7: Verify the Migration
+
+After starting Workspace, perform the following checks:
+
+- Confirm that Workspace starts successfully with no database connection errors.
+- Review server logs for any startup or connection issues.
+- Log into Workspace and verify that all teams, channels, and users are present.
+- Post test messages and upload files to confirm functionality.
+- Validate user authentication and permissions.
+- Confirm that database queries are directed to the new PostgreSQL server.
+
+## Important Considerations
+
+- Always maintain a **full backup** of your Workspace database before migration.
+- Schedule a **maintenance window** to minimize user disruption.
+- Validate performance and monitoring configurations post-migration.
+- Ensure that your new PostgreSQL server follows Workspace’s security and tuning best practices.
+
+## Troubleshooting
+
+If you encounter errors during the migration:
+
+- Review PostgreSQL logs for permission or connection issues.
+- Verify that the Workspace PostgreSQL user has full access to the restored database.
+- Ensure that the `config.json` file contains the correct database connection string.
+- Restart the Workspace service and check `workspace.log` for detailed errors.

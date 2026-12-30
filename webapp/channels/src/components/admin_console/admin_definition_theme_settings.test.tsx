@@ -1,0 +1,161 @@
+﻿// See LICENSE.txt for license information.
+
+import type {AdminConfig, ClientLicense} from '@workspace/types/config';
+
+import AdminDefinition from './admin_definition';
+import SchemaAdminSettings, {getConfigFromState} from './schema_admin_settings';
+import type {AdminDefinitionSetting, AdminDefinitionSubSectionSchema, Check, ConsoleAccess} from './types';
+
+const customizationSchema = AdminDefinition.site.subsections.customization.schema as AdminDefinitionSubSectionSchema;
+
+const customizationSettings = 'sections' in customizationSchema && customizationSchema.sections ? customizationSchema.sections.flatMap((section) => section.settings) : [];
+
+const experimentalSchema = AdminDefinition.experimental.subsections.experimental_features.schema;
+const experimentalSettings = (experimentalSchema && 'settings' in experimentalSchema && experimentalSchema.settings) ? experimentalSchema.settings : [];
+
+const findSetting = (settings: AdminDefinitionSetting[], key: string) => settings.find((setting) => setting.key === key);
+
+// getStateFromConfig is a static hoisted through injectIntl, so it isn't visible on the exported type.
+const {getStateFromConfig} = SchemaAdminSettings as unknown as {
+    getStateFromConfig: (config: Partial<AdminConfig>, schema: AdminDefinitionSubSectionSchema) => Record<string, unknown>;
+};
+
+describe('AdminDefinition - graduated theme and onboarding settings', () => {
+    const graduatedKeys = [
+        'ThemeSettings.EnableThemeSelection',
+        'ThemeSettings.AllowCustomThemes',
+        'ThemeSettings.AllowedThemes',
+        'ThemeSettings.DefaultTheme',
+        'ServiceSettings.EnableTutorial',
+        'ServiceSettings.EnableOnboardingFlow',
+    ];
+
+    test.each(graduatedKeys)('%s is defined on Site Configuration > Customization', (key) => {
+        expect(findSetting(customizationSettings, key)).toBeDefined();
+    });
+
+    test.each(graduatedKeys)('%s is no longer defined under Experimental > Features', (key) => {
+        expect(findSetting(experimentalSettings, key)).toBeUndefined();
+    });
+
+    const boolGraduatedKeys = [
+        'ThemeSettings.EnableThemeSelection',
+        'ThemeSettings.AllowCustomThemes',
+        'ServiceSettings.EnableTutorial',
+        'ServiceSettings.EnableOnboardingFlow',
+    ];
+
+    test.each(boolGraduatedKeys)('%s is a bool control that round-trips its value through the admin console', (key) => {
+        const setting = findSetting(customizationSettings, key) as AdminDefinitionSetting;
+
+        expect(setting.type).toBe('bool');
+
+        const schema = {...customizationSchema, settings: [setting]} as AdminDefinitionSubSectionSchema;
+        const [section, field] = key.split('.') as [keyof AdminConfig, string];
+
+        const stateFalse = getStateFromConfig(
+            {[section]: {[field]: false}} as unknown as Partial<AdminConfig>,
+            schema,
+        );
+        expect(stateFalse[key]).toBe(false);
+
+        const stateTrue = getStateFromConfig(
+            {[section]: {[field]: true}} as unknown as Partial<AdminConfig>,
+            schema,
+        );
+        expect(stateTrue[key]).toBe(true);
+
+        // The value chosen in the console must be the value written back to config, not the base config value.
+        const config = getConfigFromState(
+            {[section]: {[field]: true}} as unknown as Partial<AdminConfig>,
+            stateFalse,
+            schema,
+            () => false,
+        );
+        expect((config[section] as Record<string, unknown>)[field]).toBe(false);
+    });
+
+    test('AllowedThemes round-trips through the admin console as a string array', () => {
+        const setting = findSetting(customizationSettings, 'ThemeSettings.AllowedThemes') as AdminDefinitionSetting;
+
+        expect(setting.type).toBe('custom');
+
+        const schema = {...customizationSchema, settings: [setting]} as AdminDefinitionSubSectionSchema;
+
+        const state = getStateFromConfig(
+            {ThemeSettings: {AllowedThemes: ['denim', 'onyx']}} as unknown as Partial<AdminConfig>,
+            schema,
+        );
+        expect(state['ThemeSettings.AllowedThemes']).toEqual(['denim', 'onyx']);
+
+        const config = getConfigFromState(
+            {ThemeSettings: {AllowedThemes: []}} as unknown as Partial<AdminConfig>,
+            state,
+            schema,
+            () => false,
+        );
+        expect(config.ThemeSettings?.AllowedThemes).toEqual(['denim', 'onyx']);
+    });
+});
+
+describe('AdminDefinition - default light and dark themes', () => {
+    const license = {IsLicensed: 'true', SkuShortName: 'enterprise'} as ClientLicense;
+    const consoleAccess: ConsoleAccess = {read: {}, write: {'site.customization': true}};
+    const check = (key: string, field: 'isHidden' | 'isDisabled', state: Record<string, unknown>, checkLicense = license) => {
+        const fn = findSetting(customizationSettings, key)?.[field] as Exclude<Check, boolean>;
+        return fn({}, state, checkLicense, true, consoleAccess);
+    };
+    const loadValue = (key: string, themeSettings: Record<string, unknown>) => {
+        const setting = findSetting(customizationSettings, key) as AdminDefinitionSetting;
+        const schema = {...customizationSchema, settings: [setting]} as AdminDefinitionSubSectionSchema;
+        return getStateFromConfig({ThemeSettings: themeSettings} as unknown as Partial<AdminConfig>, schema)[key];
+    };
+
+    test.each(['ThemeSettings.DefaultLightTheme', 'ThemeSettings.DefaultDarkTheme'])('%s keeps an unset value unset when the page is saved', (key) => {
+        const setting = findSetting(customizationSettings, key) as AdminDefinitionSetting;
+        const schema = {...customizationSchema, settings: [setting]} as AdminDefinitionSubSectionSchema;
+        const field = key.split('.')[1];
+        const base = {ThemeSettings: {DefaultTheme: 'quartz', [field]: ''}} as unknown as Partial<AdminConfig>;
+
+        const state = getStateFromConfig(base, schema);
+        expect(state[key]).toBe('');
+
+        const config = getConfigFromState(base, state, schema, () => false);
+        expect((config.ThemeSettings as unknown as Record<string, unknown>)[field]).toBe('');
+    });
+
+    test('Follow OS appearance by default round-trips through the admin console', () => {
+        expect(findSetting(customizationSettings, 'ThemeSettings.DefaultFollowOSAppearance')?.type).toBe('bool');
+        expect(loadValue('ThemeSettings.DefaultFollowOSAppearance', {DefaultFollowOSAppearance: false})).toBe(false);
+        expect(loadValue('ThemeSettings.DefaultFollowOSAppearance', {DefaultFollowOSAppearance: true})).toBe(true);
+    });
+
+    test.each([
+        ['following the OS', true, true, false],
+        ['not following the OS', true, false, false],
+        ['theme selection disabled', false, true, true],
+    ])('shows the theme fields when %s', (_, selection, follow, disabled) => {
+        const state = {'ThemeSettings.EnableThemeSelection': selection, 'ThemeSettings.DefaultFollowOSAppearance': follow};
+        for (const key of ['ThemeSettings.DefaultFollowOSAppearance', 'ThemeSettings.DefaultLightTheme', 'ThemeSettings.DefaultTheme']) {
+            expect(check(key, 'isHidden', state)).toBe(false);
+        }
+        expect(check('ThemeSettings.DefaultFollowOSAppearance', 'isDisabled', state)).toBe(disabled);
+        expect(check('ThemeSettings.DefaultLightTheme', 'isDisabled', state)).toBe(disabled);
+        expect(check('ThemeSettings.DefaultTheme', 'isDisabled', state)).toBe(false);
+    });
+
+    test('DefaultDarkTheme is saved with the page but edited only through the light and dark pickers', () => {
+        expect(check('ThemeSettings.DefaultDarkTheme', 'isHidden', {})).toBe(true);
+    });
+
+    test.each([
+        'ThemeSettings.DefaultFollowOSAppearance',
+        'ThemeSettings.DefaultTheme',
+        'ThemeSettings.DefaultLightTheme',
+    ])('%s is hidden without a qualifying license', (key) => {
+        const state = {'ThemeSettings.EnableThemeSelection': true};
+        expect(check(key, 'isHidden', state)).toBe(false);
+        expect(check(key, 'isHidden', state, {IsLicensed: 'false'} as ClientLicense)).toBe(true);
+        expect(check(key, 'isHidden', state, {IsLicensed: 'true', SkuShortName: 'starter'} as ClientLicense)).toBe(true);
+    });
+});

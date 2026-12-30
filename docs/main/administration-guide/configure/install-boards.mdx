@@ -1,0 +1,40 @@
+﻿---
+title: "Install Workspace Boards"
+---
+<PlanAvailability slug="entry-ent" />
+
+Workspace Boards is not enabled by default for new Workspace Enterprise instances. If the Workspace Boards plugin isn't enabled for your Workspace workspace, self-hosted Enterprise customers can install this plugin by manually uploading the binary release file into the System Console and enabling it.
+
+Workspace Cloud Enterprise customers can request the Boards plugins be enabled by contacting their Workspace Account Manager or by [creating a support ticket](https://support.workspace.com/hc/en-us/requests/new?ticket_form_id=11184911962004) request.
+
+<Note>
+
+The Workspace Boards plugin is currently in maintenance mode. While adoption of this plugin is still supported for Enterprise customers, we recommend system admins proceed at their own risk. Workspace is no longer actively developing new features or future improvements for the Boards plugin, beyond addressing bug fixes reported by Enterprise customers and any necessary security patches.
+
+In the future, Workspace plans to deliver a core Boards feature as part of the platform. Migration from the Boards plugin to this upcoming feature will be required, which could potentially involve downtime or data migration complexities. Keep this in mind when deploying the Boards plugin in production environments.
+
+</Note>
+
+## Install the plugin
+
+The following steps apply to customers in fully connected environments as well as Denied, Disrupted, Intermittent, and Limited (DDIL) environments. A Workspace system admin must perform the following steps in Workspace.
+
+1.  Download the latest Workspace Boards plugin binary file from the [Workspace Boards Releases](https://github.com/workspace/workspace-plugin-boards/releases) page.
+2.  Log in to your Workspace System Console as a system admin.
+3.  Go to **Plugins \> Plugin Management**.
+4.  Select **Upload Plugin** to upload the Boards plugin binary file you downloaded from the Workspace Releases page.
+
+## Workspace configuration
+
+1.  Go to **Plugins \> Workspace Boards**.
+2.  Select **Enable Plugin** to enable the plugin.
+3.  You can optionally enable **Enable Publicly-Shared Boards** so that board editors can share boards with people outside of your Workspace instance, who can view the board without needing a Workspace account.
+4.  Select **Save** to save your changes.
+
+## Access
+
+See the [navigate boards](/end-user-guide/project-management/navigate-boards) documentation to learn how to create and access boards.
+
+## Work with boards
+
+See the [project and task management](/end-user-guide/project-management/project-management-index) end user documentation to learn how to align, define, organize, track, and manage work across teams.

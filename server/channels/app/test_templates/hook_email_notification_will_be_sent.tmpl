@@ -1,0 +1,18 @@
+﻿package main
+
+import (
+	"github.com/workspace/workspace/server/public/model"
+	"github.com/workspace/workspace/server/public/plugin"
+)
+
+type MyPlugin struct {
+    plugin.WorkspacePlugin
+}
+
+func (p *MyPlugin) EmailNotificationWillBeSent(emailNotification *model.EmailNotification) (*model.EmailNotificationContent, string) {
+    %s
+}
+
+func main() {
+    plugin.ClientMain(&MyPlugin{})
+}

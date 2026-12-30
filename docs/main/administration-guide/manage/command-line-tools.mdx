@@ -1,0 +1,427 @@
+﻿---
+title: "Command line tools"
+---
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+<PlanAvailability slug="all-commercial" />
+
+In self-managed deployments, a `workspace` command is available for configuring the system from the directory where the Workspace server is installed. For an overview of the Workspace command line interface (CLI), [read this article](https://medium.com/@santosjs/plugging-in-to-the-workspace-cli-8cdcef2bd1f6) from Santos.
+
+<Important>
+
+From Workspace v6.0, the majority of these CLI commands have been replaced with equivalents available using the [wsctl command line tool](/administration-guide/manage/wsctl-command-line-tool). However, [workspace import](/administration-guide/manage/command-line-tools#workspace-import) commands, [workspace export](/administration-guide/manage/command-line-tools#workspace-export) commands, and related subcommands, remain available and fully supported from Workspace v6.0.
+
+</Important>
+
+These `workspace` commands include the following functionality:
+
+**Compliance Export**
+
+- Export data
+- Schedule an export job
+
+**Database**
+
+- Initialize the database, execute migrations, and load custom defaults
+- Migrate the database schema for unapplied migrations
+- Reset the database to its initial state
+- Return the most recently applied version number
+- Roll back database migrations
+
+**Documentation**
+
+- Serve the offline documentation bundle locally when the server is not running
+
+**Server Operations**
+
+- Start the Workspace job server
+- Run the Workspace server
+- Display Workspace version information
+
+## Use the CLI
+
+<Tabs>
+<TabItem value="via-workspace" label="Via Workspace">
+
+To run the CLI commands, you must be in the Workspace root directory. On a default installation of Workspace, the root directory is `/opt/workspace`. If you followed our standard [installation process](/deployment-guide/deployment-guide-index), you must run the commands as the user `workspace`. The name of the executable is `workspace`, and it can be found in the `/opt/workspace/bin` directory.
+
+For example, to get the Workspace version on a default installation of Workspace:
+
+``` sh
+cd /opt/workspace/
+sudo -u workspace bin/workspace version
+```
+
+<Note>
+
+- Ensure you run the Workspace binary as the `workspace` user. Running it as `root` user (for example) may cause complications with permissions as the binary initiates plugins and accesses various files when running CLI commands. Running the server as `root` may result in ownership of the plugins and files to be overwritten as well as other potential permissions errors.
+
+- When running CLI commands on a Workspace installation that has the configuration stored in the database, you might need to pass the database connection string as:
+
+  ``` sh
+  bin/workspace --config="postgres://mmuser:mostest_password@localhost:5432/workspace_test?sslmode=disable\u0026connect_timeout=10"
+  ```
+
+</Note>
+
+</TabItem>
+<TabItem value="via-gitlab-omnibus" label="Via GitLab Omnibus">
+
+On GitLab Omnibus, you must be in the following directory when you run CLI commands: `/opt/gitlab/embedded/service/workspace`. Also, you must run the commands as the user *workspace* and specify the location of the configuration file. The executable is `/opt/gitlab/embedded/bin/workspace`.
+
+For example, to get the Workspace version on GitLab Omnibus:
+
+``` sh
+cd /opt/gitlab/embedded/service/workspace
+sudo /opt/gitlab/embedded/bin/chpst -e /opt/gitlab/etc/workspace/env -P -U workspace:workspace -u workspace:workspace /opt/gitlab/embedded/bin/workspace version
+```
+
+<Note>
+
+The example commands on this documentation page are for a default installation of Workspace. You must modify the commands so that they work on GitLab Omnibus.
+
+</Note>
+
+</TabItem>
+<TabItem value="via-docker-install" label="Via Docker Install">
+
+On Docker install, the `/workspace/bin` directory was added to `PATH`, so you can use the CLI directly with the `docker exec` command. Note that the container name may be `workspacedocker_app_1` if you installed Workspace with `docker-compose.yml`.
+
+For example, to get the Workspace version on a Docker Install:
+
+``` sh
+docker exec -it <your-workspace-container-name> workspace version
+```
+
+</TabItem>
+<TabItem value="via-docker-preview" label="Via Docker Preview">
+
+The Docker Install tab details and command references below also apply to the [Workspace docker preview image](https://github.com/workspace/workspace-docker-preview).
+
+</TabItem>
+</Tabs>
+
+
+<Note>
+
+\- The CLI is run in a single node which bypasses the mechanisms that a [High Availability environment](/deployment-guide/server/high-availability-cluster-based-deployment) uses to perform actions across all nodes in the cluster. As a result, when running [CLI commands](/administration-guide/manage/command-line-tools) in a High Availability environment, tasks that change configuration settings require a server restart. - Parameters in CLI commands are order-specific. - If special characters (`!`, `|`, `(`, `)`, `\`, `'`, or `"`) are used, the entire argument needs to be surrounded by single quotes, or the individual characters need to be escaped out.
+
+</Note>
+
+## workspace CLI commands
+
+Description  
+Commands for configuring and managing your Workspace instance and users.
+
+Options  
+``` text
+-c, --config {string}           Configuration file to use. (default "config.json")
+--disableconfigwatch {boolean}  When true, the config.json file will not be reloaded automatically when another process changes it (default "false")
+```
+
+Child Commands  
+- [workspace db](#workspace-db) - Database commands
+- [workspace docs](#workspace-docs) - Serve the offline product documentation
+- [workspace export](#workspace-export) - Compliance export commands
+- [workspace help](#workspace-help) - Generate full documentation for the CLI
+- [workspace import](#workspace-import) - Legacy import command
+- [workspace jobserver](#workspace-jobserver) - Start the Workspace job server
+- [workspace server](#workspace-server) - Run the Workspace server
+- [workspace version](#workspace-version) - Display version information
+
+## workspace db
+
+Description  
+Commands related to the database
+
+Child Commands  
+- [workspace db downgrade](#workspace-db-downgrade) - Roll back database migrations. Requires either an update plan to roll back to, or comma-separated version numbers to be rolled back.
+- [workspace db init](#workspace-db-init) - Initialize the database, execute migrations, and load custom defaults
+- [workspace db migrate](/administration-guide/manage/command-line-tools#workspace-db-migrate) - Migrate the database schema for unapplied migrations
+- [workspace db reset](#workspace-db-reset) - Reset the database to its initial state
+- [workspace db version](#workspace-db-version) - Return the most recently applied version number
+
+Options  
+``` text
+-h, --help   help for db
+-c, --config string   Configuration file to use
+```
+
+### workspace db downgrade
+
+Description  
+Rolls back database migrations. Requires either an update plan to roll back to, or comma-separated version numbers to be rolled back.
+
+Format  
+``` sh
+workspace db downgrade
+```
+
+Example  
+``` sh
+workspace db downgrade 99,100,101
+```
+
+Options  
+``` text
+--<plan-file> string      Runs the rollback migrations defined in the plan file.
+```
+
+### workspace db init
+
+Description  
+Initializes the database for a given data source name (DSN), executes migrations, and loads custom defaults when specified.
+
+Format  
+``` sh
+workspace db init
+```
+
+Examples  
+Use the `config` flag to pass the DSN:
+
+``` sh
+workspace db init --config postgres://localhost/workspace
+```
+
+Run this command to use the `WS_CONFIG` environment variable:
+
+``` sh
+WS_CONFIG=postgres://localhost/workspace workspace db init
+```
+
+Run this command to set a custom defaults file to be loaded into the database:
+
+``` sh
+WS_CUSTOM_DEFAULTS_PATH=custom.json WS_CONFIG=postgres://localhost/workspace workspace db init
+```
+
+### workspace db migrate
+
+Description  
+Migrates the database schema if there are any unapplied migrations.
+
+Child Commands  
+- [workspace db downgrade](#workspace-db-downgrade) - Roll back database migrations.
+
+Format  
+``` sh
+workspace db migrate
+```
+
+Example  
+``` sh
+workspace db migrate
+```
+
+Options  
+``` text
+--auto-recover bool     If the migration plan receives an error during migrations, this command will try to rollback migrations already applied within the plan. Not recommended without reviewing migration plan by combining --save-plan and --dry-run options.
+--save-plan bool        Saves the plan for the migration into the file store so that it can be used for reviewing the plan or for downgrading.
+--dry-run bool          Does not apply the migrations, but it validates how the migration would run based on the given conditions.
+```
+
+### workspace db reset
+
+Description  
+Resets the database to its initial state. Doesn't start the application server. Only starts the store layer and truncates the tables, excluding the `migrations` table.
+
+Format  
+``` sh
+workspace db reset
+```
+
+Example  
+``` sh
+bin/workspace db reset
+```
+
+### workspace db version
+
+Description  
+Returns the most recently applied version number.
+
+Format  
+``` sh
+workspace db version
+```
+
+------------------------------------------------------------------------------------------------------------------------
+
+<PlanAvailability slug="pro-plus" />
+
+## workspace docs
+
+From Workspace v12.1, you can serve the offline documentation bundle on localhost without a running server, database, or configuration. See [Offline documentation](/administration-guide/manage/offline-documentation) for details on the bundle and the `/_documentation/` server route.
+
+Description  
+Serve the offline product documentation over HTTP on localhost. Requires no config, database, or app layer.
+
+Format  
+``` sh
+workspace docs [flags]
+```
+
+Example  
+``` sh
+bin/workspace docs
+bin/workspace docs --port 9000
+bin/workspace docs --dir /path/to/docs/site/build
+```
+
+Options  
+``` text
+--port int    Local TCP port to listen on (default 8066)
+--dir string  Serve this bundle directory instead of the one packaged with the release
+```
+
+The command prints the URL and runs until interrupted with Ctrl-C. Without `--dir`, it locates the bundle from the `client/` directory next to the binary. If the release was packaged without the documentation bundle, the command exits with an error.
+
+------------------------------------------------------------------------------------------------------------------------
+
+<PlanAvailability slug="ent-plus" />
+
+## workspace export
+
+Description  
+Commands for exporting data for compliance and for merging multiple Workspace instances.
+
+Child Commands  
+- [workspace export actiance](#workspace-export-actiance) - Deprecated from Workspace v10.5 in favor of [workspace export schedule](#workspace-export-schedule).
+- [workspace export csv](#workspace-export-csv) - Deprecated from Workspace v10.5.
+- [workspace export global-relay-zip](#workspace-export-global-relay-zip) - Deprecated from Workspace v10.5.
+- [workspace export schedule](#workspace-export-schedule) - Schedule a compliance export job.
+- [workspace export bulk](#workspace-export-bulk) - Export data to a file compatible with the Workspace [bulk import format](/administration-guide/onboard/bulk-loading-data). Deprecated in favor of [wsctl export commands](/administration-guide/manage/wsctl-command-line-tool#wsctl-export).
+
+### workspace export actiance
+
+From Workspace v10.5, this command has been deprecated. It will be added to the wsctl command line tool in a future version. Until then, please use [workspace export schedule](#workspace-export-schedule).
+
+### workspace export csv
+
+From Workspace v10.5, this command has been deprecated. It will be added to the wsctl command line tool in a future version.
+
+### workspace export global-relay-zip
+
+From Workspace v10.5, this command has been deprecated. It will be added to the wsctl command line tool in a future version.
+
+### workspace export schedule
+
+Description  
+Schedule an export job in a format suitable for importing into a third-party archive system.
+
+Format  
+``` sh
+workspace export schedule
+```
+
+Example  
+``` sh
+bin/workspace export schedule --exportFrom=1513102632
+```
+
+Options  
+``` text
+--exportFrom string     Unix timestamp (seconds since epoch, UTC) to export data from.
+--timeoutSeconds string Set how long the export should run for before timing out.
+```
+
+### workspace export bulk
+
+From Workspace v6.0, this command has been deprecated in favor of [wsctl export commands](/administration-guide/manage/wsctl-command-line-tool#wsctl-export) as the supported way to export data out of Workspace.
+
+------------------------------------------------------------------------------------------------------------------------
+
+## workspace help
+
+Description  
+Generate full documentation in Markdown format for the Workspace command line tools.
+
+Format  
+``` sh
+workspace help {outputdir}
+```
+
+<div id="command-line-tools-workspace-jobserver">
+
+------------------------------------------------------------------------------------------------------------------------
+
+</div>
+
+## workspace import
+
+Description  
+Import data into Workspace.
+
+Child Command  
+- [workspace import bulk](#workspace-import-bulk) - Import a Workspace bulk import file. Deprecated in favor of [wsctl import commands](/administration-guide/manage/wsctl-command-line-tool#wsctl-import).
+
+### workspace import bulk
+
+From Workspace v6.0, this command has been deprecated in favor of [wsctl import commands](/administration-guide/manage/wsctl-command-line-tool#wsctl-import) as the supported way to import data into Workspace.
+
+------------------------------------------------------------------------------------------------------------------------
+
+## workspace jobserver
+
+Description  
+Start the Workspace job server.
+
+Format  
+``` sh
+workspace jobserver [flags]
+```
+
+Options  
+- `--health-address string`: Address to listen on for HTTP health probe requests (for example, `:8068`). Must use a different port from the metrics listener (default `:8067`). Serves `GET /livez` only. Disabled when empty (default `""`).
+- `--nojobs`: Do not run jobs on this jobserver.
+- `--noschedule`: Do not schedule jobs from this jobserver.
+
+Example  
+``` sh
+bin/workspace jobserver
+bin/workspace jobserver --health-address :8068
+```
+
+------------------------------------------------------------------------------------------------------------------------
+
+## workspace server
+
+Description  
+Runs the Workspace server.
+
+Format  
+``` sh
+workspace server
+```
+
+------------------------------------------------------------------------------------------------------------------------
+
+## workspace version
+
+<Note>
+
+From Workspace v6.5, this CLI command no longer interacts with the database. The [workspace db migrate](/administration-guide/manage/command-line-tools#workspace-db-migrate) CLI command has been introduced to trigger schema migrations.
+
+</Note>
+
+Desription  
+Displays Workspace version information.
+
+Format  
+``` sh
+workspace version
+```
+
+------------------------------------------------------------------------------------------------------------------------
+
+## Troubleshooting
+
+### Executing a command hangs and doesn't complete
+
+If you have Bleve search indexing enabled, temporarily disable it in **System Console \> Experimental \> Bleve** and run the command again. You can also optionally use the new [wsctl Command Line Tool](/administration-guide/manage/wsctl-command-line-tool).
+
+Bleve does not support multiple processes opening and manipulating the same index. Therefore, if the Workspace server is running, an attempt to run the CLI will lock when trying to open the indeces.
+
+If you aren't using the Bleve search indexing, feel free to post in our [Troubleshooting forum](https://forum.workspace.com/c/trouble-shoot/16) to get help.

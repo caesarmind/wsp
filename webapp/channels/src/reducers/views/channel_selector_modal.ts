@@ -1,0 +1,24 @@
+﻿// See LICENSE.txt for license information.
+
+import {combineReducers} from 'redux';
+
+import type {Channel} from '@workspace/types/channels';
+
+import {ChannelTypes, UserTypes} from 'workspace-redux/action_types';
+
+import type {MMAction} from 'types/store';
+
+function channels(state: string[] = [], action: MMAction) {
+    switch (action.type) {
+    case ChannelTypes.RECEIVED_ALL_CHANNELS:
+        return action.data.map((v: Channel) => v.id);
+    case UserTypes.LOGOUT_SUCCESS:
+        return [];
+    default:
+        return state;
+    }
+}
+
+export default combineReducers({
+    channels,
+});

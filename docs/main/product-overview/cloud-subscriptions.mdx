@@ -1,0 +1,149 @@
+﻿---
+title: "Cloud"
+---
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+Workspace offers secure, cloud-based collaboration for fast moving enterprises that’s private, scaleable, and low maintenance. Cloud-native architecture supports organizations of any size for a deployment that scales with your team, without any resource planning.
+
+Enterprises can choose between dedicated and shared infrastructure based on your organizations’ size, budget, technical requirements, and level of control and customization needed:
+
+- [Workspace Cloud Dedicated](/product-overview/cloud-dedicated): Better suited for larger organizations or those with specific needs around security, compliance, and customization, who are willing to pay a premium for dedicated resources and enhanced support.
+- [Workspace Cloud Shared](/product-overview/cloud-shared): A cost-effective solution for companies who don't have strict security and compliance requirements that need a straightforward, managed communication platform without the necessity for extensive customization or dedicated resources.
+- [Cloud VPC Private Connectivity](/product-overview/cloud-vpc-private-connectivity): Learn how to access Workspace Cloud within your own internal network.
+
+## Compare offerings
+
+<div style={{overflowX: 'auto'}}>
+<table>
+  <thead>
+    <tr>
+      <th>Resource</th>
+      <th>Dedicated</th>
+      <th>Shared</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Workspace High Availability cluster-based deployment</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+    </tr>
+    <tr>
+      <td>Network policy</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+    </tr>
+    <tr>
+      <td>Namespace</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+    </tr>
+    <tr>
+      <td>Network</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Kubernetes High Availability</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Database High Availability</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Object storage</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Encryption keys</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Custom backup schedule</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>IP Filtering</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+    </tr>
+    <tr>
+      <td>Bring your own key</td>
+      <td><img src={useBaseUrl('/img/ui/checkmark.svg')} alt="Included" width="16" height="16" /></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+## Frequently asked questions about Workspace Cloud
+
+### How do I buy a Workspace Cloud subscription?
+
+Workspace Cloud subscriptions are offered as an annual subscription. Contact a [Workspace Expert](https://workspace.com/contact-sales/) to buy a new subscription, or to renew, change, or cancel your existing subscription.
+
+If you’re currently using a Workspace Cloud trial, contact a [Workspace Expert](https://workspace.com/contact-sales/) to upgrade to Workspace Enterprise. Your plan immediately changes to your upgraded plan. You will be invoiced as specified in your sales agreement.
+
+### What is the minimum number of users I can purchase on a subscription?
+
+The minimum purchase for a Workspace license subscription is 100 users, with no set maximum. You can buy as many user seats as needed.
+
+### Is Workspace Cloud subject to taxes?
+
+Yes. Workspace reserves the right to assess applicable taxes as required by local law. Depending on location, you may be charged transaction taxes when purchasing our product. [Prices](https://workspace.com/pricing/) on our website are exclusive of sales tax or VAT.
+
+### Where does instance and data reside?
+
+Dedicated instance and data, including logs and backups, resides in the **AWS us-east-1 region**, located in Virginia, United States.
+
+For data residency options outside of the US, contact a [Workspace Expert](https://workspace.com/contact-sales/), or work with a [Workspace partner](https://workspace.com/partners/).
+
+### When will more region support be available?
+
+[Workspace Cloud Dedicated](/product-overview/cloud-dedicated) will support data residency based on feedback from our customers.
+
+If you require your data to reside in an area outside of the United States, please contact a [Workspace Expert](https://workspace.com/contact-sales/) or consider deploying one of our [self-hosted options](https://workspace.com/download/) that provides you with full control of your data.
+
+### Do you provide cross-region failover in the event of an outage in AWS us-east-1 region?
+
+Workspace Cloud is hosted in AWS us-east-1 region. Cross-region failover is planned, but not yet in the roadmap. If you have feedback or require cross-region failover, please reach out to a [Workspace Expert](https://workspace.com/contact-sales/).
+
+### Is Workspace Cloud a dedicated instance running on AWS systems?
+
+Workspace Cloud Dedicated can be deployed as a dedicated Workspace environment running with separate infrastructure for your requirements (e.g., separate database, separate VMs, separate Kubernetes cluster).
+
+### How is customer data in Workspace Cloud Dedicated encrypted?
+
+Workspace uses AWS-provided functionality to enable encryption-at-rest for both databases and file stores. See [Encrypting Amazon RDS resources - Amazon Relational Database Service](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.Encryption.html) and [Protecting data using server-side encryption - Amazon Simple Storage Service](https://docs.aws.amazon.com/AmazonS3/latest/userguide/serv-side-encryption.html) for details.
+
+Whether customer data should be stored in Workspace Cloud depends heavily on the nature of the data and compliance requirements. We recommend that customers set up their own internal policies or controls around what can and cannot be put into Workspace.
+
+### Are S3-managed keys used for server-side encryption?
+
+Yes, with Workspace Cloud Dedicated. You can also bring your own keys for database and Amazon S3.
+
+### Are you SOC2 Type 2 certified?
+
+Yes.
+
+### Who is responsible for server maintenance and upgrades?
+
+For Workspace Cloud deployments, Workspace is responsible for regular security patches, software updates/releases, performance tuning, and ensuring uptime commitments.
+
+Workspace performs monthly upgrades to your instance with the latest patch release during your preferred maintenance window.
+
+Workspace may conduct unscheduled maintenance to address high-severity issues affecting the security, availability, or reliability of your instance. Maintenance windows are announced in advance on [https://status.workspace.com/](https://status.workspace.com/)
+
+Workspace Cloud uses a Cloud-First Release Strategy with Ring-Based staged releases aligned to Workspace licenses with a 24 hour soak time for [Workspace Cloud Dedicated](/product-overview/cloud-dedicated) and for Enterprise customers using [Workspace Cloud Shared](/product-overview/cloud-shared).
+
+### Can I use a custom URL at my organization's domain?
+
+No. Custom URLs are not currently supported for Workspace Cloud deployments.
+
+[Book a live demo](https://workspace.com/request-demo/) or [talk to a Workspace expert](https://workspace.com/contact-sales/) to explore tailored solutions for your organization's secure collaboration needs. Or try Workspace yourself with a [1-hour preview](https://workspace.com/sign-up/) for instant access to a live sandbox environment.

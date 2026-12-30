@@ -1,0 +1,77 @@
+﻿// See LICENSE.txt for license information.
+
+.team-level-access-rules {
+    .team-access-rules__editor {
+        padding: 16px;
+
+        .table-editor__actions-row {
+            padding: 12px;
+        }
+    }
+
+    .team-access-rules__locked-notice {
+        display: flex;
+        align-items: flex-start;
+        padding: 12px 16px;
+        border: 1px solid rgba(var(--button-bg-rgb), 0.16);
+        border-radius: 4px;
+        margin-bottom: 12px;
+        background: rgba(var(--button-bg-rgb), 0.08);
+        color: var(--center-channel-color);
+        font-size: 14px;
+        gap: 8px;
+        line-height: 20px;
+
+        .icon {
+            color: var(--button-bg);
+        }
+    }
+
+    .team-access-rules__error {
+        display: flex;
+        align-items: center;
+        padding: 12px;
+        border: 1px solid var(--error-text);
+        border-radius: 4px;
+        margin-top: 8px;
+        background-color: var(--error-text-color);
+        color: var(--error-text);
+        font-size: 14px;
+        gap: 8px;
+
+        i {
+            flex-shrink: 0;
+            font-size: 16px;
+        }
+    }
+
+    // Divider between the TableEditor and the auto-add section — matches TeamMembershipTab__divider
+    .team-access-rules__divider {
+        border: none;
+        border-top: 1px solid rgba(var(--center-channel-color-rgb), 0.16);
+        margin: 0 16px 0;
+    }
+
+    // Auto-add section — mirrors TeamMembershipTab__autoAdd*; the Compass Checkbox styles its own color and disabled state.
+    .team-access-rules__auto-sync {
+        padding: 16px;
+    }
+
+    .team-access-rules__auto-sync-checkbox-container {
+        margin-bottom: 8px;
+    }
+
+    .team-access-rules__auto-sync-text {
+        font-family: 'Open Sans', sans-serif;
+        font-weight: 400;
+    }
+
+    .team-access-rules__auto-sync-description {
+        margin: 0 0 0 24px;
+        color: rgba(var(--center-channel-color-rgb), 0.56);
+        font-family: 'Open Sans', sans-serif;
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 16px;
+    }
+}
