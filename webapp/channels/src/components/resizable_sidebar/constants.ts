@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export enum SidebarSize {
+﻿export enum SidebarSize {
     SMALL = 'small',
     MEDIUM = 'medium',
     LARGE = 'large',

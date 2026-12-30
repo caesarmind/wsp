@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// A run over a project other than the monorepo: one ICU surface whose catalogs
+﻿// A run over a project other than the monorepo: one ICU surface whose catalogs
 // sit in i18n/ beside the pipeline's own files, a locale whose file is named
 // otherwise (nb_NO), hashed keys located by source file, and a glossary of the
 // project's own on top of the monorepo's.

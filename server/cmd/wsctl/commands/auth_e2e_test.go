@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"github.com/spf13/cobra"
@@ -8,7 +6,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestAuthLoginWithTrailingSlashInInstanceURL() {
+func (s *WSCTLE2ETestSuite) TestAuthLoginWithTrailingSlashInInstanceURL() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("URL with trailing slash", func() {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
+﻿import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 import {useHistory} from 'react-router-dom';
 

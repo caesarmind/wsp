@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import DeleteIntegrationLink from 'components/integrations/delete_integration_link';

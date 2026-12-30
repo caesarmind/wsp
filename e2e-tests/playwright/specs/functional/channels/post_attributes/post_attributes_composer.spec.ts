@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator, Response} from '@playwright/test';
+﻿import type {Locator, Response} from '@playwright/test';
 import {CollapsedThreads} from '@workspace/types/config';
 import type {PropertyField} from '@workspace/types/properties';
 

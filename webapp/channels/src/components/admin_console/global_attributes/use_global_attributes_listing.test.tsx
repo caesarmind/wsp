@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act} from '@testing-library/react';
+﻿import {act} from '@testing-library/react';
 import {useSelector, useStore} from 'react-redux';
 
 import type {GlobalAttributeListing, GlobalAttributeListingRow} from '@workspace/types/global_attributes';

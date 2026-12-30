@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package delete_dms_preferences_migration
+﻿package delete_dms_preferences_migration
 
 import (
 	"errors"

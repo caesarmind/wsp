@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify a user who joins the channel is rendered as an at-mention link in the join system message.

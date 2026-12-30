@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -18,7 +16,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlE2ETestSuite) TestImportUploadCmdF() {
+func (s *WSCTLE2ETestSuite) TestImportUploadCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 	importName := "import_test.zip"
 	importFilePath := filepath.Join(server.GetPackagePath(), "tests", importName)
@@ -90,7 +88,7 @@ func (s *MmctlE2ETestSuite) TestImportUploadCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestImportProcessCmdF() {
+func (s *WSCTLE2ETestSuite) TestImportProcessCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 	importName := "import_test.zip"
 	importFilePath := filepath.Join(server.GetPackagePath(), "tests", "import_test.zip")
@@ -129,7 +127,7 @@ func (s *MmctlE2ETestSuite) TestImportProcessCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestImportListAvailableCmdF() {
+func (s *WSCTLE2ETestSuite) TestImportListAvailableCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 	importName := "import_test.zip"
 	importFilePath := filepath.Join(server.GetPackagePath(), "tests", importName)
@@ -180,7 +178,7 @@ func (s *MmctlE2ETestSuite) TestImportListAvailableCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestImportListIncompleteCmdF() {
+func (s *WSCTLE2ETestSuite) TestImportListIncompleteCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForAllClients("no incomplete import uploads", func(c client.Client) {
@@ -249,7 +247,7 @@ func (s *MmctlE2ETestSuite) TestImportListIncompleteCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestImportJobShowCmdF() {
+func (s *WSCTLE2ETestSuite) TestImportJobShowCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	job, appErr := s.th.App.CreateJob(s.th.Context, &model.Job{
@@ -295,7 +293,7 @@ func (s *MmctlE2ETestSuite) TestImportJobShowCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestImportJobListCmdF() {
+func (s *WSCTLE2ETestSuite) TestImportJobListCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("no permissions", func() {
@@ -368,7 +366,7 @@ func (s *MmctlE2ETestSuite) TestImportJobListCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestImportValidateCmdF() {
+func (s *WSCTLE2ETestSuite) TestImportValidateCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	importName := "import_test.zip"
@@ -432,7 +430,7 @@ func (s *MmctlE2ETestSuite) TestImportValidateCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestImportDeleteCmdF() {
+func (s *WSCTLE2ETestSuite) TestImportDeleteCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 	s.Run("no permissions", func() {
 		printer.Clean()

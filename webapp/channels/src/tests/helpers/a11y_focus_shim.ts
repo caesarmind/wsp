@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {A11yCustomEventTypes} from 'utils/constants';
+﻿import {A11yCustomEventTypes} from 'utils/constants';
 import type {A11yFocusEventDetail} from 'utils/constants';
 
 // a11yFocus() only dispatches a custom event that A11yController handles in the

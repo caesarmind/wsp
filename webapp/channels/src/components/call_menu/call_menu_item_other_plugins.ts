@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// What a calling plugin's row shows, read from the two elements it registered: icon and labels.
+﻿// What a calling plugin's row shows, read from the two elements it registered: icon and labels.
 export type PluginRow = {
 
     // The plugin's icon element, still in its markup: the row shows a copy. Null when it drew none.

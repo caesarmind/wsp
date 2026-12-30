@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyFieldOption, PropertyFieldOptionPage} from '@workspace/types/properties';
+﻿import type {PropertyFieldOption, PropertyFieldOptionPage} from '@workspace/types/properties';
 
 import {Client4} from 'workspace-redux/client';
 

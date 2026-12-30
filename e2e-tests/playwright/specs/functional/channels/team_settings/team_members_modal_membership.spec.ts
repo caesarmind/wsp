@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective Team Members modal shows membership requirements banner and attribute chips for governed teams
  * @reference WS-69100
  */

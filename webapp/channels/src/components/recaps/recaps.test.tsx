@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {MemoryRouter} from 'react-router-dom';
 
 import {renderWithContext, waitFor} from 'tests/react_testing_utils';

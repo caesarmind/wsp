@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const CASES: Array<{name: string; expression: string}> = [
+﻿const CASES: Array<{name: string; expression: string}> = [
     {
         name: 'a masking on GET',
         expression: 'user.attributes.Clearance == "Secret" && user.attributes.Program == "Dragon" &&\nuser.attributes.Clearance != "Public" && user.attributes.Program != "Phoenix" &&\nuser.attributes.Clearance != "Restricted"',

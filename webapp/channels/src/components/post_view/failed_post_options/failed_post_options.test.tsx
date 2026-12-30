@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import FailedPostOptions from 'components/post_view/failed_post_options/failed_post_options';
 

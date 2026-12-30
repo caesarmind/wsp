@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useState, useEffect} from 'react';
+﻿import {useState, useEffect} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import {getConfig as getConfigAction} from 'workspace-redux/actions/admin';

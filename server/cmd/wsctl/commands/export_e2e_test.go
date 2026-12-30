@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"fmt"
@@ -19,7 +17,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlE2ETestSuite) TestExportListCmdF() {
+func (s *WSCTLE2ETestSuite) TestExportListCmdF() {
 	s.SetupTestHelper()
 	importName := "import_test.zip"
 	importFilePath := filepath.Join(server.GetPackagePath(), "tests", importName)
@@ -71,7 +69,7 @@ func (s *MmctlE2ETestSuite) TestExportListCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestExportDeleteCmdF() {
+func (s *WSCTLE2ETestSuite) TestExportDeleteCmdF() {
 	s.SetupTestHelper()
 	importName := "import_test.zip"
 	importFilePath := filepath.Join(server.GetPackagePath(), "tests", importName)
@@ -123,7 +121,7 @@ func (s *MmctlE2ETestSuite) TestExportDeleteCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestExportCreateCmdF() {
+func (s *WSCTLE2ETestSuite) TestExportCreateCmdF() {
 	s.SetupTestHelper()
 
 	s.Run("MM-T3877 - no permissions", func() {
@@ -177,7 +175,7 @@ func (s *MmctlE2ETestSuite) TestExportCreateCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestExportDownloadCmdF() {
+func (s *WSCTLE2ETestSuite) TestExportDownloadCmdF() {
 	s.SetupTestHelper()
 	importName := "import_test.zip"
 	importFilePath := filepath.Join(server.GetPackagePath(), "tests", importName)
@@ -296,7 +294,7 @@ func (s *MmctlE2ETestSuite) TestExportDownloadCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestExportJobShowCmdF() {
+func (s *WSCTLE2ETestSuite) TestExportJobShowCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	job, appErr := s.th.App.CreateJob(s.th.Context, &model.Job{
@@ -340,7 +338,7 @@ func (s *MmctlE2ETestSuite) TestExportJobShowCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestExportJobListCmdF() {
+func (s *WSCTLE2ETestSuite) TestExportJobListCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("MM-T3887 - no permissions", func() {
@@ -409,7 +407,7 @@ func (s *MmctlE2ETestSuite) TestExportJobListCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestExportJobCancelCmdF() {
+func (s *WSCTLE2ETestSuite) TestExportJobCancelCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("Cancel an export job without permissions", func() {

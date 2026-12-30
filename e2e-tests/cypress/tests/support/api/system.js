@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import merge from 'deepmerge';
+﻿import merge from 'deepmerge';
 
 import {Constants} from '../../utils';
 

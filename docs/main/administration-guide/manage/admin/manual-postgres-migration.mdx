@@ -481,7 +481,7 @@ CAST column Channels.Type to "channel_type" drop typemod,
  type tinyint when (<= precision 4) to boolean using tinyint-to-boolean,
  type json to jsonb drop typemod using remove-null-characters
 
-EXCLUDING TABLE NAMES MATCHING ~<IR_>, ~<focalboard>, 'schema_migrations', 'db_migrations', 'db_lock',
+EXCLUDING TABLE NAMES MATCHING ~<IR_>, ~<Boards>, 'schema_migrations', 'db_migrations', 'db_lock',
  'Configurations', 'ConfigurationFiles', 'db_config_migrations', 'calls'
 
 BEFORE LOAD DO
@@ -697,9 +697,9 @@ AFTER LOAD DO
 pgloader playbooks.load > playbooks_migration.log
 ```
 
-### Focalboard
+### Boards
 
-As of `v9.0` Boards will transition to being fully community supported as the Focalboard plugin. Hence this guide covers only version `v7.10.x` of the schema. [Official announcement](/product-overview/deprecated-features#workspace-server-v900).
+As of `v9.0` Boards will transition to being fully community supported as the Boards plugin. Hence this guide covers only version `v7.10.x` of the schema. [Official announcement](/product-overview/deprecated-features#workspace-server-v900).
 
 Once we are ready to migrate, we can start migrating the **schema** and the **data** by running `pgloader`
 
@@ -723,34 +723,34 @@ SET MySQL PARAMETERS
  net_read_timeout  = '120',
  net_write_timeout = '120'
 
-CAST column focalboard_blocks.fields to "json" drop typemod,
- column focalboard_blocks_history.fields to "json" drop typemod,
- column focalboard_schema_migrations.name to "varchar" drop typemod,
- column focalboard_sessions.props to "json" drop typemod,
- column focalboard_teams.settings to "json" drop typemod,
- column focalboard_users.props to "json" drop typemod,
+CAST column Boards_blocks.fields to "json" drop typemod,
+ column Boards_blocks_history.fields to "json" drop typemod,
+ column Boards_schema_migrations.name to "varchar" drop typemod,
+ column Boards_sessions.props to "json" drop typemod,
+ column Boards_teams.settings to "json" drop typemod,
+ column Boards_users.props to "json" drop typemod,
  type int when (= precision 11) to int4 drop typemod,
  type json to jsonb drop typemod
 
 INCLUDING ONLY TABLE NAMES MATCHING
- ~/focalboard/
+ ~/Boards/
 
 BEFORE LOAD DO
  $$ ALTER SCHEMA public RENAME TO {{ .source_db }}; $$
 
 AFTER LOAD DO
- $$ UPDATE {{ .source_db }}.focalboard_blocks SET "fields" = '{}'::json WHERE "fields"::text = ''; $$,
- $$ UPDATE {{ .source_db }}.focalboard_blocks_history SET "fields" = '{}'::json WHERE "fields"::text = ''; $$,
- $$ UPDATE {{ .source_db }}.focalboard_sessions SET "props" = '{}'::json WHERE "props"::text = ''; $$, 
- $$ UPDATE {{ .source_db }}.focalboard_teams SET "settings" = '{}'::json WHERE "settings"::text = ''; $$,
- $$ UPDATE {{ .source_db }}.focalboard_users SET "props" = '{}'::json WHERE "props"::text = ''; $$, 
+ $$ UPDATE {{ .source_db }}.Boards_blocks SET "fields" = '{}'::json WHERE "fields"::text = ''; $$,
+ $$ UPDATE {{ .source_db }}.Boards_blocks_history SET "fields" = '{}'::json WHERE "fields"::text = ''; $$,
+ $$ UPDATE {{ .source_db }}.Boards_sessions SET "props" = '{}'::json WHERE "props"::text = ''; $$, 
+ $$ UPDATE {{ .source_db }}.Boards_teams SET "settings" = '{}'::json WHERE "settings"::text = ''; $$,
+ $$ UPDATE {{ .source_db }}.Boards_users SET "props" = '{}'::json WHERE "props"::text = ''; $$, 
  $$ ALTER SCHEMA {{ .source_db }} RENAME TO public; $$,
  $$ SELECT pg_catalog.set_config('search_path', '"$user", public', false); $$,
  $$ ALTER USER {{ .pg_user }} SET SEARCH_PATH TO 'public'; $$;
 ```
 
 ``` sh
-pgloader focalboard.load > focalboard_migration.log
+pgloader Boards.load > Boards_migration.log
 ```
 
 ### Calls

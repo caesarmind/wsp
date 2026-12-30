@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable @workspace/use-external-link */
+﻿/* eslint-disable @workspace/use-external-link */
 
 import classNames from 'classnames';
 import React from 'react';

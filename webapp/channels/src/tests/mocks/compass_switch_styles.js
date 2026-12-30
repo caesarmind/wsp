@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Stable Compass Switch CSS-module class names for Jest snapshots.
  * The published `@workspace/compass-ui` Switch.module.scss.js embeds
  * content-hash suffixes that can differ across installs of the same version,

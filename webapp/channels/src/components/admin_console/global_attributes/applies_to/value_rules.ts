@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyBoundsRule, PropertyField, PropertyFieldMutability} from '@workspace/types/properties';
+﻿import type {PropertyBoundsRule, PropertyField, PropertyFieldMutability} from '@workspace/types/properties';
 import {
     PROPERTY_BOUNDS_OPERATOR_AT_OR_ABOVE,
     PROPERTY_BOUNDS_OPERATOR_AT_OR_BELOW,

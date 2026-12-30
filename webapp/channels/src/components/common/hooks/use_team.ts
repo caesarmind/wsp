@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Team} from '@workspace/types/teams';
+﻿import type {Team} from '@workspace/types/teams';
 
 import {getTeam as getTeamAction, getTeamByName as getTeamByNameAction} from 'workspace-redux/actions/teams';
 import {getTeam as getTeamSelector, getTeamByName as getTeamByNameSelector} from 'workspace-redux/selectors/entities/teams';

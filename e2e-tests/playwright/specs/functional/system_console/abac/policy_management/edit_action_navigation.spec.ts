@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, enableABAC, navigateToABACPage} from '@workspace/playwright-lib';
+﻿import {expect, test, enableABAC, navigateToABACPage} from '@workspace/playwright-lib';
 
 import {createBasicPolicy, ensureUserAttributes, getPolicyIdByName} from '../support';
 

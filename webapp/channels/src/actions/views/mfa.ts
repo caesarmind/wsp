@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MfaSecret} from '@workspace/types/mfa';
+﻿import type {MfaSecret} from '@workspace/types/mfa';
 
 import * as UserActions from 'workspace-redux/actions/users';
 import {getCurrentUserId} from 'workspace-redux/selectors/entities/users';

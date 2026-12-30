@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IDMappedObjects} from './utilities';
+﻿import type {IDMappedObjects} from './utilities';
 
 export type FieldType = (
     'text' |

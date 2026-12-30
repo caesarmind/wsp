@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package healthchecktest holds helpers for tests of the health check, shared by the packages
+﻿// Package healthchecktest holds helpers for tests of the health check, shared by the packages
 // that compare a live check with a Support Packet.
 package healthchecktest
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type RefObject} from 'react';
+﻿import React, {type RefObject} from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import {Checkbox} from '@workspace/compass-ui/components/checkbox';

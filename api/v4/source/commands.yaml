@@ -1,4 +1,4 @@
-  /api/v4/commands:
+﻿/api/v4/commands:
     post:
       tags:
         - commands

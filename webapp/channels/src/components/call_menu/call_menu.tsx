@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import omit from 'lodash/omit';
+﻿import omit from 'lodash/omit';
 import React, {createContext, useCallback, useContext, useMemo, useRef, useState} from 'react';
 import type {Ref} from 'react';
 import {useIntl} from 'react-intl';

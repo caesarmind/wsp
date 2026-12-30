@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package actions holds the types plugins use inside action handlers.
+﻿// Package actions holds the types plugins use inside action handlers.
 package actions
 
 import (

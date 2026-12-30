@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 type UserAutocompleteInChannel struct {
 	InChannel    []*User `json:"in_channel"`

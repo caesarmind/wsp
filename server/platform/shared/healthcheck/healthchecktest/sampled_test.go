@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package healthchecktest
+﻿package healthchecktest
 
 import (
 	"testing"

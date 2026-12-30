@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ProductIdentifier} from '@workspace/types/products';
+﻿import type {ProductIdentifier} from '@workspace/types/products';
 
 import {createSelector} from 'workspace-redux/selectors/create_selector';
 

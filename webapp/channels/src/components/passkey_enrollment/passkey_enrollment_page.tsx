@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useRef, useState} from 'react';
+﻿import React, {useEffect, useRef, useState} from 'react';
 import {defineMessages, useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 import {Redirect, useHistory, useLocation} from 'react-router-dom';

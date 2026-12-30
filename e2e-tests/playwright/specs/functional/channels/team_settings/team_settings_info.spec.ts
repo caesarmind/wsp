@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective E2E tests for Team Settings Modal - Info Tab
  * @reference WS-67920
  */

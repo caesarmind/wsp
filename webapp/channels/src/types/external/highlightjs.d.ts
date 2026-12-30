@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-declare module 'highlight.js/lib/languages/1c';
+﻿declare module 'highlight.js/lib/languages/1c';
 declare module 'highlight.js/lib/languages/actionscript';
 declare module 'highlight.js/lib/languages/applescript';
 declare module 'highlight.js/lib/languages/bash';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {DragDropContext, Droppable} from '@hello-pangea/dnd';
+﻿import {DragDropContext, Droppable} from '@hello-pangea/dnd';
 import React from 'react';
 
 import {CategorySorting} from '@workspace/types/channel_categories';

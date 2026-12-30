@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {KeyboardEvent} from 'react';
+﻿import type {KeyboardEvent} from 'react';
 import React, {useCallback, useEffect, useMemo, useState} from 'react';
 import {useIntl} from 'react-intl';
 import {css} from 'styled-components';

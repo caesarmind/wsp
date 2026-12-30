@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package sqlstore
+﻿package sqlstore
 
 import (
 	"github.com/workspace/workspace/server/v8/channels/store"

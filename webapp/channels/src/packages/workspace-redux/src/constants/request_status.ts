@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {RequestStatusOption} from '@workspace/types/requests';
+﻿import type {RequestStatusOption} from '@workspace/types/requests';
 
 const status: Record<string, RequestStatusOption> = {
     NOT_STARTED: 'not_started',

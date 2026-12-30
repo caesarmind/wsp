@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {applyMarkdown} from './apply_markdown';
+﻿import {applyMarkdown} from './apply_markdown';
 
 describe('applyMarkdown', () => {
     /* ***************

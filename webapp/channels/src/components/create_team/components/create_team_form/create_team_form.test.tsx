@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import CreateTeamForm from 'components/create_team/components/create_team_form/create_team_form';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChartData} from 'chart.js';
+﻿import type {ChartData} from 'chart.js';
 import Chart from 'chart.js/auto';
 import deepEqual from 'fast-deep-equal';
 import React, {useEffect, useRef} from 'react';

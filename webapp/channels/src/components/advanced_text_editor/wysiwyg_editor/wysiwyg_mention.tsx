@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Node} from '@tiptap/core';
+﻿import {Node} from '@tiptap/core';
 import type {NodeViewProps} from '@tiptap/react';
 import {NodeViewWrapper, ReactNodeViewRenderer as reactNodeViewRenderer} from '@tiptap/react';
 import React from 'react';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getHistory} from 'utils/browser_history';
+﻿import {getHistory} from 'utils/browser_history';
 
 const POPOUT_WIDTH = 800;
 const POPOUT_HEIGHT_OFFSET = 100;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {useRef} from 'react';
 import {defineMessage, FormattedMessage, useIntl} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';

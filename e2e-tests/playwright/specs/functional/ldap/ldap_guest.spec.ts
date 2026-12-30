@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify demoting an LDAP-authenticated member to a guest changes their role without

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-type Loader = () => unknown;
+﻿type Loader = () => unknown;
 
 // Every module exported from the @workspace/shared package must be added to this map
 const sharedDependencies = new Map<string, Loader>([

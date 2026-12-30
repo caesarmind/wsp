@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @module userAgentMocks
  * NOTE: all functions exported are side effect only
  */

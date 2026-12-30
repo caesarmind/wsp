@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, getRandomId, test} from '@workspace/playwright-lib';
+﻿import {expect, getRandomId, test} from '@workspace/playwright-lib';
 
 test.describe('Single-channel guests', () => {
     test.setTimeout(180000);

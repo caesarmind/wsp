@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -13,7 +11,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestExportCreateCmdF() {
+func (s *WSCTLUnitTestSuite) TestExportCreateCmdF() {
 	s.Run("create export", func() {
 		printer.Clean()
 		mockJob := &model.Job{
@@ -623,7 +621,7 @@ func (s *MmctlUnitTestSuite) TestExportCreateCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestExportDeleteCmdF() {
+func (s *WSCTLUnitTestSuite) TestExportDeleteCmdF() {
 	printer.Clean()
 
 	exportName := "export.zip"
@@ -641,7 +639,7 @@ func (s *MmctlUnitTestSuite) TestExportDeleteCmdF() {
 	s.Equal(fmt.Sprintf(`Export file "%s" has been deleted`, exportName), printer.GetLines()[0])
 }
 
-func (s *MmctlUnitTestSuite) TestExportListCmdF() {
+func (s *WSCTLUnitTestSuite) TestExportListCmdF() {
 	s.Run("no exports", func() {
 		printer.Clean()
 		var mockExports []string

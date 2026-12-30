@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Client4} from '@workspace/client';
+﻿import {Client4} from '@workspace/client';
 import type {PluginManifest} from '@workspace/types/plugins';
 import type {UserProfile} from '@workspace/types/users';
 
@@ -15,7 +13,7 @@ import {
     getDefaultAdminUser,
     makeClient,
     resetConfig,
-    runMmctlLocal,
+    runWSCTLLocal,
     setDefaultOnboardingPreferences,
 } from './server';
 import {testConfig} from './test_config';
@@ -60,7 +58,7 @@ async function enableEmailNotifications(): Promise<void> {
     }
 
     try {
-        const {exitCode, output} = await runMmctlLocal([
+        const {exitCode, output} = await runWSCTLLocal([
             'config',
             'set',
             'EmailSettings.SendEmailNotifications',

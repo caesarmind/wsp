@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as Actions from 'actions/views/root';
+﻿import * as Actions from 'actions/views/root';
 import * as i18nSelectors from 'selectors/i18n';
 
 import mockStore from 'tests/test_store';

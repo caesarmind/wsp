@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 import {combineReducers, Dispatch, Store, UnknownAction} from 'redux';
 import {GlobalState} from '@workspace/types/store';

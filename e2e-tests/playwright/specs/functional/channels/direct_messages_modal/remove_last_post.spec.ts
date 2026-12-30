@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify deleting the last post in a direct message keeps the user in that conversation.

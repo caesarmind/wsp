@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {get, getBool as getBoolPreference} from 'workspace-redux/selectors/entities/preferences';
+﻿import {get, getBool as getBoolPreference} from 'workspace-redux/selectors/entities/preferences';
 
 import {Preferences} from 'utils/constants';
 

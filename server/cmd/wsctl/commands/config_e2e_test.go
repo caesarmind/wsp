@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"encoding/json"
@@ -19,7 +17,7 @@ import (
 	"github.com/workspace/workspace/server/v8/config"
 )
 
-func (s *MmctlE2ETestSuite) TestConfigResetCmdE2E() {
+func (s *WSCTLE2ETestSuite) TestConfigResetCmdE2E() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("System admin and local reset", func(c client.Client) {
@@ -48,7 +46,7 @@ func (s *MmctlE2ETestSuite) TestConfigResetCmdE2E() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigPatchCmd() {
+func (s *WSCTLE2ETestSuite) TestConfigPatchCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	tmpFile, err := os.CreateTemp(os.TempDir(), "config_*.json")
@@ -94,7 +92,7 @@ func (s *MmctlE2ETestSuite) TestConfigPatchCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigGetCmdF() {
+func (s *WSCTLE2ETestSuite) TestConfigGetCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	var driver string
@@ -189,7 +187,7 @@ func (s *MmctlE2ETestSuite) TestConfigGetCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigSetCmd() {
+func (s *WSCTLE2ETestSuite) TestConfigSetCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Set config value for a given key", func(c client.Client) {
@@ -280,7 +278,7 @@ func (s *MmctlE2ETestSuite) TestConfigSetCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigEditCmd() {
+func (s *WSCTLE2ETestSuite) TestConfigEditCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Edit a key in config", func(c client.Client) {
@@ -326,7 +324,7 @@ rm $1'old'`
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigShowCmdF() {
+func (s *WSCTLE2ETestSuite) TestConfigShowCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Show server configs", func(c client.Client) {
@@ -349,7 +347,7 @@ func (s *MmctlE2ETestSuite) TestConfigShowCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigReloadCmdF() {
+func (s *WSCTLE2ETestSuite) TestConfigReloadCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Reload server config", func(c client.Client) {
@@ -372,7 +370,7 @@ func (s *MmctlE2ETestSuite) TestConfigReloadCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigExportCmdF() {
+func (s *WSCTLE2ETestSuite) TestConfigExportCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Get config normally", func(c client.Client) {
@@ -462,7 +460,7 @@ func (s *MmctlE2ETestSuite) TestConfigExportCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigMigrateCmdF() {
+func (s *WSCTLE2ETestSuite) TestConfigMigrateCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("Should fail without the --local flag", func() {
@@ -533,7 +531,7 @@ func newConfigRollbackCmd(t *testing.T, confirm, dryRun bool) *cobra.Command {
 }
 
 // latestConfigID returns the id of the active saved configuration.
-func (s *MmctlE2ETestSuite) latestConfigID() string {
+func (s *WSCTLE2ETestSuite) latestConfigID() string {
 	history, err := s.th.App.GetConfigHistory(0, 1)
 	s.Require().NoError(err)
 	s.Require().Len(history, 1)
@@ -542,7 +540,7 @@ func (s *MmctlE2ETestSuite) latestConfigID() string {
 
 // storedConfig returns the active configuration as saved in the database. Unlike
 // s.th.App.Config(), it doesn't include environment overrides.
-func (s *MmctlE2ETestSuite) storedConfig() *model.Config {
+func (s *WSCTLE2ETestSuite) storedConfig() *model.Config {
 	ds, err := config.NewDatabaseStore(*s.th.App.Config().SqlSettings.DataSource)
 	s.Require().NoError(err)
 	defer ds.Close()
@@ -554,7 +552,7 @@ func (s *MmctlE2ETestSuite) storedConfig() *model.Config {
 	return cfg
 }
 
-func (s *MmctlE2ETestSuite) TestConfigHistoryCmd() {
+func (s *WSCTLE2ETestSuite) TestConfigHistoryCmd() {
 	s.SetupTestHelperWithDatabaseConfigStore()
 	s.th.App.UpdateConfig(func(cfg *model.Config) { *cfg.TeamSettings.SiteName = "Old Site" })
 	s.th.App.UpdateConfig(func(cfg *model.Config) { *cfg.TeamSettings.SiteName = "New Site" })
@@ -621,7 +619,7 @@ func (s *MmctlE2ETestSuite) TestConfigHistoryCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigHistoryCmdWithoutDatabaseStore() {
+func (s *WSCTLE2ETestSuite) TestConfigHistoryCmdWithoutDatabaseStore() {
 	s.SetupTestHelper()
 
 	s.RunForSystemAdminAndLocal("List the saved configurations of a memory store", func(c client.Client) {
@@ -631,7 +629,7 @@ func (s *MmctlE2ETestSuite) TestConfigHistoryCmdWithoutDatabaseStore() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigRollbackCmd() {
+func (s *WSCTLE2ETestSuite) TestConfigRollbackCmd() {
 	s.SetupTestHelperWithDatabaseConfigStore()
 
 	s.RunForSystemAdminAndLocal("Roll back to a saved configuration", func(c client.Client) {
@@ -878,7 +876,7 @@ func (s *MmctlE2ETestSuite) TestConfigRollbackCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestConfigRollbackCmdWithEnvironmentOverrides() {
+func (s *WSCTLE2ETestSuite) TestConfigRollbackCmdWithEnvironmentOverrides() {
 	s.T().Setenv("WS_SERVICESETTINGS_SITEURL", "http://localhost:8065")
 	s.SetupTestHelperWithDatabaseConfigStore()
 

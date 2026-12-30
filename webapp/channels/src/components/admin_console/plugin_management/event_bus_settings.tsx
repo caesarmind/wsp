@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useMemo, useState} from 'react';
+﻿import React, {useMemo, useState} from 'react';
 import type {MessageDescriptor} from 'react-intl';
 import {defineMessages, FormattedMessage, useIntl} from 'react-intl';
 

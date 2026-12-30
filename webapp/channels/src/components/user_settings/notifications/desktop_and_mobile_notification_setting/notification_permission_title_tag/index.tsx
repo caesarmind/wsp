@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useIntl} from 'react-intl';
 
 import {useDesktopAppNotificationPermission} from 'components/common/hooks/use_desktop_notification_permission';

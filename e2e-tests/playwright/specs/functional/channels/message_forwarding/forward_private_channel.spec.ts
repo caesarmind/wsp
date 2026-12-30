@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, ForwardMessageModal, test} from '@workspace/playwright-lib';
+﻿import {expect, ForwardMessageModal, test} from '@workspace/playwright-lib';
 import type {ChannelsPage, ChannelsPost} from '@workspace/playwright-lib';
 
 /**

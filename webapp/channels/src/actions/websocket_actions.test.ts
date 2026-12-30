@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import cloneDeep from 'lodash/cloneDeep';
+﻿import cloneDeep from 'lodash/cloneDeep';
 import nock from 'nock';
 import type {IntlShape} from 'react-intl';
 import type {AnyAction} from 'redux';

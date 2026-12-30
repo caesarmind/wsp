@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useState} from 'react';
+﻿import React, {useCallback, useState} from 'react';
 import {defineMessage, FormattedMessage} from 'react-intl';
 
 import type {AutoTranslationSettings} from '@workspace/types/config';

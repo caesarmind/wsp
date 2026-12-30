@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {duration, expect, test, testConfig} from '@workspace/playwright-lib';
+﻿import {duration, expect, test, testConfig} from '@workspace/playwright-lib';
 
 async function postToWebhook(webhookId: string, payload: Record<string, unknown>) {
     const response = await fetch(`${testConfig.baseURL}/hooks/${webhookId}`, {

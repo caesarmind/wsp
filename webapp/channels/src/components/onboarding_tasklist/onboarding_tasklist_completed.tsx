@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useRef, type JSX} from 'react';
+﻿import React, {useEffect, useRef, type JSX} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 import {CSSTransition} from 'react-transition-group';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 import type {DeepPartial} from '@workspace/types/utilities';
 
 import type {GlobalState} from 'types/store';

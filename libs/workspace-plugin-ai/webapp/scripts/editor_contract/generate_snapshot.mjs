@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Generates src/types/host_editor_contract.snapshot.d.ts from a workspace
 // webapp checkout: resolves the host's exported editor contract types via the
@@ -265,7 +264,6 @@ export function generateSnapshot(host, compilerOptions) {
     const commit = hostCommit(host);
     const provenance = commit ? `${PROVENANCE_PREFIX}${commit}\n *\n` : '';
     return `// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 /**
  * GENERATED FILE — DO NOT EDIT BY HAND.

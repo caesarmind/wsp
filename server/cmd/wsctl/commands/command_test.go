@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -17,7 +15,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestCommandCreateCmd() {
+func (s *WSCTLUnitTestSuite) TestCommandCreateCmd() {
 	s.Run("Create a new custom slash command for a specified team", func() {
 		printer.Clean()
 		teamArg := "example-team-id"
@@ -335,7 +333,7 @@ func (s *MmctlUnitTestSuite) TestCommandCreateCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestArchiveCommandCmd() {
+func (s *WSCTLUnitTestSuite) TestArchiveCommandCmd() {
 	s.Run("Delete without errors", func() {
 		printer.Clean()
 		arg := "cmd1"
@@ -391,7 +389,7 @@ func (s *MmctlUnitTestSuite) TestArchiveCommandCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCommandListCmdF() {
+func (s *WSCTLUnitTestSuite) TestCommandListCmdF() {
 	s.Run("List all commands from all teams", func() {
 		printer.Clean()
 		team1ID := "team-id-1"
@@ -479,7 +477,7 @@ func (s *MmctlUnitTestSuite) TestCommandListCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCommandModifyCmd() {
+func (s *WSCTLUnitTestSuite) TestCommandModifyCmd() {
 	arg := "cmd1"
 	teamID := "example-team-id"
 	titleArg := "example-command-name"
@@ -762,7 +760,7 @@ func copyCommand(cmd *model.Command) *model.Command {
 	return &c
 }
 
-func (s *MmctlUnitTestSuite) TestCommandMoveCmd() {
+func (s *WSCTLUnitTestSuite) TestCommandMoveCmd() {
 	commandArg := "cmd1"
 	commandArgBogus := "bogus-command-id"
 	teamArg := "dest-team-id"
@@ -905,7 +903,7 @@ func (s *MmctlUnitTestSuite) TestCommandMoveCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCommandShowCmd() {
+func (s *WSCTLUnitTestSuite) TestCommandShowCmd() {
 	commandArg := "example-command-id"
 	commandArgBogus := "bogus-command-id"
 

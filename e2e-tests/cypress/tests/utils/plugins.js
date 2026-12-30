@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @id - plugin ID
  * @version - plugin version
  * @url - A URL where the plugin can be downloaded

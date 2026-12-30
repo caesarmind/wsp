@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useDispatch} from 'react-redux';
 
 import * as modalActions from 'actions/views/modals';

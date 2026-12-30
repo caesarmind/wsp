@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {DateTime} from 'luxon';
+﻿import {DateTime} from 'luxon';
 import React, {memo} from 'react';
 import type {FC, ReactNode, TimeHTMLAttributes} from 'react';
 

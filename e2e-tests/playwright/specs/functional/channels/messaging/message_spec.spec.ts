@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify consecutive messages from the same user keep a profile image only on the first one.

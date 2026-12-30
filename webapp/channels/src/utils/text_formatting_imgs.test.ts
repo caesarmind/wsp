@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import EmojiMap from 'utils/emoji_map';
+﻿import EmojiMap from 'utils/emoji_map';
 import * as Markdown from 'utils/markdown';
 import {formatText} from 'utils/text_formatting';
 

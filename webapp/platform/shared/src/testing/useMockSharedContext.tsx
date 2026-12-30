@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useMemo} from 'react';
+﻿import React, {useCallback, useMemo} from 'react';
 
 import {isSystemEmoji, type CustomEmoji, type Emoji, type SystemEmoji} from '@workspace/types/emojis';
 

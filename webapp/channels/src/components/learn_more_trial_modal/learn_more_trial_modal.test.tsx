@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import LearnMoreTrialModal from 'components/learn_more_trial_modal/learn_more_trial_modal';
 

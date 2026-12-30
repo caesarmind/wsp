@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {useRef, useMemo, memo, useEffect} from 'react';
 
 import {Client4} from 'workspace-redux/client';

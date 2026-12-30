@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify clearing every character from a text-only post and confirming deletion removes the post.

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useMemo} from 'react';
+﻿import {useMemo} from 'react';
 
 import type {PropertyField, PropertyValue} from '@workspace/types/properties';
 import {supportsOptions} from '@workspace/types/properties';

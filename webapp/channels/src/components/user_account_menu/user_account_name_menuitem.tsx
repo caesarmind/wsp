@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import {getCurrentUser} from 'workspace-redux/selectors/entities/users';

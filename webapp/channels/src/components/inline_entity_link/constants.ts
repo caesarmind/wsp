@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const InlineEntityTypes = {
+﻿export const InlineEntityTypes = {
     POST: 'POST',
     CHANNEL: 'CHANNEL',
     TEAM: 'TEAM',

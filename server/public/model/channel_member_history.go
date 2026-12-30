@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 type ChannelMemberHistory struct {
 	ChannelId string

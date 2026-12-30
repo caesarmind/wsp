@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {duration, expect, test, type ChannelsPage} from '@workspace/playwright-lib';
+﻿import {duration, expect, test, type ChannelsPage} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify changing timezone changes which posts match an on: date filter.

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ElementType} from 'react';
+﻿import type {ElementType} from 'react';
 import type {MessageDescriptor} from 'react-intl';
 
 // Data shapes produced by suggestion providers and consumed by SuggestionList.

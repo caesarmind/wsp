@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {checkDialogElementForError, checkIfErrorsMatchElements} from 'workspace-redux/utils/integration_utils';
+﻿import {checkDialogElementForError, checkIfErrorsMatchElements} from 'workspace-redux/utils/integration_utils';
 
 import TestHelper from '../../test/test_helper';
 

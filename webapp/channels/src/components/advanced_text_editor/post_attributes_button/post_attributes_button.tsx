@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useId, type JSX} from 'react';
+﻿import React, {memo, useId, type JSX} from 'react';
 import {useIntl} from 'react-intl';
 
 import {PlusIcon} from '@workspace/compass-icons/components';

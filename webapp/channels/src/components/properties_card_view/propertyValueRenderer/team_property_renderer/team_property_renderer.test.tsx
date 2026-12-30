@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {screen} from '@testing-library/react';
+﻿import {screen} from '@testing-library/react';
 import cloneDeep from 'lodash/cloneDeep';
 import React from 'react';
 

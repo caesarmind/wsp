@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package teams
+﻿package teams
 
 import (
 	"bytes"

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect} from 'react-redux';
+﻿import {connect} from 'react-redux';
 import type {ConnectedProps} from 'react-redux';
 
 import {getCurrentChannelId, makeGetChannel, makeGetChannelUnreadCount} from 'workspace-redux/selectors/entities/channels';

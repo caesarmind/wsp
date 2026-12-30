@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package email
+﻿package email
 
 import (
 	"sync/atomic"

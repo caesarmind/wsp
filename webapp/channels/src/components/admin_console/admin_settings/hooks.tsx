@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useState} from 'react';
+﻿import {useCallback, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import type {AdminConfig} from '@workspace/types/config';

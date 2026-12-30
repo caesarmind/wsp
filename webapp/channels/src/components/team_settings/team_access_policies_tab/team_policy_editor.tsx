@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import cloneDeep from 'lodash/cloneDeep';
+﻿import cloneDeep from 'lodash/cloneDeep';
 import React, {useState, useEffect, useMemo, useCallback} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 

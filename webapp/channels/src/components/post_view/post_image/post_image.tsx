@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback} from 'react';
+﻿import React, {useCallback} from 'react';
 import type {KeyboardEvent, MouseEvent} from 'react';
 
 import type {

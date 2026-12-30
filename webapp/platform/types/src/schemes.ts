@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type SchemeScope = 'team' | 'channel';
+﻿export type SchemeScope = 'team' | 'channel';
 export type Scheme = {
     id: string;
     name: string;

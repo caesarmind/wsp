@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessage} from 'react-intl';
+﻿import {defineMessage} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';
 
 import type {MentionDateRange, MentionType} from 'types/store/rhs';

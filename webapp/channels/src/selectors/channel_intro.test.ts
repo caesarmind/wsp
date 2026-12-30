@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 
 import type {GlobalState} from 'types/store';
 import type {ChannelIntroRegistration} from 'types/store/plugins';

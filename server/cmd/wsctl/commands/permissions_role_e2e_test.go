@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/client"
@@ -11,7 +9,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlE2ETestSuite) TestAssignUsersCmd() {
+func (s *WSCTLE2ETestSuite) TestAssignUsersCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})
@@ -64,7 +62,7 @@ func (s *MmctlE2ETestSuite) TestAssignUsersCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUnassignUsersCmd() {
+func (s *WSCTLE2ETestSuite) TestUnassignUsersCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})

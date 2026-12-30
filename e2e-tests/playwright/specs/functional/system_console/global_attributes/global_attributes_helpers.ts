@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 import type {PropertyField, PropertyFieldOptionPage} from '@workspace/types/properties';
 
 import {getAdminClient, licenseTier, test} from '@workspace/playwright-lib';

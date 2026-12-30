@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IntlShape} from 'react-intl';
+﻿import type {IntlShape} from 'react-intl';
 
 import * as limits from './limits';
 import * as wsBlock from './mm_block';

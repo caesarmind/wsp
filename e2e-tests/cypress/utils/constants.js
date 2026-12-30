@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const RESULTS_DIR = 'results';
+﻿const RESULTS_DIR = 'results';
 const MOCHAWESOME_REPORT_DIR = 'results/mochawesome-report';
 const AD_CYCLE_FILE = 'results/ad_cycle.json';
 

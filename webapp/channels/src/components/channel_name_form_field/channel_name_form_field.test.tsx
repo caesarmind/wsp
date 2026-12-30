@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import ChannelNameFormField from 'components/channel_name_form_field/channel_name_form_field';
 

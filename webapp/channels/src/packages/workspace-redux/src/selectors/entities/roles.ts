@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {ACCESS_CONTROL_ACTION_CHANNEL_MANAGEMENT_ACCESS, ACCESS_CONTROL_ACTION_CHANNEL_WRITE_ACCESS} from '@workspace/types/access_control';
+﻿import {ACCESS_CONTROL_ACTION_CHANNEL_MANAGEMENT_ACCESS, ACCESS_CONTROL_ACTION_CHANNEL_WRITE_ACCESS} from '@workspace/types/access_control';
 import type {GroupMembership, GroupPermissions} from '@workspace/types/groups';
 import type {Role} from '@workspace/types/roles';
 import type {GlobalState} from '@workspace/types/store';

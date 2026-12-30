@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classnames from 'classnames';
+﻿import classnames from 'classnames';
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import type {JSX, ReactNode} from 'react';
 import {FormattedMessage} from 'react-intl';

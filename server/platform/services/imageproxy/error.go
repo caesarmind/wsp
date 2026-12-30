@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package imageproxy
+﻿package imageproxy
 
 type Error struct {
 	error

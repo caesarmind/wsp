@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Decides whether to show a control, never whether to allow one: the server re-evaluates the PDP
+﻿// Decides whether to show a control, never whether to allow one: the server re-evaluates the PDP
 // on every request, so a stale decision costs a wrong affordance and nothing more.
 //
 // "Render-time" means cached per resource, not evaluated live. Fetched lazily on a miss — a

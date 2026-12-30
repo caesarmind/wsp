@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useLayoutEffect, useMemo, useState} from 'react';
+﻿import React, {useLayoutEffect, useMemo, useState} from 'react';
 import {shallowEqual, useDispatch, useSelector} from 'react-redux';
 
 import {Preferences} from 'workspace-redux/constants';

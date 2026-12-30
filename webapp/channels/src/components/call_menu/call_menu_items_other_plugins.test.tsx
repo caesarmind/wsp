@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useState} from 'react';
+﻿import React, {useEffect, useState} from 'react';
 
 import * as Menu from 'components/menu';
 

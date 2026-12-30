@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export {default as HierarchicalValueMenu} from './hierarchical_value_menu';
+﻿export {default as HierarchicalValueMenu} from './hierarchical_value_menu';
 export type {
     GraphFieldRef,
     HierarchicalValueMenuProps,

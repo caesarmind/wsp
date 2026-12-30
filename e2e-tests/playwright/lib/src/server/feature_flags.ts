@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@playwright/test';
+﻿import {test} from '@playwright/test';
 
 import {logTestcontainers} from '../containers/log';
 import {bootEnvMatches, restartWorkspaceContainer} from '../containers/stack';

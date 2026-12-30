@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@workspace/playwright-lib';
+﻿import {test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify deleting a root post while another user drafts a reply removes the original message and does not send the draft.

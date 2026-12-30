@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect, useMemo} from 'react';
+﻿import {useEffect, useMemo} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import type {UserPropertyField} from '@workspace/types/properties_user';

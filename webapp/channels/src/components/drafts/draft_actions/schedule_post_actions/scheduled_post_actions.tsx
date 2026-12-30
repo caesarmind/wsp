@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import moment from 'moment';
+﻿import moment from 'moment';
 import React, {memo, useCallback, useEffect} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';

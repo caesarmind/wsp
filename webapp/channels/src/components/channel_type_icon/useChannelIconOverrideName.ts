@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useSelector} from 'react-redux';
+﻿import {useSelector} from 'react-redux';
 
 import type {IconGlyphTypes} from '@workspace/compass-icons/IconGlyphs';
 import type {Channel} from '@workspace/types/channels';

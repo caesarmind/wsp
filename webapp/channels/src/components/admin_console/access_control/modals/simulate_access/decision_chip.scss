@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Styles for the decision chip family. The base `__rowChip` block is
+﻿// Styles for the decision chip family. The base `__rowChip` block is
 // reused by the single-action DecisionChip, the multi-action
 // StackedDecisionChip, and the per-session SessionStateChip — every
 // callsite varies only the modifier (`--allow`, `--deny`, …). Loaded

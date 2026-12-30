@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package sqlstore_test
+﻿package sqlstore_test
 
 import (
 	"flag"

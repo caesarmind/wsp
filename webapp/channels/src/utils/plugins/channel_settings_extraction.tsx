@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type React from 'react';
+﻿import type React from 'react';
 
 import {extractSettingsSchema, isRenderableComponent} from 'plugins/settings_schema/extract_settings_schema';
 

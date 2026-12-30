@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Editor} from '@tiptap/react';
+﻿import type {Editor} from '@tiptap/react';
 import React, {memo, useCallback, useEffect, useState} from 'react';
 import {useIntl, defineMessages} from 'react-intl';
 import styled from 'styled-components';

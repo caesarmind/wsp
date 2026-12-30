@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {
+﻿import {
     allOwnersAreUninstalledPlugins,
     CPA_FIELD_NAME_PATTERN,
     CPA_FIELD_NAME_RESERVED_WORDS,

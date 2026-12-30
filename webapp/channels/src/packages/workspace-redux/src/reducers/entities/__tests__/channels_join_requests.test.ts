@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ChannelJoinRequest, ChannelJoinRequestsState} from '@workspace/types/channels';
+﻿import type {ChannelJoinRequest, ChannelJoinRequestsState} from '@workspace/types/channels';
 
 import {ChannelTypes, UserTypes} from 'workspace-redux/action_types';
 

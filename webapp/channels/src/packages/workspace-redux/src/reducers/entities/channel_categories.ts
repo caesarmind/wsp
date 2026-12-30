@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {combineReducers} from 'redux';
+﻿import {combineReducers} from 'redux';
 
 import type {ChannelCategory} from '@workspace/types/channel_categories';
 import type {Channel} from '@workspace/types/channels';

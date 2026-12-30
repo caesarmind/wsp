@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {Redirect} from 'react-router-dom';
 
 import type {UserProfile} from '@workspace/types/users';

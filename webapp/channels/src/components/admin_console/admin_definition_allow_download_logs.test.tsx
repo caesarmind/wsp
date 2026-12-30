@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import AdminDefinition from './admin_definition';
+﻿import AdminDefinition from './admin_definition';
 import type {AdminDefinitionSetting} from './types';
 
 describe('AdminDefinition - AllowDownloadLogs permission guard', () => {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getRandomId} from '../../utils';
+﻿import {getRandomId} from '../../utils';
 import * as TIMEOUTS from '../../fixtures/timeouts';
 
 Cypress.Commands.add('uiCreateChannel', ({

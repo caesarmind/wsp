@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {GlobalState} from 'types/store';
+﻿import type {GlobalState} from 'types/store';
 
 export function isShowOnboardingTaskCompletion(state: GlobalState) {
     return state.views.onboardingTasks.isShowOnboardingTaskCompletion;

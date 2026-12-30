@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {
+﻿import {
     ACCESS_CONTROL_ACTION_DOWNLOAD_FILE,
     ACCESS_CONTROL_ACTION_MEMBERSHIP,
     ACCESS_CONTROL_ACTION_UPLOAD_FILE,

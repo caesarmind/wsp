@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {CDPSession, Page} from '@playwright/test';
+﻿import type {CDPSession, Page} from '@playwright/test';
 
 import {LicenseSkus, expect, test, testConfig} from '@workspace/playwright-lib';
 import type {PlaywrightExtended} from '@workspace/playwright-lib';

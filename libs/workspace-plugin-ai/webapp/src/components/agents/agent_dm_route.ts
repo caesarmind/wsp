@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // The Channels route of a DM, with an optional post id: `/:team/messages/:identifier(/:postid)`.
 // Anything else (the channel popout's `/_popout/channel/...`) is not one.

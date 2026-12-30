@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {GlobalState} from '@workspace/types/store';
+﻿import type {GlobalState} from '@workspace/types/store';
 
 import {getBrowserInfo} from 'workspace-redux/utils/browser_info';
 

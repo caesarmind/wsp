@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {decodeHtmlEntities} from './decode_html_entities';
+﻿import {decodeHtmlEntities} from './decode_html_entities';
 
 describe('decodeHtmlEntities', () => {
     describe('basic functionality', () => {

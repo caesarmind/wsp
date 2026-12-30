@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import MuiMenuList from '@mui/material/MenuList';
+﻿import MuiMenuList from '@mui/material/MenuList';
 import MuiPopover from '@mui/material/Popover';
 import type {PopoverActions} from '@mui/material/Popover';
 import classNames from 'classnames';

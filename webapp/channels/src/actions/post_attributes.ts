@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {
+﻿import {
     POST_ATTRIBUTES_PROPERTY_GROUP_NAME,
     POST_ATTRIBUTES_PROPERTY_OBJECT_TYPE,
 } from '@workspace/types/properties_post';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, getAdminClient, test} from '@workspace/playwright-lib';
+﻿import {expect, getAdminClient, test} from '@workspace/playwright-lib';
 
 const OBFUSCATED_SLUG_RE = /^[a-z0-9]{26}$/;
 

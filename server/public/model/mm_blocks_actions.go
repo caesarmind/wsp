@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Server-side definitions for the post.props.mm_blocks_actions registry that
+﻿// Server-side definitions for the post.props.mm_blocks_actions registry that
 // underpins the markdown-actions feature.
 package model
 

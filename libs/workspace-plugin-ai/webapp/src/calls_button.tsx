@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 import {doSummarizeTranscription} from './client';
 import {doSelectPost} from './hooks';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {execFile, execFileSync} from 'node:child_process';
+﻿import {execFile, execFileSync} from 'node:child_process';
 import {promisify} from 'node:util';
 
 import {WORKSPACE_FIXED_HOST_PORT, TESTCONTAINERS_LABEL_KEY, TESTCONTAINERS_LABEL_VALUE} from './constants';

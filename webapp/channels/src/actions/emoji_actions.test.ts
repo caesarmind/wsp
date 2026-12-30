@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {SystemEmoji} from '@workspace/types/emojis';
+﻿import type {SystemEmoji} from '@workspace/types/emojis';
 
 import * as PreferenceActions from 'workspace-redux/actions/preferences';
 

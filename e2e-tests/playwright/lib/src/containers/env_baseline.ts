@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {WORKSPACE_ALIAS, WORKSPACE_PORT} from './constants';
+﻿import {WORKSPACE_ALIAS, WORKSPACE_PORT} from './constants';
 
 // Test-oriented MM_* config the Workspace server container starts with by default,
 // merged under testConfig.serverEnv (WS_ENV) so callers can still override any of it.

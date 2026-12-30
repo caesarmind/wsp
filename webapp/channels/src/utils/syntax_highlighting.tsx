@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import hlJS from 'highlight.js/lib/core';
+﻿import hlJS from 'highlight.js/lib/core';
 
 import * as TextFormatting from 'utils/text_formatting';
 

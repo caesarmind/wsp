@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {renderWithContext, act, runPostRenderAct, screen} from 'tests/react_testing_utils';
 import {PostRequestTypes} from 'utils/constants';

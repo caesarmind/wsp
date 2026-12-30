@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Stricter than model.IsValidId (any 26 unicode letters or digits); accepts everything model.NewId emits.
 const ID_PATTERN = /^[a-z0-9]{26}$/;

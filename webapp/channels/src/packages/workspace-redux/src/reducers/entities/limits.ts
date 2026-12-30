@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {combineReducers} from 'redux';
+﻿import {combineReducers} from 'redux';
 
 import type {MMReduxAction} from 'workspace-redux/action_types';
 import {LimitsTypes} from 'workspace-redux/action_types';

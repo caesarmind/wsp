@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {Preferences} from 'workspace-redux/constants';
+﻿import {Preferences} from 'workspace-redux/constants';
 import type {LegacyThemeType, Theme, ThemeKey, ThemeType} from 'workspace-redux/selectors/entities/preferences';
 
 export function makeStyleFromTheme(getStyleFromTheme: (a: any) => any): (a: any) => any {

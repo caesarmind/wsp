@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useContext, useState} from 'react';
+﻿import React, {useCallback, useContext, useState} from 'react';
 import {useSelector} from 'react-redux';
 
 import {Button} from '@workspace/compass-ui/components/button';

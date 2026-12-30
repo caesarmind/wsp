@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useCallback} from 'react';
+﻿import React, {memo, useCallback} from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 
 import type {Group} from '@workspace/types/groups';

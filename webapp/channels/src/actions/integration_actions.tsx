@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IncomingWebhook, OutgoingWebhook, Command, OAuthApp, OutgoingOAuthConnection} from '@workspace/types/integrations';
+﻿import type {IncomingWebhook, OutgoingWebhook, Command, OAuthApp, OutgoingOAuthConnection} from '@workspace/types/integrations';
 
 import {IntegrationTypes} from 'workspace-redux/action_types';
 import {logError} from 'workspace-redux/actions/errors';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useMemo} from 'react';
+﻿import {useMemo} from 'react';
 import {useSelector} from 'react-redux';
 
 import type {RenderDecisionIdentifier, RenderPermissionEntry} from '@workspace/types/render_permissions';

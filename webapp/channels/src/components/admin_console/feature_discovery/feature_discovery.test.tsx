@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import FeatureDiscovery from 'components/admin_console/feature_discovery/feature_discovery';
 

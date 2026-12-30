@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {duration, expect, getUpgradeToServerImage, test as setup} from '@workspace/playwright-lib';
+﻿import {duration, expect, getUpgradeToServerImage, test as setup} from '@workspace/playwright-lib';
 
 import {readServerIdentity, readUpgradeBaseline} from './upgrade_fixtures';
 

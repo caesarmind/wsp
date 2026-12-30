@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect, type ConnectedProps} from 'react-redux';
+﻿import {connect, type ConnectedProps} from 'react-redux';
 
 import {Preferences} from 'workspace-redux/constants';
 import {createSelector} from 'workspace-redux/selectors/create_selector';

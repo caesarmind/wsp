@@ -1,4 +1,4 @@
-﻿  /api/v4/entities/card:
+﻿/api/v4/entities/card:
     get:
       tags:
         - entities

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import nock from 'nock';
+﻿import nock from 'nock';
 import React, {Profiler} from 'react';
 
 import {CollapsedThreads} from '@workspace/types/config';

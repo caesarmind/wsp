@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState, type JSX} from 'react';
+﻿import React, {useState, type JSX} from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import {SectionNotice} from '@workspace/compass-ui/components/section-notice';

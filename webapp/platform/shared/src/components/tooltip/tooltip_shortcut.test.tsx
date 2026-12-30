@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {screen} from '@testing-library/dom';
+﻿import {screen} from '@testing-library/dom';
 import React from 'react';
 
 import TooltipShortcut from './tooltip_shortcut';

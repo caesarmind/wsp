@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('should parse user and channel mentions from /show_mentions command text', async ({pw}) => {
     // # Setup

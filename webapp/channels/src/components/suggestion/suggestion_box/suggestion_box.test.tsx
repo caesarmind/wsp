@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useState} from 'react';
+﻿import React, {useCallback, useState} from 'react';
 
 import * as UserAgent from '@workspace/shared/utils/user_agent';
 

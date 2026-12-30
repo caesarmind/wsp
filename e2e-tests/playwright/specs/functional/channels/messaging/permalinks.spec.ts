@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, testConfig} from '@workspace/playwright-lib';
+﻿import {expect, test, testConfig} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify that clicking a post timestamp in the RHS or center channel highlights the post in the center channel.

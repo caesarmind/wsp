@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PublishedComponents} from './components';
+﻿import type {PublishedComponents} from './components';
 import type {PublishedEditorUtils} from './editor';
 import type {PublishedIsolatedFrameUtils} from './isolated_frames';
 import type {PublishedModalUtils} from './modals';

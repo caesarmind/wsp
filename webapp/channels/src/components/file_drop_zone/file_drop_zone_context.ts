@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createContext} from 'react';
+﻿import {createContext} from 'react';
 
 export type FileDropTarget = {
     container: HTMLElement | null;

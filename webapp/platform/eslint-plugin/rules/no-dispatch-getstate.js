@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export default {
+﻿export default {
     meta: {
         type: 'problem',
         fixable: 'code',

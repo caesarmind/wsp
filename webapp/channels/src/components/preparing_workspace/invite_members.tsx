@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState, useMemo, useEffect, useRef} from 'react';
+﻿import React, {useState, useMemo, useEffect, useRef} from 'react';
 import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 import {CSSTransition} from 'react-transition-group';
 

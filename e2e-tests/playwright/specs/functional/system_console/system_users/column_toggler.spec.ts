@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('MM-T5523-3 Should list the column names with checkboxes in the correct order', async ({pw}) => {
     const {adminUser} = await pw.initSetup();

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {it, validators} from './admin_definition_helpers';
+﻿import {it, validators} from './admin_definition_helpers';
 
 describe('AdminDefinitionHelpers - stateEqualsOrDefault', () => {
     test('should return true when state value equals expected value', () => {

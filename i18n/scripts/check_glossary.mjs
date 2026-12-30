@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Check i18n/glossary/ and i18n/style.json. The translation rules read both, so
+﻿// Check i18n/glossary/ and i18n/style.json. The translation rules read both, so
 // a malformed entry would quietly change what a translation is held to.
 //
 //   node i18n/scripts/check_glossary.mjs [--upstream <ref> | --base <rev>]

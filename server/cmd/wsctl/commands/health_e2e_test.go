@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"cmp"
@@ -20,7 +18,7 @@ import (
 
 // wsctl health check --packet on a server's Support Packet prints the findings wsctl health check
 // prints for that server, with wsctl's own latest-release fetch, rendering and resolved filtering.
-func (s *MmctlE2ETestSuite) TestHealthCheckPacketMatchesLiveFindings() {
+func (s *WSCTLE2ETestSuite) TestHealthCheckPacketMatchesLiveFindings() {
 	// The server and wsctl look up the latest release here instead of on GitHub.
 	latestRequests := serveLatestRelease(s.T(), healthTestRelease("v99.0.0"))
 	s.th = api4.SetupWithServerOptions(s.T(), []app.Option{app.LatestVersionURL(healthLatestVersionURL)})

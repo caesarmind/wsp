@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Bot} from '@workspace/types/bots';
+﻿import type {Bot} from '@workspace/types/bots';
 import {CategorySorting} from '@workspace/types/channel_categories';
 import type {ChannelCategory} from '@workspace/types/channel_categories';
 import type {Channel, ChannelMembership, ChannelNotifyProps, ChannelWithTeamData} from '@workspace/types/channels';

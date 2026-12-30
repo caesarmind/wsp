@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {screen} from '@testing-library/react';
+﻿import {screen} from '@testing-library/react';
 import type {ComponentProps} from 'react';
 import React from 'react';
 

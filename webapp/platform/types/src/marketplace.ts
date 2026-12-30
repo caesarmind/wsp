@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AppManifest} from './apps';
+﻿import type {AppManifest} from './apps';
 import type {PluginManifest} from './plugins';
 
 export type MarketplaceLabel = {

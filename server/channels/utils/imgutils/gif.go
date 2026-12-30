@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// This is a modified version, the original copyright was: Copyright (c) 2011
+﻿// This is a modified version, the original copyright was: Copyright (c) 2011
 // The Go Authors.
 
 package imgutils

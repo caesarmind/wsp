@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React from 'react';
 import {defineMessages, FormattedMessage, useIntl} from 'react-intl';
 import {Link} from 'react-router-dom';

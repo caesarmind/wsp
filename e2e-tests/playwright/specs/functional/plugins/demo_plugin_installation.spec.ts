@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {demoPluginId, demoPluginUrl, getPluginStatus, test, expect} from '@workspace/playwright-lib';
+﻿import {demoPluginId, demoPluginUrl, getPluginStatus, test, expect} from '@workspace/playwright-lib';
 
 test('should install and enable demo plugin from URL', async ({pw}) => {
     // # Create and navigate to channels page

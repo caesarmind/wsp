@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {CategorySorting} from '@workspace/types/channel_categories';
+﻿import {CategorySorting} from '@workspace/types/channel_categories';
 import type {Channel, ChannelMembership} from '@workspace/types/channels';
 
 import {insertWithoutDuplicates} from 'workspace-redux/utils/array_utils';

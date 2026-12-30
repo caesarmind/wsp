@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-Cypress.Commands.add('uiGetSwitchProductMenuButton', () => {
+﻿Cypress.Commands.add('uiGetSwitchProductMenuButton', () => {
     return cy.findByRole('button', {name: 'Open product menu'}).should('be.visible');
 });
 

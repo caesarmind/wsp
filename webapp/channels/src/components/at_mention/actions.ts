@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserProfile} from '@workspace/types/users';
+﻿import type {UserProfile} from '@workspace/types/users';
 
 import {getMissingProfilesByUsernames} from 'workspace-redux/actions/users';
 

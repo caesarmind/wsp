@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package asthelpers
+﻿package asthelpers
 
 import (
 	"go/ast"

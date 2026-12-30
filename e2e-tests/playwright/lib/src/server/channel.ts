@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel, ChannelType} from '@workspace/types/channels';
+﻿import type {Channel, ChannelType} from '@workspace/types/channels';
 
 type ChannelInput = {
     teamId: string;

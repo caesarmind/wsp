@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable @workspace/use-external-link */
+﻿/* eslint-disable @workspace/use-external-link */
 
 import React, {forwardRef} from 'react';
 

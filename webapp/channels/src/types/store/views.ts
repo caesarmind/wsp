@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 import type {MarketplaceApp, MarketplacePlugin} from '@workspace/types/marketplace';
 import type {CursorPaginationDirection, ReportDuration} from '@workspace/types/reports';
 import type {Team} from '@workspace/types/teams';

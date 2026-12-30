@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* global globalThis */
+﻿/* global globalThis */
 
 const {TestEnvironment} = require('jest-environment-jsdom');
 

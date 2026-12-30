@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator} from '@playwright/test';
+﻿import type {Locator} from '@playwright/test';
 
 /**
  * A Compass `Switch`. Interactions go through its `<label>`, which is what receives the click.

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {AnyAction} from 'redux';
+﻿import type {AnyAction} from 'redux';
 
 import type {RequestStatusType} from '@workspace/types/requests';
 

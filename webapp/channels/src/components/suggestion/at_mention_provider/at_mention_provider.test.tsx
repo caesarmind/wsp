@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import AtMentionProvider, {groupsGroup, membersGroup, nonMembersGroup, otherMembersGroup, specialMentionsGroup, defaultAgentGroup, type Props} from 'components/suggestion/at_mention_provider/at_mention_provider';
+﻿import AtMentionProvider, {groupsGroup, membersGroup, nonMembersGroup, otherMembersGroup, specialMentionsGroup, defaultAgentGroup, type Props} from 'components/suggestion/at_mention_provider/at_mention_provider';
 
 import Constants from 'utils/constants';
 import {TestHelper} from 'utils/test_helper';

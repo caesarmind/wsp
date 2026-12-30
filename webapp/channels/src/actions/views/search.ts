@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {SearchTypes} from 'utils/constants';
+﻿import {SearchTypes} from 'utils/constants';
 
 import type {ChannelListSearchFilters, ModalFilters, UserGridSearchFilters} from 'types/store/views';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as path from 'node:path';
+﻿import * as path from 'node:path';
 
 import {Namer} from '@parcel/plugin';
 import type {FilePath} from '@parcel/types';

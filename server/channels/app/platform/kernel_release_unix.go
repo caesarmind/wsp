@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build linux || darwin
+﻿//go:build linux || darwin
 
 package platform
 

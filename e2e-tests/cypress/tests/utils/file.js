@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Converts a file size in bytes into a human-readable string of the form '123MB'.
+﻿// Converts a file size in bytes into a human-readable string of the form '123MB'.
 export function fileSizeToString(bytes) {
     // it's unlikely that we'll have files bigger than this
     if (bytes > 1024 ** 4) {

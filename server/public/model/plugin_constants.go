@@ -1,10 +1,8 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 const (
 	PluginIdPlaybooks     = "playbooks"
-	PluginIdFocalboard    = "focalboard"
+	PluginIdBoards    = "Boards"
 	PluginIdApps          = "com.workspace.apps"
 	PluginIdCalls         = "com.workspace.calls"
 	PluginIdNPS           = "com.workspace.nps"

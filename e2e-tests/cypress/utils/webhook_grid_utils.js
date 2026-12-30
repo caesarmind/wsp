@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// This module builds its own element and dialog objects rather than reusing
+﻿// This module builds its own element and dialog objects rather than reusing
 // the builders in webhook_utils.js. The grid needs collapsible containers,
 // which those builders do not produce, and keeping it standalone leaves the
 // shared file untouched.

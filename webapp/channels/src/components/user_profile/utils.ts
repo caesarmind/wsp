@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import ColorContrastChecker from 'color-contrast-checker';
+﻿import ColorContrastChecker from 'color-contrast-checker';
 import ColorHash from 'color-hash';
 
 const REQUIRED_COLOR_RATIO = 4.5;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package export_passkey_coverage
+﻿package export_passkey_coverage
 
 import (
 	"net/http"

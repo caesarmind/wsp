@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {DateTime} from 'luxon';
+﻿import {DateTime} from 'luxon';
 import React, {memo, useCallback} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';

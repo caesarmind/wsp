@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * A channel attribute option that channels use can't be deleted, from the System
  * Console or the API, so no channel is left holding a value that no longer exists.
  */

@@ -1,4 +1,4 @@
-  "/api/v4/users/{user_id}/preferences":
+﻿"/api/v4/users/{user_id}/preferences":
     get:
       tags:
         - preferences

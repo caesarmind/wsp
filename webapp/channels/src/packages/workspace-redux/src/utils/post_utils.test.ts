@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Post, PostEmbed, PostEmbedType, PostType} from '@workspace/types/posts';
+﻿import type {Post, PostEmbed, PostEmbedType, PostType} from '@workspace/types/posts';
 import type {GlobalState} from '@workspace/types/store';
 
 import {PostTypes} from 'workspace-redux/constants/posts';

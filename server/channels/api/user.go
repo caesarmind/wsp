@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package api4
+﻿package api4
 
 import (
 	"cmp"
@@ -2397,7 +2395,7 @@ func loginWithDesktopToken(c *Context, w http.ResponseWriter, r *http.Request) {
 
 func loginCWS(c *Context, w http.ResponseWriter, r *http.Request) {
 	campaignToURL := map[string]string{
-		"focalboard": "/boards",
+		"Boards": "/boards",
 	}
 
 	useCaseToURL := map[string]string{

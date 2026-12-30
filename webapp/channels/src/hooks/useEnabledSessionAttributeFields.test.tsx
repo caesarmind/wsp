@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserPropertyField} from '@workspace/types/properties_user';
+﻿import type {UserPropertyField} from '@workspace/types/properties_user';
 
 import {fetchPropertyFields} from 'workspace-redux/actions/properties';
 

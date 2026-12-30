@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 import type {CommandArgs} from '@workspace/types/integrations';
 import type {Post} from '@workspace/types/posts';
 

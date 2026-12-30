@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act} from '@testing-library/react';
+﻿import {act} from '@testing-library/react';
 import {createMemoryHistory} from 'history';
 import React from 'react';
 

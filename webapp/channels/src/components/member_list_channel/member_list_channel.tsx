@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import * as UserAgent from '@workspace/shared/utils/user_agent';
 import type {Channel, ChannelStats, ChannelMembership} from '@workspace/types/channels';

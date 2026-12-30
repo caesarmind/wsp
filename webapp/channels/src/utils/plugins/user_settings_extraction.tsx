@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {extractSettingsSchema} from 'plugins/settings_schema/extract_settings_schema';
+﻿import {extractSettingsSchema} from 'plugins/settings_schema/extract_settings_schema';
 
 import type {
     PluginConfiguration,

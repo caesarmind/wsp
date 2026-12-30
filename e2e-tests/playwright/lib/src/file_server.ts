@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {fork, type ChildProcess} from 'node:child_process';
+﻿import {fork, type ChildProcess} from 'node:child_process';
 import path from 'node:path';
 
 import {test} from './test_fixture';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import rhsSuppressed from 'reducers/views/rhs_suppressed';
+﻿import rhsSuppressed from 'reducers/views/rhs_suppressed';
 
 import {ActionTypes} from 'utils/constants';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import {renderWithContext, screen} from 'tests/react_testing_utils';

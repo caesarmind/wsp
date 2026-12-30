@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useMemo} from 'react';
+﻿import React, {useMemo} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';
 import styled from 'styled-components';

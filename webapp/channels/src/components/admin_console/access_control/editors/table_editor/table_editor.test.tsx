@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {AccessControlVisualAST} from '@workspace/types/access_control';
 import type {FieldType} from '@workspace/types/properties';

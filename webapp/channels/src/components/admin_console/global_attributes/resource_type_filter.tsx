@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useMemo} from 'react';
+﻿import React, {useMemo} from 'react';
 import {defineMessages} from 'react-intl';
 
 import type {GlobalAttributeResourceType} from '@workspace/types/global_attributes';

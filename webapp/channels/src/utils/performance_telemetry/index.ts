@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const enum Mark {
+﻿export const enum Mark {
     ChannelLinkClicked = 'SidebarChannelLink#click',
     GlobalThreadsLinkClicked = 'GlobalThreadsLink#click',
     PostListLoaded = 'PostList#component',

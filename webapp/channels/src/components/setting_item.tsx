@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ReactNode} from 'react';
+﻿import type {ReactNode} from 'react';
 import React, {useRef} from 'react';
 
 import type SettingItemMinComponent from 'components/setting_item_min';

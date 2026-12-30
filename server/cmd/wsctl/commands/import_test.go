@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"archive/zip"
@@ -21,7 +19,7 @@ import (
 	"github.com/workspace/workspace/server/public/model"
 )
 
-func (s *MmctlUnitTestSuite) TestImportListAvailableCmdF() {
+func (s *WSCTLUnitTestSuite) TestImportListAvailableCmdF() {
 	s.Run("no imports", func() {
 		printer.Clean()
 		var mockImports []string
@@ -63,7 +61,7 @@ func (s *MmctlUnitTestSuite) TestImportListAvailableCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestImportListIncompleteCmdF() {
+func (s *WSCTLUnitTestSuite) TestImportListIncompleteCmdF() {
 	s.Run("no incomplete uploads", func() {
 		printer.Clean()
 		var mockUploads []*model.UploadSession
@@ -113,7 +111,7 @@ func (s *MmctlUnitTestSuite) TestImportListIncompleteCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestImportJobShowCmdF() {
+func (s *WSCTLUnitTestSuite) TestImportJobShowCmdF() {
 	s.Run("not found", func() {
 		printer.Clean()
 
@@ -269,7 +267,7 @@ func (s *MmctlUnitTestSuite) TestImportJobShowCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestImportJobListCmdF() {
+func (s *WSCTLUnitTestSuite) TestImportJobListCmdF() {
 	s.Run("no import jobs", func() {
 		printer.Clean()
 		var mockJobs []*model.Job
@@ -329,7 +327,7 @@ func (s *MmctlUnitTestSuite) TestImportJobListCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestImportProcessCmdF() {
+func (s *WSCTLUnitTestSuite) TestImportProcessCmdF() {
 	noCheckpoint := func() {
 		s.client.EXPECT().
 			GetJobs(context.TODO(), model.JobTypeImportProcess, model.JobStatusError, 0, 10).
@@ -707,7 +705,7 @@ func (s *MmctlUnitTestSuite) TestImportProcessCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestReadYesNo() {
+func (s *WSCTLUnitTestSuite) TestReadYesNo() {
 	// EOF is spelled as an empty reader: ReadString returns "" with io.EOF, which
 	// must fall back to the default rather than counting as an answer.
 	testCases := []struct {
@@ -739,7 +737,7 @@ func (s *MmctlUnitTestSuite) TestReadYesNo() {
 // (OOM, container restart) never transitioning to JobStatusError — only a
 // recovered Go panic does that. Without also checking JobStatusInProgress
 // jobs, a checkpoint saved by a crashed job would never be found on retry.
-func (s *MmctlUnitTestSuite) TestFindImportCheckpoint() {
+func (s *WSCTLUnitTestSuite) TestFindImportCheckpoint() {
 	importFile := "import.zip"
 
 	s.Run("finds checkpoint on a failed job", func() {
@@ -810,7 +808,7 @@ func (s *MmctlUnitTestSuite) TestFindImportCheckpoint() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestImportValidateCmdF() {
+func (s *WSCTLUnitTestSuite) TestImportValidateCmdF() {
 	importFilePath := filepath.Join(os.TempDir(), "import.zip")
 
 	importBase := `{"type":"version","version":1}
@@ -1112,7 +1110,7 @@ func (s *MmctlUnitTestSuite) TestImportValidateCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestDeleteImportCmdF() {
+func (s *WSCTLUnitTestSuite) TestDeleteImportCmdF() {
 	s.Run("delete command succeeds", func() {
 		printer.Clean()
 		s.client.

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type RemoteClusterInvite = {
+﻿export type RemoteClusterInvite = {
     remote_id: string;
     remote_team_id: string;
     site_url: string;

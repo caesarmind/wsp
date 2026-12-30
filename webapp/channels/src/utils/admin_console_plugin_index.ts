@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IntlShape, MessageDescriptor} from 'react-intl';
+﻿import type {IntlShape, MessageDescriptor} from 'react-intl';
 
 import type {PluginRedux, PluginSetting} from '@workspace/types/plugins';
 

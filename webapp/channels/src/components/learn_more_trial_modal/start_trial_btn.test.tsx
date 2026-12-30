@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import StartTrialBtn from 'components/learn_more_trial_modal/start_trial_btn';
 

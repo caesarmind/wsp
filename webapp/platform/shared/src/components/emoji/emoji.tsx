@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {KeyboardEvent, MouseEvent} from 'react';
+﻿import type {KeyboardEvent, MouseEvent} from 'react';
 import React from 'react';
 
 import {useEmojiByName} from '../../context/useEmojiByName';

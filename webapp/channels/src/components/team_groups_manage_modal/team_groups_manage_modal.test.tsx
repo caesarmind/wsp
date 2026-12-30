@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import TeamGroupsManageModal from 'components/team_groups_manage_modal/team_groups_manage_modal';
 

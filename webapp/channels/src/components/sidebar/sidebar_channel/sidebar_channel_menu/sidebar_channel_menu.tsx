@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useRef, memo, type JSX} from 'react';
+﻿import React, {useRef, memo, type JSX} from 'react';
 import {FormattedMessage, defineMessage, useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 

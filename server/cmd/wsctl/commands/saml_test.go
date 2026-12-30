@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -12,7 +10,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestSamlAuthDataReset() {
+func (s *WSCTLUnitTestSuite) TestSamlAuthDataReset() {
 	s.Run("Reset auth data without confirmation returns an error", func() {
 		cmd := &cobra.Command{}
 		err := samlAuthDataResetCmdF(s.client, cmd, nil)

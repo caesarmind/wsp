@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package refresh_materialized_views
+﻿package refresh_materialized_views
 
 import (
 	"github.com/workspace/workspace/server/public/model"

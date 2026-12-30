@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState, useMemo} from 'react';
+﻿import React, {useState, useMemo} from 'react';
 import {defineMessage, useIntl} from 'react-intl';
 
 import type {Channel} from '@workspace/types/channels';

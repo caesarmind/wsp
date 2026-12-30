@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {renderHookWithContext} from 'tests/react_testing_utils';
+﻿import {renderHookWithContext} from 'tests/react_testing_utils';
 
 import useFilterableChannels, {useTeamNames} from './use_filterable_channels';
 

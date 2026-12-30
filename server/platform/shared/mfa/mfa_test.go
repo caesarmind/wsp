@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package mfa
+﻿package mfa
 
 import (
 	"encoding/base32"

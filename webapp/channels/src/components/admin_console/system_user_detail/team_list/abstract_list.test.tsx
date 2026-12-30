@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {waitFor} from '@testing-library/react';
+﻿import {waitFor} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import React from 'react';
 

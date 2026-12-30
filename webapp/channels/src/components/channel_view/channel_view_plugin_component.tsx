@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect} from 'react';
+﻿import React, {useEffect} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import {markChannelAsRead} from 'workspace-redux/actions/channels';

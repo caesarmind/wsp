@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createHmac} from 'node:crypto';
+﻿import {createHmac} from 'node:crypto';
 
 import type {Client4} from '@workspace/client';
 

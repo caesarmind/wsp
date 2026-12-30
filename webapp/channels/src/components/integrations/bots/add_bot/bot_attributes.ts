@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MessageDescriptor} from 'react-intl';
+﻿import type {MessageDescriptor} from 'react-intl';
 
 import type {Bot} from '@workspace/types/bots';
 import type {UserPropertyField} from '@workspace/types/properties_user';

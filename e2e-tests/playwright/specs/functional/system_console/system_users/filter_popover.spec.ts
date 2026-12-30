@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('MM-T5521-7 Should be able to filter users with team filter', async ({pw}) => {
     const {adminUser, adminClient} = await pw.initSetup();

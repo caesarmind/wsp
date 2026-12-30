@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable no-underscore-dangle */
+﻿/* eslint-disable no-underscore-dangle */
 
 import memoizeOne from 'memoize-one';
 import {createElement, PureComponent, type JSX} from 'react';

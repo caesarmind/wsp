@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {GenericContainer, Wait} from 'testcontainers';
+﻿import {GenericContainer, Wait} from 'testcontainers';
 import type {StartedNetwork, StartedTestContainer} from 'testcontainers';
 
 import {

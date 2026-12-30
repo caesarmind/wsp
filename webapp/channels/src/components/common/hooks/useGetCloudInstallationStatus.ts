@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect, useState, useCallback} from 'react';
+﻿import {useEffect, useState, useCallback} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import {getLicense} from 'workspace-redux/selectors/entities/general';

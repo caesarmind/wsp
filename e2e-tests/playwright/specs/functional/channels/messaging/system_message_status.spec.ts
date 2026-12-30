@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@workspace/playwright-lib';
+﻿import {test} from '@workspace/playwright-lib';
 import type {PlaywrightExtended} from '@workspace/playwright-lib';
 
 /**

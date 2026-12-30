@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type HealthFindingSeverity = 'critical' | 'warning' | 'info';
+﻿export type HealthFindingSeverity = 'critical' | 'warning' | 'info';
 
 export type HealthFindingState = 'firing' | 'resolved' | 'unknown';
 

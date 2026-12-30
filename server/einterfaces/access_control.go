@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package einterfaces
+﻿package einterfaces
 
 // AccessControlServiceInterface is the interface that provides access control
 // services. It combines the PolicyAdministrationPointInterface and

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {useCallback, useRef, useState} from 'react';
 import {useIntl} from 'react-intl';
 import ReactSelect, {components} from 'react-select';

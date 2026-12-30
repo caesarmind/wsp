@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expirationScheduler} from './burn_on_read_expiration_scheduler';
+﻿import {expirationScheduler} from './burn_on_read_expiration_scheduler';
 
 describe('BurnOnReadExpirationScheduler', () => {
     let mockDispatch: jest.Mock;

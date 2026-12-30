@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {selectChannel} from 'workspace-redux/actions/channels';
+﻿import {selectChannel} from 'workspace-redux/actions/channels';
 import {getCurrentRelativeTeamUrl} from 'workspace-redux/selectors/entities/teams';
 
 import {SidebarSize} from 'components/resizable_sidebar/constants';

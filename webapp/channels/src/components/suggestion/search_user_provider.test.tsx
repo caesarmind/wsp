@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import Constants from 'utils/constants';
+﻿import Constants from 'utils/constants';
 import {TestHelper} from 'utils/test_helper';
 
 import SearchUserProvider from './search_user_provider';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MutableRefObject} from 'react';
+﻿import type {MutableRefObject} from 'react';
 import {useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState} from 'react';
 
 import {useDebounce} from 'hooks/useDebounce';

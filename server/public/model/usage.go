@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // Deprecated: the usage API has been removed.
 type PostsUsage struct {
@@ -19,7 +17,7 @@ type TeamsUsage struct {
 
 var InstalledIntegrationsIgnoredPlugins = map[string]struct{}{
 	PluginIdPlaybooks:     {},
-	PluginIdFocalboard:    {},
+	PluginIdBoards:    {},
 	PluginIdApps:          {},
 	PluginIdCalls:         {},
 	PluginIdNPS:           {},

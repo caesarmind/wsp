@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package cleanup_expired_access_tokens
+﻿package cleanup_expired_access_tokens
 
 import (
 	"github.com/workspace/workspace/server/public/model"

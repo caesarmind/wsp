@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type React from 'react';
+﻿import type React from 'react';
 
 import type {AnalyticsState} from '@workspace/types/admin';
 import type {Channel} from '@workspace/types/channels';

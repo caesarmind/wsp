@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useIntl} from 'react-intl';
 
 import SearchIcon from 'components/widgets/icons/search_icon';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AllowedIPRange} from './config';
+﻿import type {AllowedIPRange} from './config';
 
 export type CloudState = {
     subscription?: Subscription;

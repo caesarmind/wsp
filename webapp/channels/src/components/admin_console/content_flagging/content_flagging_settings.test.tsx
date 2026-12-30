@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {ContentFlaggingSettings} from '@workspace/types/config';
 import type {DeliveryTrackingConfig} from '@workspace/types/delivery_tracking';

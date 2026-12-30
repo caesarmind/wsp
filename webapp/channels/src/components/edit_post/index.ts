@@ -1,5 +1,3 @@
-﻿// See LICENSE.txt for license information.
-
-import EditPost from './edit_post';
+﻿import EditPost from './edit_post';
 
 export default EditPost;

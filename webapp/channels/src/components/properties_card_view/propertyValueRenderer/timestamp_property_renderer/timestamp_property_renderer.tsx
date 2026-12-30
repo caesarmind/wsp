@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type ComponentProps} from 'react';
+﻿import React, {type ComponentProps} from 'react';
 
 import type {PropertyValue} from '@workspace/types/properties';
 

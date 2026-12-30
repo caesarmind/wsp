@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {GlobeIcon, ShieldOutlineIcon, ArchiveLockOutlineIcon} from '@workspace/compass-icons/components';
+﻿import {GlobeIcon, ShieldOutlineIcon, ArchiveLockOutlineIcon} from '@workspace/compass-icons/components';
 
 import {compassIconForName} from './compass_icon_resolver';
 

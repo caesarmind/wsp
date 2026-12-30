@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect} from 'react';
+﻿import React, {useEffect} from 'react';
 import {Redirect, useHistory, useLocation} from 'react-router-dom';
 
 import type {ActionResult} from 'workspace-redux/types/actions';

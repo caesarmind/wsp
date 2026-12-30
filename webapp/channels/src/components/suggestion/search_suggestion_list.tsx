@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import type {Popover as BSPopover} from 'react-bootstrap';
 
 import Popover from 'components/widgets/popover';

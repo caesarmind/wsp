@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import * as ThemeUtils from 'workspace-redux/utils/theme_utils';
+﻿import * as ThemeUtils from 'workspace-redux/utils/theme_utils';
 import {getContrastingSimpleColor} from 'workspace-redux/utils/theme_utils';
 
 import {Preferences} from '../constants';

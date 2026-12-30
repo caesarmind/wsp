@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {HTMLAttributes} from 'react';
+﻿import type {HTMLAttributes} from 'react';
 import React, {useEffect, useRef, useState} from 'react';
 import {useSelector} from 'react-redux';
 

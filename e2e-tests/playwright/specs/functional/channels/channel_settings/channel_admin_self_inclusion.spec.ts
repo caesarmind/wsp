@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective Channel Settings → Access Control regression test for the
  * "Test access rule" results for top-level OR rules.
  * @reference WS-68538

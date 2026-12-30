@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Mock the singleton store before the module under test is imported, so the
+﻿// Mock the singleton store before the module under test is imported, so the
 // store.subscribe() side-effect at module-eval time uses the mock.
 jest.mock('stores/redux_store', () => ({
     __esModule: true,

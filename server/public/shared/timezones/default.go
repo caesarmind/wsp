@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package timezones
+﻿package timezones
 
 var DefaultSupportedTimezones = []string{
 	"Africa/Abidjan",

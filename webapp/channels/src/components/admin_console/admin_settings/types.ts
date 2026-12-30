@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AdminConfig, ClientLicense} from '@workspace/types/config';
+﻿import type {AdminConfig, ClientLicense} from '@workspace/types/config';
 import type {DeepPartial} from '@workspace/types/utilities';
 
 export type HandleSaveFunction = (config: DeepPartial<AdminConfig>, updateSettings: (id: string, value: unknown) => void) => void;

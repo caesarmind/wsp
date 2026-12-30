@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PublishedIsolatedFrameUtils} from '@workspace/shared/types/global';
+﻿import type {PublishedIsolatedFrameUtils} from '@workspace/shared/types/global';
 
 import {registerIsolatedFrame} from 'utils/isolated_frame_firewall';
 

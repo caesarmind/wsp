@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {WebSocketTypes} from 'workspace-redux/action_types';
+﻿import {WebSocketTypes} from 'workspace-redux/action_types';
 
 import configureStore from 'store';
 

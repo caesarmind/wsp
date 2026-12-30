@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {JSONContent, MarkdownToken} from '@tiptap/core';
+﻿import type {JSONContent, MarkdownToken} from '@tiptap/core';
 import {InputRule, Node, mergeAttributes} from '@tiptap/core';
 
 import {getImageSrc} from 'utils/post_utils';

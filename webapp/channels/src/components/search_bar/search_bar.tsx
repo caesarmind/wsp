@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {useEffect, useRef} from 'react';
 import type {ChangeEvent, CSSProperties, FormEvent, JSX} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';

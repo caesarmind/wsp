@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// <reference path="../support/index.d.ts" />
+﻿// <reference path="../support/index.d.ts" />
 
 // ***************************************************************
 // - [#] indicates a test step (e.g. # Go to a page)

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserProfile} from '@workspace/types/users';
+﻿import type {UserProfile} from '@workspace/types/users';
 
 import {addUserIdsForStatusFetchingPoll} from 'workspace-redux/actions/status_profile_polling';
 import {getStatusesByIds} from 'workspace-redux/actions/users';

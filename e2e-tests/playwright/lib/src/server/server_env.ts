@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@playwright/test';
+﻿import {test} from '@playwright/test';
 
 import {SUBPATH_DEFAULT} from '../containers/constants';
 import {bootEnvMatches, restartWorkspaceContainer} from '../containers/stack';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {combine} from '@atlaskit/pragmatic-drag-and-drop/combine';
+﻿import {combine} from '@atlaskit/pragmatic-drag-and-drop/combine';
 import {draggable, dropTargetForElements} from '@atlaskit/pragmatic-drag-and-drop/element/adapter';
 import {setCustomNativeDragPreview} from '@atlaskit/pragmatic-drag-and-drop/element/set-custom-native-drag-preview';
 import {preserveOffsetOnSource} from '@atlaskit/pragmatic-drag-and-drop/utils/preserve-offset-on-source';

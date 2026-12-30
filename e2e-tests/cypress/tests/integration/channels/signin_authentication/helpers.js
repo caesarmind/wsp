@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import timeouts from '@/fixtures/timeouts';
+﻿import timeouts from '@/fixtures/timeouts';
 
 export function fillCredentialsForUser(user) {
     cy.wait(timeouts.TWO_SEC);

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-Cypress.Commands.add('uiOpenProfileModal', (section = '') => {
+﻿Cypress.Commands.add('uiOpenProfileModal', (section = '') => {
     // # Open profile settings modal
     cy.uiOpenUserMenu('Profile');
 

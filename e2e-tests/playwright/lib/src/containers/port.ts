@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import net from 'node:net';
+﻿import net from 'node:net';
 
 import {logTestcontainers} from './log';
 import {describeDockerPortHolder} from './orphans';

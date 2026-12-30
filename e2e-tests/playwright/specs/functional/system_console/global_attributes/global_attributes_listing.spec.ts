@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Global Attributes access gate and attribute listing.
  * Visibility is gated by an Enterprise-tier license.
  * Once past the gate, the page lists every access_control/template property field on the server.

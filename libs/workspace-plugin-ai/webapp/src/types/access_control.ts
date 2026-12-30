@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Server JSON shapes (model.AccessControlPolicy et al.) used by the ABAC
 // policy editor. Field names are snake_case as serialized by Go. Everything

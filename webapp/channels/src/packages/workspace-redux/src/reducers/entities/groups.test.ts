@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Group} from '@workspace/types/groups';
+﻿import type {Group} from '@workspace/types/groups';
 
 import {GroupTypes} from 'workspace-redux/action_types';
 import reducer from 'workspace-redux/reducers/entities/groups';

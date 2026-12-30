@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// A '…' / "…" literal or a // comment. Matched left to right, so a quote inside a comment,
+﻿// A '…' / "…" literal or a // comment. Matched left to right, so a quote inside a comment,
 // or // inside a literal, belongs to the token it sits in. An unterminated literal runs to
 // the end of its line. Raw and triple-quoted strings are not modeled.
 const LITERAL_OR_COMMENT = String.raw`"(?:[^"\\\n\r]|\\.)*"?|'(?:[^'\\\n\r]|\\.)*'?|//[^\n]*`;

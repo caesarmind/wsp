@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type ComponentType, type MouseEvent, type ReactNode} from 'react';
+﻿import React, {type ComponentType, type MouseEvent, type ReactNode} from 'react';
 import {useDispatch} from 'react-redux';
 
 import {Button, type ButtonAppearance, type ButtonEmphasis, type ButtonSize} from '@workspace/compass-ui/components/button';

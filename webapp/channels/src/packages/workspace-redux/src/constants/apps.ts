@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {AppCallResponseType, AppExpandLevel, AppFieldType, CollapsibleConfig} from '@workspace/types/apps';
+﻿import type {AppCallResponseType, AppExpandLevel, AppFieldType, CollapsibleConfig} from '@workspace/types/apps';
 
 export const AppBindingLocations = {
     POST_MENU_ITEM: '/post_menu',

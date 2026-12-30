@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import MuiMenuItem from '@mui/material/MenuItem';
+﻿import MuiMenuItem from '@mui/material/MenuItem';
 import type {MenuItemProps as MuiMenuItemProps} from '@mui/material/MenuItem';
 import MuiMenuList from '@mui/material/MenuList';
 import {styled} from '@mui/material/styles';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import marked from 'marked';
+﻿import marked from 'marked';
 
 import * as TextFormatting from 'utils/text_formatting';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Team} from './teams';
+﻿import type {Team} from './teams';
 import type {IDMappedObjects, RelationOneToManyUnique, RelationOneToOne} from './utilities';
 
 // e.g.

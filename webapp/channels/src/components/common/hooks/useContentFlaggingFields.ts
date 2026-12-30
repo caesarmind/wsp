@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ContentFlaggingConfig} from '@workspace/types/content_flagging';
+﻿import type {ContentFlaggingConfig} from '@workspace/types/content_flagging';
 import type {NameMappedPropertyFields, PropertyValue} from '@workspace/types/properties';
 
 import {

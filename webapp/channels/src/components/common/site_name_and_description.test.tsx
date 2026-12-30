@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import SiteNameAndDescription from 'components/common/site_name_and_description';
 

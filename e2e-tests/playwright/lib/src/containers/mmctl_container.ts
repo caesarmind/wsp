@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {execFile} from 'node:child_process';
+﻿import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 
 import {GenericContainer} from 'testcontainers';
@@ -12,11 +10,11 @@ import {testConfig} from '@/test_config';
 
 const execFileAsync = promisify(execFile);
 
-const MMCTL_ENTRYPOINT = '/workspace/bin/wsctl';
-const MMCTL_CONFIG_DIR = '/tmp/wsctl-xdg';
-const MMCTL_CREDENTIALS_NAME = 'e2e';
+const WSCTL_ENTRYPOINT = '/workspace/bin/wsctl';
+const WSCTL_CONFIG_DIR = '/tmp/wsctl-xdg';
+const WSCTL_CREDENTIALS_NAME = 'e2e';
 
-export type MmctlResult = {
+export type WSCTLResult = {
     exitCode: number;
     output: string;
 };
@@ -27,8 +25,8 @@ export type MmctlResult = {
 // wsctl reads into Client4.AuthToken.
 function buildCredentialsFileContent(username: string, authToken: string): string {
     const credentialsList = {
-        [MMCTL_CREDENTIALS_NAME]: {
-            name: MMCTL_CREDENTIALS_NAME,
+        [WSCTL_CREDENTIALS_NAME]: {
+            name: WSCTL_CREDENTIALS_NAME,
             username,
             authToken,
             authMethod: 'T',
@@ -85,7 +83,7 @@ async function waitForExitCode(containerId: string): Promise<number> {
  * worker process, a different OS process from the one that created the network, so getNetwork()'s
  * in-process cache would create a second, unrelated network instead of finding the real one.
  */
-export async function runMmctl(args: string[], username: string, authToken: string): Promise<MmctlResult> {
+export async function runWSCTL(args: string[], username: string, authToken: string): Promise<WSCTLResult> {
     if (!testConfig.testcontainersNetworkName) {
         throw new Error(
             'No Testcontainers network name available (PW_TESTCONTAINERS_NETWORK_NAME) — is PW_USE_TESTCONTAINERS=true?',
@@ -96,14 +94,14 @@ export async function runMmctl(args: string[], username: string, authToken: stri
         .withPlatform('linux/amd64') // The published server images are amd64-only.
         .withNetworkMode(testConfig.testcontainersNetworkName)
         .withLabels(TESTCONTAINERS_LABELS)
-        .withEnvironment({XDG_CONFIG_HOME: MMCTL_CONFIG_DIR})
+        .withEnvironment({XDG_CONFIG_HOME: WSCTL_CONFIG_DIR})
         .withCopyContentToContainer([
             {
                 content: buildCredentialsFileContent(username, authToken),
-                target: `${MMCTL_CONFIG_DIR}/wsctl/config`,
+                target: `${WSCTL_CONFIG_DIR}/wsctl/config`,
             },
         ])
-        .withEntrypoint([MMCTL_ENTRYPOINT])
+        .withEntrypoint([WSCTL_ENTRYPOINT])
         .withCommand(args)
         .withWaitStrategy(new NoOpWaitStrategy())
         .withStartupTimeout(60_000)
@@ -122,15 +120,15 @@ export async function runMmctl(args: string[], username: string, authToken: stri
  * Runs wsctl inside the already-running server container over its `--local` unix socket
  * (enabled by SERVER_ENV_BASELINE's WS_SERVICESETTINGS_ENABLELOCALMODE).
  *
- * Unlike runMmctl(), this needs no admin session, which makes it the only way to change server
+ * Unlike runWSCTL(), this needs no admin session, which makes it the only way to change server
  * config before global setup creates the first user.
  */
-export async function runMmctlLocal(args: string[]): Promise<MmctlResult> {
+export async function runWSCTLLocal(args: string[]): Promise<WSCTLResult> {
     if (!testConfig.workspaceContainerId) {
         throw new Error('No running Workspace container to exec wsctl --local in.');
     }
 
-    const execArgs = ['exec', testConfig.workspaceContainerId, MMCTL_ENTRYPOINT, '--local', ...args];
+    const execArgs = ['exec', testConfig.workspaceContainerId, WSCTL_ENTRYPOINT, '--local', ...args];
     try {
         const {stdout, stderr} = await execFileAsync('docker', execArgs, {timeout: 60_000});
         return {exitCode: 0, output: `${stdout}${stderr}`};

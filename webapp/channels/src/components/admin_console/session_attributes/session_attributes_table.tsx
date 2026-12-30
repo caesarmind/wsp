@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createColumnHelper, getCoreRowModel, getSortedRowModel, useReactTable, type ColumnDef} from '@tanstack/react-table';
+﻿import {createColumnHelper, getCoreRowModel, getSortedRowModel, useReactTable, type ColumnDef} from '@tanstack/react-table';
 import type {ComponentType, CSSProperties} from 'react';
 import React, {useMemo} from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';

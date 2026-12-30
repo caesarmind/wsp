@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import isNil from 'lodash/isNil';
+﻿import isNil from 'lodash/isNil';
 import React, {type JSX} from 'react';
 import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';

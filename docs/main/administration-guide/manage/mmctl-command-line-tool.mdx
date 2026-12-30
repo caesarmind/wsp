@@ -161,9 +161,9 @@ When trying to use local mode with wsctl, ensure you're using the same user when
 
 From Workspace v10.8, when no authentication credentials are found in the authentication configuration, wsctl automatically assumes local mode, eliminating the need to manually append the `--local` flag to the command you want to use. When valid credentials exist, Workspace will continue to validate them as expected.
 
-Prior to Workspace v10.8, you must append `--local` to the command you want to use, or set the environment variable as `MMCTL_LOCAL=true`.
+Prior to Workspace v10.8, you must append `--local` to the command you want to use, or set the environment variable as `WSCTL_LOCAL=true`.
 
-To use a socket file other than the default, you need to set the environment variable to `MMCTL_LOCAL_SOCKET_PATH`. This file must match the [server configuration setting](/administration-guide/configure/experimental-configuration-settings#enable-local-mode-socket-location).
+To use a socket file other than the default, you need to set the environment variable to `WSCTL_LOCAL_SOCKET_PATH`. This file must match the [server configuration setting](/administration-guide/configure/experimental-configuration-settings#enable-local-mode-socket-location).
 
 ## Running wsctl tests
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// The plugintest package provides mocks that can be used to test plugins.
+﻿// The plugintest package provides mocks that can be used to test plugins.
 //
 // The mocks are created using testify's mock package:
 // https://godoc.org/github.com/stretchr/testify/mock

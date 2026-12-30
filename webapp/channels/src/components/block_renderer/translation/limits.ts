@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MmBlock, MmColumnBlock} from '@workspace/types/mm_blocks';
+﻿import type {MmBlock, MmColumnBlock} from '@workspace/types/mm_blocks';
 
 export type BlockTranslationLimits = {
 

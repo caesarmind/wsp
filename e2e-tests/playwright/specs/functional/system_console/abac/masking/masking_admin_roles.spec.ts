@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {ChannelsPage, expect, test, enableABAC, navigateToABACPage} from '@workspace/playwright-lib';
+﻿import {ChannelsPage, expect, test, enableABAC, navigateToABACPage} from '@workspace/playwright-lib';
 
 import {
     assignChannelsToPolicy,

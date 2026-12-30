@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export {default as UserAttributeField} from './user_attribute_field';
+﻿export {default as UserAttributeField} from './user_attribute_field';
 export type {UserAttributeFieldProps} from './user_attribute_field';
 export {default as UserAttributeFields} from './user_attribute_fields';
 export type {UserAttributeFieldsProps} from './user_attribute_fields';

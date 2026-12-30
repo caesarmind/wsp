@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import ColorContrastChecker from 'color-contrast-checker';
+﻿import ColorContrastChecker from 'color-contrast-checker';
 
 import {cachedUserNameColors, generateColor} from './utils';
 

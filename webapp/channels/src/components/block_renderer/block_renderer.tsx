@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Block Renderer for the Interactive Messages framework.
+﻿// Block Renderer for the Interactive Messages framework.
 //
 // Consumes normalized `MmBlock[]` and maps each block type to its
 // corresponding React component. Built on top of existing product components

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {GenericContainer, Wait} from 'testcontainers';
+﻿import {GenericContainer, Wait} from 'testcontainers';
 import type {StartedNetwork, StartedTestContainer} from 'testcontainers';
 
 import {AZURITE_ALIAS, AZURITE_BLOB_PORT, TESTCONTAINERS_LABELS} from './constants';

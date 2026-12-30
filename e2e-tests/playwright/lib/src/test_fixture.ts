@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Browser, Page} from '@playwright/test';
+﻿import type {Browser, Page} from '@playwright/test';
 import {test as base} from '@playwright/test';
 import type {AxeResults} from 'axe-core';
 import {AxeBuilder} from '@axe-core/playwright';
@@ -47,7 +45,7 @@ import {
     ensureKeycloakOpenId,
     ensureLocalFile,
     ensureMinio,
-    ensureMmctl,
+    ensureWSCTL,
     ensureOpenldap,
     ensureOpensearch,
     ensurePostgresSearch,
@@ -79,7 +77,7 @@ import {
     resetRoles,
     restorePendingConfigPatches,
     rewriteCompletion,
-    runMmctl,
+    runWSCTL,
     samlServerConfig,
     saveUpgradePhaseLogs,
     setDefaultOnboardingPreferences,
@@ -234,7 +232,7 @@ export class PlaywrightExtended {
     readonly ensureKeycloakOpenId;
     readonly ensureLocalFile;
     readonly ensureMinio;
-    readonly ensureMmctl;
+    readonly ensureWSCTL;
     readonly ensureOpenldap;
     readonly ensureOpensearch;
     readonly ensurePostgresSearch;
@@ -254,7 +252,7 @@ export class PlaywrightExtended {
     readonly listMinioObjectKeys;
     readonly openidServerConfig;
     readonly opensearchServerConfig;
-    readonly runMmctl;
+    readonly runWSCTL;
     readonly samlServerConfig;
     readonly setKeycloakUserAttributes;
     readonly suspendKeycloakUser;
@@ -369,7 +367,7 @@ export class PlaywrightExtended {
         this.ensureKeycloakOpenId = ensureKeycloakOpenId;
         this.ensureLocalFile = ensureLocalFile;
         this.ensureMinio = ensureMinio;
-        this.ensureMmctl = ensureMmctl;
+        this.ensureWSCTL = ensureWSCTL;
         this.ensureOpenldap = ensureOpenldap;
         this.ensureOpensearch = ensureOpensearch;
         this.ensurePostgresSearch = ensurePostgresSearch;
@@ -389,7 +387,7 @@ export class PlaywrightExtended {
         this.listMinioObjectKeys = listMinioObjectKeys;
         this.openidServerConfig = openidServerConfig;
         this.opensearchServerConfig = opensearchServerConfig;
-        this.runMmctl = runMmctl;
+        this.runWSCTL = runWSCTL;
         this.samlServerConfig = samlServerConfig;
         this.setKeycloakUserAttributes = setKeycloakUserAttributes;
         this.suspendKeycloakUser = suspendKeycloakUser;

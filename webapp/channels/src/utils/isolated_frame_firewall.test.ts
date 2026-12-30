@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {installIsolatedFrameFirewall, registerIsolatedFrame, resetIsolatedFrameFirewall} from './isolated_frame_firewall';
+﻿import {installIsolatedFrameFirewall, registerIsolatedFrame, resetIsolatedFrameFirewall} from './isolated_frame_firewall';
 
 function addFrame(parent: Document = document): HTMLIFrameElement {
     const frame = parent.createElement('iframe');

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from './ai_bridge_fixture';
+﻿import {expect, test} from './ai_bridge_fixture';
 import {createUnreadChannelFixture, setupRecapBridge} from './recaps_helpers';
 
 const MONDAY = 1 << 1;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback} from 'react';
+﻿import React, {useCallback} from 'react';
 import {defineMessage, useIntl} from 'react-intl';
 
 import type {Channel} from '@workspace/types/channels';

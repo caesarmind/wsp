@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Host side of the HTML artifact postMessage protocol v1. The artifact runs in
 // an opaque-origin sandboxed iframe; everything it sends is untrusted. This

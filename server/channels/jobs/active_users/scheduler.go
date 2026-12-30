@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package active_users
+﻿package active_users
 
 import (
 	"time"

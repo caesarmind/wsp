@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Recap, ScheduledRecap, ScheduledRecapInput, RecapLimitStatus} from '@workspace/types/recaps';
+﻿import type {Recap, ScheduledRecap, ScheduledRecapInput, RecapLimitStatus} from '@workspace/types/recaps';
 
 import {RecapTypes} from 'workspace-redux/action_types';
 import {logError} from 'workspace-redux/actions/errors';

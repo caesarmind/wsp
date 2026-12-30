@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Channel-guard dispatch helpers.
+﻿// Channel-guard dispatch helpers.
 //
 // Each runGuarded<Hook> helper implements two-phase plugin dispatch: Phase A fans out to non-guard
 // plugins via RunMultiHookExcluding (fail-open, preserving RunMultiHook semantics — when guards is

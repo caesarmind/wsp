@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import hoistNonReactStatics from 'hoist-non-react-statics';
+﻿import hoistNonReactStatics from 'hoist-non-react-statics';
 import React, {useContext} from 'react';
 import {IntlContext} from 'react-intl';
 import type {IntlShape} from 'react-intl';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {findMatchingRegistration} from 'utils/channel_matchers';
+﻿import {findMatchingRegistration} from 'utils/channel_matchers';
 import {createPluginErrorLog} from 'utils/plugin_error_log';
 
 import type {GlobalState} from 'types/store';

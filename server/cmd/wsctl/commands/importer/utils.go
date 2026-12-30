@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package importer
+﻿package importer
 
 import (
 	"encoding/json"

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import path from 'node:path';
+﻿import path from 'node:path';
 
 import type {Client4} from '@workspace/client';
 import type {ChannelBookmark} from '@workspace/types/channel_bookmarks';

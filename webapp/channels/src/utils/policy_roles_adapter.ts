@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Role} from '@workspace/types/roles';
+﻿import type {Role} from '@workspace/types/roles';
 
 import {Permissions} from 'workspace-redux/constants/index';
 

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package pluginmcp helps Workspace plugins expose MCP tools to the Agents
 // plugin. It handles tool-name namespacing, inter-plugin request checks, and

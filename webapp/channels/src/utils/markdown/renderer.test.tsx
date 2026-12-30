@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import Renderer from './renderer';
+﻿import Renderer from './renderer';
 
 describe('code', () => {
     test('too many tokens result in no search rendering', () => {

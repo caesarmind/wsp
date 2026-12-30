@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {installMessageChannel} from 'tests/helpers/message_channel';
+﻿import {installMessageChannel} from 'tests/helpers/message_channel';
 
 import Constants from './constants';
 import {canHighlightCode, highlight, renderLineNumbers} from './syntax_highlighting';

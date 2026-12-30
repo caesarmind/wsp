@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessages, type IntlShape} from 'react-intl';
+﻿import {defineMessages, type IntlShape} from 'react-intl';
 
 const messages = defineMessages({
     time: {

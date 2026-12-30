@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // AppError is a mock of Workspace's AppError type for testing
 type AppError struct {

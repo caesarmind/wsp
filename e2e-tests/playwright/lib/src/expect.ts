@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect as baseExpect} from '@playwright/test';
+﻿import {expect as baseExpect} from '@playwright/test';
 import type {Locator, Page} from '@playwright/test';
 
 import {testConfig} from './test_config';

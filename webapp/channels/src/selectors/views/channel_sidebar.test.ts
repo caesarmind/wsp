@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChannelCategory} from '@workspace/types/channel_categories';
+﻿import type {ChannelCategory} from '@workspace/types/channel_categories';
 
 import {Preferences} from 'workspace-redux/constants';
 import {getPreferenceKey} from 'workspace-redux/utils/preference_utils';

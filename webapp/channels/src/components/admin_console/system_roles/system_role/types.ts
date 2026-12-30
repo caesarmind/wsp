@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type ReadAccess = 'read';
+﻿export type ReadAccess = 'read';
 export const readAccess: ReadAccess = 'read';
 export type WriteAccess = 'write';
 export const writeAccess: WriteAccess = 'write';

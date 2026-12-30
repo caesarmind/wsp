@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type EmojiCategory =
+﻿export type EmojiCategory =
     'recent' |
     'searchResults' |
     'smileys-emotion' |

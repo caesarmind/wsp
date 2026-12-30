@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {LogObject} from '@workspace/types/admin';
+﻿import type {LogObject} from '@workspace/types/admin';
 
 // "2026-10-20 11:39:58.721 +02:00" isn't ISO 8601, and Safari can't parse it
 export function parseLogTimestamp(timestamp: string): number {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useSelector} from 'react-redux';
+﻿import {useSelector} from 'react-redux';
 
 import {ACCESS_CONTROL_ACTION_CREATE_BURN_ON_READ} from '@workspace/types/access_control';
 

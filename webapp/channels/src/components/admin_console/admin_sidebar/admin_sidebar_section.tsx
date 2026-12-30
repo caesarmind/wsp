@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {type JSX} from 'react';
 
 import BlockableLink from 'components/admin_console/blockable_link';

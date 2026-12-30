@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package app
+﻿package app
 
 import (
 	"net/http"
@@ -106,7 +104,7 @@ func (ch *Channels) getClusterPluginStatuses() (model.PluginStatuses, *model.App
 // demand instead. The signal is sent reliably (TCP) and only to system admins (ContainsSensitiveData).
 func (ch *Channels) notifyPluginStatusesChanged() {
 	message := model.NewWebSocketEvent(model.WebsocketEventPluginStatusesChanged, "", "", "", nil, "")
-	// Compatibility shim: some clients (e.g. the Boards/Focalboard plugin) call array methods on
+	// Compatibility shim: some clients (e.g. the Boards/Boards plugin) call array methods on
 	// plugin_statuses, so include an empty (non-nil, to serialize as [] rather than null) slice
 	// rather than omitting the field. The payload is intentionally always empty.
 	message.Add("plugin_statuses", model.PluginStatuses{})

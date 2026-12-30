@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useRef, useState} from 'react';
+﻿import React, {useRef, useState} from 'react';
 import {useIntl} from 'react-intl';
 
 import WorkspaceLogo from 'components/widgets/icons/workspace_logo';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {fetchAndCompareVersion} from './updates';
+﻿import {fetchAndCompareVersion} from './updates';
 
 import {ItemStatus} from '../dashboard.type';
 

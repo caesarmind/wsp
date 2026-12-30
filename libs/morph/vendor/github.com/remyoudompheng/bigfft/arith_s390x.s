@@ -1,5 +1,4 @@
-
-// Trampolines to math/big assembly implementations.
+﻿// Trampolines to math/big assembly implementations.
 
 #include "textflag.h"
 

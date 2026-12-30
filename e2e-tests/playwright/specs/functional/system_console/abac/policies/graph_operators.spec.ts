@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * E2E tests for graph hierarchy operators in the Membership Policy editor.
  *
  * When the selected attribute is of type `graph`, the simple-mode operator

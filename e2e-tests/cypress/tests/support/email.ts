@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getEmailUrl, splitEmailBodyText} from '../utils';
+﻿import {getEmailUrl, splitEmailBodyText} from '../utils';
 
 /**
 * getRecentEmail is a task to get email from email service provider

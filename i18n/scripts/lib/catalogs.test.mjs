@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import assert from 'node:assert/strict';
+﻿import assert from 'node:assert/strict';
 import path from 'node:path';
 import {describe, test} from 'node:test';
 import {fileURLToPath} from 'node:url';

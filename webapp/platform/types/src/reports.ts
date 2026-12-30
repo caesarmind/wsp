@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserProfile} from './users';
+﻿import type {UserProfile} from './users';
 
 export enum UserReportSortColumns {
     username = 'Username',

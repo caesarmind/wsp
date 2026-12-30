@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// A release branch cut before master's translation run, then synced with
+﻿// A release branch cut before master's translation run, then synced with
 // master: plan_translations.mjs --sync takes what master translated, and
 // a fix master made since, with no translator; finalize.mjs records the commit;
 // check_changes.mjs holds the branch to exactly that.

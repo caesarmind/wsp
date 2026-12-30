@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 type GlobalRetentionPolicy struct {
 	MessageDeletionEnabled bool  `json:"message_deletion_enabled"`

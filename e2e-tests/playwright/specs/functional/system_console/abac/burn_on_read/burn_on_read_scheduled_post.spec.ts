@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * A scheduled burn-on-read post allowed by policy is delivered as burn-on-read when the
  * send job fires.
  *

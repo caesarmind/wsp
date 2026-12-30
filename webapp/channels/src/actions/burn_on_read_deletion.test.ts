@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {PostTypes} from 'workspace-redux/action_types';
+﻿import {PostTypes} from 'workspace-redux/action_types';
 import {Client4} from 'workspace-redux/client';
 
 import * as Actions from './burn_on_read_deletion';

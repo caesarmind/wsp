@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 import type {ChannelsPage, PlaywrightExtended} from '@workspace/playwright-lib';
 
 test.describe('Mobile view schedule message menu', () => {

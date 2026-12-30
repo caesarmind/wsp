@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective API-level enforcement gate: non-qualifying users are rejected when joining a private
  *            ABAC-governed team; the same call is allowed on a public (advisory) team.
  * @reference WS-69100

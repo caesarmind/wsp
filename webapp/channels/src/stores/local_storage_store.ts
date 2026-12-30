@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getRedirectChannelNameForTeam} from 'workspace-redux/selectors/entities/channels';
+﻿import {getRedirectChannelNameForTeam} from 'workspace-redux/selectors/entities/channels';
 
 import {getBasePath} from 'selectors/general';
 import store from 'stores/redux_store';

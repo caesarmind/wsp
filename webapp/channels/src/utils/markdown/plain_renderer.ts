@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import marked from 'marked';
+﻿import marked from 'marked';
 
 /** A Markdown renderer that converts a post into plain text */
 export default class PlainRenderer extends marked.Renderer {

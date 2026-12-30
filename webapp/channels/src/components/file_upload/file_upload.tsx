@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {PureComponent} from 'react';
+﻿import React, {PureComponent} from 'react';
 import type {ChangeEvent, DragEvent, MouseEvent, RefObject} from 'react';
 import {defineMessages} from 'react-intl';
 import type {IntlShape} from 'react-intl';

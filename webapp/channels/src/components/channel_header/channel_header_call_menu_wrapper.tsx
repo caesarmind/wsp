@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback} from 'react';
+﻿import React, {useCallback} from 'react';
 import {useSelector, useStore} from 'react-redux';
 
 import {getCurrentChannel, getMyCurrentChannelMembership} from 'workspace-redux/selectors/entities/channels';

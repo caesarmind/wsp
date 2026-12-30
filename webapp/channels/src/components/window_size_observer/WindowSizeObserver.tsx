@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import throttle from 'lodash/throttle';
+﻿import throttle from 'lodash/throttle';
 import {useCallback, useEffect, useMemo, useRef} from 'react';
 import {useDispatch} from 'react-redux';
 

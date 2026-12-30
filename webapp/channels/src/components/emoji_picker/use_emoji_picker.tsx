@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UseFloatingOptions, UseFloatingReturn} from '@floating-ui/react';
+﻿import type {UseFloatingOptions, UseFloatingReturn} from '@floating-ui/react';
 import {
     flip,
     FloatingFocusManager,

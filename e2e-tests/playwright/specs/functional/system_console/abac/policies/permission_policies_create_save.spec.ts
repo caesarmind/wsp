@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, enableABAC} from '@workspace/playwright-lib';
+﻿import {expect, test, enableABAC} from '@workspace/playwright-lib';
 
 import {
     ensureUserAttributes,

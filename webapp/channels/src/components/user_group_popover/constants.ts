@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export enum Load {
+﻿export enum Load {
     DONE,
     LOADING,
     FAILED,

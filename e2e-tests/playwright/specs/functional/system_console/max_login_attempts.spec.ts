@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('should lock account after exceeding max login attempts and unlock via admin API', async ({pw}) => {
     // 1. Setup — create a test user and get admin client

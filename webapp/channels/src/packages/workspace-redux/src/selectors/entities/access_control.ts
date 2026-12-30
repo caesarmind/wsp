@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Channel, ChannelWithTeamData, ChannelSearchOpts} from '@workspace/types/channels';
+﻿import type {Channel, ChannelWithTeamData, ChannelSearchOpts} from '@workspace/types/channels';
 import type {AccessControlSettings} from '@workspace/types/config';
 import type {GlobalState} from '@workspace/types/store';
 

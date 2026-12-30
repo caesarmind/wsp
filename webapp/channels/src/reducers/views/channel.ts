@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {combineReducers} from 'redux';
+﻿import {combineReducers} from 'redux';
 
 import {ChannelTypes, PostTypes, UserTypes, GeneralTypes} from 'workspace-redux/action_types';
 

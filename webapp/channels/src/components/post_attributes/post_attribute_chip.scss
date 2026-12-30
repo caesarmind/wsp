@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// A text, joined-options or several-people chip is capped so one long value
+﻿// A text, joined-options or several-people chip is capped so one long value
 // cannot take the whole line, and the chips after it still get room. The label
 // ellipsises and the hover card has the rest. How many chips fit on a line is
 // measured, not assumed from these caps. Two classes, so the cap outranks

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package server
+﻿package server
 
 import (
 	"path/filepath"

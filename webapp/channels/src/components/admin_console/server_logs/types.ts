@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {LogNodeKey, LogObject} from '@workspace/types/admin';
+﻿import type {LogNodeKey, LogObject} from '@workspace/types/admin';
 
 export type {ScanLimitedLogNode} from 'workspace-redux/selectors/entities/admin';
 

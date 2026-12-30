@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +12,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestAddPermissionsCmd() {
+func (s *WSCTLUnitTestSuite) TestAddPermissionsCmd() {
 	s.Run("Adding a new permission to an existing role", func() {
 		mockRole := &model.Role{
 			Id:          "mock-id",
@@ -93,7 +91,7 @@ func (s *MmctlUnitTestSuite) TestAddPermissionsCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestRemovePermissionsCmd() {
+func (s *WSCTLUnitTestSuite) TestRemovePermissionsCmd() {
 	s.Run("Removing a permission from an existing role", func() {
 		mockRole := &model.Role{
 			Id:          "mock-id",
@@ -190,7 +188,7 @@ func (s *MmctlUnitTestSuite) TestRemovePermissionsCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestResetPermissionsCmd() {
+func (s *WSCTLUnitTestSuite) TestResetPermissionsCmd() {
 	s.Run("A non-existent role", func() {
 		mockRole := model.Role{
 			Name: "exampleName",

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type Agent = {
+﻿export type Agent = {
     id: string;
     displayName: string;
     username: string;

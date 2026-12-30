@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Editor} from '@tiptap/core';
+﻿import {Editor} from '@tiptap/core';
 import {Markdown} from '@tiptap/markdown';
 import StarterKit from '@tiptap/starter-kit';
 

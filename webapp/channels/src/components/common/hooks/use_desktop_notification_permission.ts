@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useEffect, useState} from 'react';
+﻿import {useCallback, useEffect, useState} from 'react';
 
 import {isDesktopApp} from '@workspace/shared/utils/user_agent';
 

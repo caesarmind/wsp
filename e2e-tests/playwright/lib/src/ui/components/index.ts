@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Shared / Global Components
+﻿// Shared / Global Components
 import AboutBuildModal from './about_build_modal';
 import Footer from './footer';
 import GlobalHeader from './global_header';

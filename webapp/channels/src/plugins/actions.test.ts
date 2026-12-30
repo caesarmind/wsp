@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {LogLevel} from '@workspace/types/client4';
+﻿import {LogLevel} from '@workspace/types/client4';
 import type {PluginManifest} from '@workspace/types/plugins';
 
 import {Client4} from 'workspace-redux/client';

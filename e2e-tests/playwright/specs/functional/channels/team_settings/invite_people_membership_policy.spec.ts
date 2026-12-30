@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective Invite People modal enforces and displays team membership policy
  * @reference WS-69100
  */

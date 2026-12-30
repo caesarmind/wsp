@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import CtaButtons from 'components/admin_console/workspace-optimization/cta_buttons';
 

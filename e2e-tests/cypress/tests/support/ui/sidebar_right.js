@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-Cypress.Commands.add('uiGetRHS', (options = {visible: true}) => {
+﻿Cypress.Commands.add('uiGetRHS', (options = {visible: true}) => {
     if (options.visible) {
         return cy.get('#sidebar-right').should('be.visible');
     }

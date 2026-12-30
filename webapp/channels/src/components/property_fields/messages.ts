@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessages} from 'react-intl';
+﻿import {defineMessages} from 'react-intl';
 
 export const propertyFieldMessages = defineMessages({
     selectOption: {

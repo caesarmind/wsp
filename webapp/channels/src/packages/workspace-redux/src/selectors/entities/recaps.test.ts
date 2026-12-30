@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Recap} from '@workspace/types/recaps';
+﻿import type {Recap} from '@workspace/types/recaps';
 import {RecapStatus} from '@workspace/types/recaps';
 import type {GlobalState} from '@workspace/types/store';
 

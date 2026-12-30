@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:generate go run interface_generator/main.go
+﻿//go:generate go run interface_generator/main.go
 
 package plugin
 

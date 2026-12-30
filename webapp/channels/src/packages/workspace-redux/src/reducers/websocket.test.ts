@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {AnyAction} from 'redux';
+﻿import type {AnyAction} from 'redux';
 
 import {GeneralTypes} from 'workspace-redux/action_types';
 

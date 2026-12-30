@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {demoPluginId, duration, expect, test} from '@workspace/playwright-lib';
+﻿import {demoPluginId, duration, expect, test} from '@workspace/playwright-lib';
 
 import {sendDemoSlashCommand} from '../../helpers';
 

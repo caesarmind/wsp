@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, koreanTestPhrase, test, typeHangulWithIme} from '@workspace/playwright-lib';
+﻿import {expect, koreanTestPhrase, test, typeHangulWithIme} from '@workspace/playwright-lib';
 
 test('Search box handles Korean IME correctly', async ({pw, browserName}) => {
     test.skip(browserName !== 'chromium', 'The API used to test this is only available in Chrome');

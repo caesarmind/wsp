@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 type ServerLimits struct {
 	MaxUsersLimit           int64 `json:"maxUsersLimit"`           // soft limit for max number of users.

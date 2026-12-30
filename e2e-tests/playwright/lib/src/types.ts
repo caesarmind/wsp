@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator, Page, ViewportSize} from '@playwright/test';
+﻿import type {Locator, Page, ViewportSize} from '@playwright/test';
 
 export type TestArgs = {
     page: Page;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import path from 'node:path';
+﻿import path from 'node:path';
 
 // Fixed values every container/helper agrees on: network aliases and throwaway test
 // credentials. Not overridable, unlike test_config.ts.

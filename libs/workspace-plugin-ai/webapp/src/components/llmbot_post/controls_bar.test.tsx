@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 import React from 'react';
 import {act, fireEvent, render, screen} from '@testing-library/react';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import marked from 'marked';
+﻿import marked from 'marked';
 import type {MarkedOptions} from 'marked';
 
 import EmojiMap from 'utils/emoji_map';

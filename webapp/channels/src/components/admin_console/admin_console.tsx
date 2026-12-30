@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Location} from 'history';
+﻿import type {Location} from 'history';
 import type {RefCallback} from 'react';
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {Route, Switch, Redirect} from 'react-router-dom';

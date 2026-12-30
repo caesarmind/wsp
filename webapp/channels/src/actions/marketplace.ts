@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AppCall, AppExpand, AppFormValues} from '@workspace/types/apps';
+﻿import type {AppCall, AppExpand, AppFormValues} from '@workspace/types/apps';
 import type {MarketplaceApp, MarketplacePlugin} from '@workspace/types/marketplace';
 
 import {Client4} from 'workspace-redux/client';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserAutocomplete} from '@workspace/types/autocomplete';
+﻿import type {UserAutocomplete} from '@workspace/types/autocomplete';
 import type {Channel} from '@workspace/types/channels';
 import type {PostList} from '@workspace/types/posts';
 import type {DeepPartial} from '@workspace/types/utilities';

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {isSystemEmoji, type Emoji} from '@workspace/types/emojis';
+﻿import {isSystemEmoji, type Emoji} from '@workspace/types/emojis';
 
 import {Client4} from 'workspace-redux/client';
 

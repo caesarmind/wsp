@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const fs = require('fs');
+﻿const fs = require('fs');
 
 const dayjs = require('dayjs');
 const duration = require('dayjs/plugin/duration');

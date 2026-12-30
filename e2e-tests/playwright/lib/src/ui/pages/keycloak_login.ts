@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Page} from '@playwright/test';
+﻿import type {Page} from '@playwright/test';
 
 import {KEYCLOAK_REALM} from '@/containers/constants';
 import {testConfig} from '@/test_config';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect, useRef} from 'react';
+﻿import {useEffect, useRef} from 'react';
 import {useSelector, useDispatch} from 'react-redux';
 
 import {resetReloadPostsInChannel} from 'workspace-redux/actions/posts';

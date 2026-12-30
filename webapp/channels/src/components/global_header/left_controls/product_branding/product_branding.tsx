@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useSelector} from 'react-redux';
 
 import {getConfig, isFreeEdition as isFreeEditionSelector} from 'workspace-redux/selectors/entities/general';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState, useEffect, useMemo, useCallback, type JSX} from 'react';
+﻿import React, {useState, useEffect, useMemo, useCallback, type JSX} from 'react';
 import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 
 import {DotsVerticalIcon, PlusIcon} from '@workspace/compass-icons/components';

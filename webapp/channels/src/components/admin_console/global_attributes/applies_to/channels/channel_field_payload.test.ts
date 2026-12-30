@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField} from '@workspace/types/properties';
+﻿import type {PropertyField} from '@workspace/types/properties';
 
 import {DISPLAY_BANNER_TOP, DISPLAY_LABEL_HEADER, DISPLAY_LABEL_INFO} from 'workspace-redux/constants/properties';
 

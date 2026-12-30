@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// This file implements the "User Attributes" API handlers (formerly "Custom
+﻿// This file implements the "User Attributes" API handlers (formerly "Custom
 // Profile Attributes" / CPA). Internal identifiers and URL paths retain the
 // old naming for backward compatibility. See WS-68235.
 

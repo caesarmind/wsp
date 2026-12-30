@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"os"
@@ -10,7 +8,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestSampledataCmd() {
+func (s *WSCTLUnitTestSuite) TestSampledataCmd() {
 	s.Run("should fail because you have more team memberships than teams", func() {
 		printer.Clean()
 

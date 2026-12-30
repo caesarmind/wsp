@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {PostList} from '@workspace/types/posts';
 import type {TeamType} from '@workspace/types/teams';

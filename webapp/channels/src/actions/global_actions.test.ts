@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import nock from 'nock';
+﻿import nock from 'nock';
 
 import type {Channel, ChannelMembership} from '@workspace/types/channels';
 import type {Team} from '@workspace/types/teams';

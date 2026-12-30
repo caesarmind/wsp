@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX, type ReactNode} from 'react';
+﻿import React, {type JSX, type ReactNode} from 'react';
 
 import {Switch} from '@workspace/compass-ui/components/switch';
 

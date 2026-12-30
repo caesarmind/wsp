@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * ChannelAttributesRequired OFF: an option channels use is removed as before,
  * with no in-use check.
  */

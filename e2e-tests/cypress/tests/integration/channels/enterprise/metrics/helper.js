@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const checkMetrics = (expectedStatusCode) => {
+﻿export const checkMetrics = (expectedStatusCode) => {
     cy.apiGetConfig().then(({config}) => {
         const baseURL = new URL(Cypress.config('baseUrl'));
         baseURL.port = config.MetricsSettings.ListenAddress.replace(/^.*:/, '');

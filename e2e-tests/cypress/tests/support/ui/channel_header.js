@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Buttons
+﻿// Buttons
 
 Cypress.Commands.add('uiGetChannelHeaderButton', () => {
     return cy.get('#channelHeaderDropdownButton').should('be.visible');

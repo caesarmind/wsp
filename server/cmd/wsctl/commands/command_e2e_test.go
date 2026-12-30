@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +12,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestListCommandCmd() {
+func (s *WSCTLE2ETestSuite) TestListCommandCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForAllClients("List commands for a non existing team", func(c client.Client) {
@@ -161,7 +159,7 @@ func (s *MmctlE2ETestSuite) TestListCommandCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestArchiveCommandCmdF() {
+func (s *WSCTLE2ETestSuite) TestArchiveCommandCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	teamOfBasicUser, appErr := s.th.App.CreateTeam(s.th.Context, &model.Team{
@@ -250,7 +248,7 @@ func (s *MmctlE2ETestSuite) TestArchiveCommandCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestModifyCommandCmdF() {
+func (s *WSCTLE2ETestSuite) TestModifyCommandCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	// create new command
@@ -318,7 +316,7 @@ func (s *MmctlE2ETestSuite) TestModifyCommandCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestShowCommandCmdF() {
+func (s *WSCTLE2ETestSuite) TestShowCommandCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Show non existent cmd", func(c client.Client) {

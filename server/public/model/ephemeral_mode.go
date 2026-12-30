@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // CleanupReport describes the outcome of a client-side ephemeral mode cleanup run.
 type CleanupReport struct {

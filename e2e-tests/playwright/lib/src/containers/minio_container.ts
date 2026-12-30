@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {GenericContainer, Wait} from 'testcontainers';
+﻿import {GenericContainer, Wait} from 'testcontainers';
 import type {StartedNetwork, StartedTestContainer} from 'testcontainers';
 
 import {MINIO_ACCESS_KEY, MINIO_ALIAS, MINIO_PORT, MINIO_SECRET_KEY, TESTCONTAINERS_LABELS} from './constants';

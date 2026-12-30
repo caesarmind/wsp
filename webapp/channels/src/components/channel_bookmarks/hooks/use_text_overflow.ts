@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useEffect, useState} from 'react';
+﻿import {useCallback, useEffect, useState} from 'react';
 
 /**
  * Detects whether a text element is overflowing its container (e.g. truncated

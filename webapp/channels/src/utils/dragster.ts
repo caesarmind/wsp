@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-type Options = {
+﻿type Options = {
     enter?: (event: CustomEvent) => void;
     leave?: (event: CustomEvent) => void;
     over?: (event: CustomEvent) => void;

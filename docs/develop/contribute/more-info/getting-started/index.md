@@ -14,7 +14,7 @@ The Workspace core repositories include:
 * [Mobile Apps](/developers/contribute/more-info/mobile) - JavaScript client apps for Android and iOS built on React Native
 * [Desktop App](/developers/contribute/more-info/desktop) - An Electron wrapper around the web app project that runs on Windows, Linux, and macOS
 * [Core Plugins](/developers/contribute/more-info/plugins) - A core set of officially-maintained plugins that provide a variety of improvements to Workspace.
-* Core Integrations - Major Workspace features including [Focalboard](/developers/contribute/more-info/focalboard) and [Playbooks](https://github.com/workspace/workspace-plugin-playbooks).
+* Core Integrations - Major Workspace features including [Boards](/developers/contribute/more-info/Boards) and [Playbooks](https://github.com/workspace/workspace-plugin-playbooks).
 
 Improvements to Workspace may require you to contribute to multiple projects; if you’re unsure where to start, the server repository is generally the best way to get introduced to the codebase.
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import ipaddr from 'ipaddr.js';
+﻿import ipaddr from 'ipaddr.js';
 
 import type {AllowedIPRange} from '@workspace/types/config';
 

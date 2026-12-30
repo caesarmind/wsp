@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 import {defineMessage, FormattedDate, FormattedMessage, FormattedTime} from 'react-intl';
 
 import {Button} from '@workspace/compass-ui/components/button';

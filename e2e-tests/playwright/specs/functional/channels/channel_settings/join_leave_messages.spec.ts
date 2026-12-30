@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective Verify per-channel suppression of join/leave system messages via
  * the Configuration tab toggle in Channel Settings.
  *

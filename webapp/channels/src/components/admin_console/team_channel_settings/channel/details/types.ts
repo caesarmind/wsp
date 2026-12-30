@@ -1,3 +1,1 @@
-﻿// See LICENSE.txt for license information.
-
-export type ChannelModerationRoles = 'members' | 'guests';
+﻿export type ChannelModerationRoles = 'members' | 'guests';

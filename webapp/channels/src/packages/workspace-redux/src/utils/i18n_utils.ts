@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-type LocalizeFunc = (descriptor: {id: string; defaultMessage?: string}) => string;
+﻿type LocalizeFunc = (descriptor: {id: string; defaultMessage?: string}) => string;
 
 let localizeFunction: LocalizeFunc;
 

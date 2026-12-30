@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import styled from 'styled-components';
+﻿import styled from 'styled-components';
 
 // Compass SectionNotice only offers primary and secondary action slots, so notices
 // that need a tertiary action render their own row inside the description.

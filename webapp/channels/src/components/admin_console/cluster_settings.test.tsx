@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import ClusterSettings from 'components/admin_console/cluster_settings';
 

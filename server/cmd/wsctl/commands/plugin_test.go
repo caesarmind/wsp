@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -19,7 +17,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestPluginAddCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginAddCmd() {
 	s.Run("Add 1 plugin", func() {
 		printer.Clean()
 		tmpFile, err := os.CreateTemp("", "tmpPlugin")
@@ -126,7 +124,7 @@ func (s *MmctlUnitTestSuite) TestPluginAddCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPluginInstallUrlCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginInstallUrlCmd() {
 	s.Run("Install multiple plugins", func() {
 		printer.Clean()
 
@@ -207,7 +205,7 @@ func (s *MmctlUnitTestSuite) TestPluginInstallUrlCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPluginDisableCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginDisableCmd() {
 	s.Run("Disable 1 plugin", func() {
 		printer.Clean()
 		arg := "plug1"
@@ -275,7 +273,7 @@ func (s *MmctlUnitTestSuite) TestPluginDisableCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPluginEnableCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginEnableCmd() {
 	s.Run("Enable 1 plugin", func() {
 		printer.Clean()
 		pluginArg := "test-plugin"
@@ -368,7 +366,7 @@ func (s *MmctlUnitTestSuite) TestPluginEnableCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPluginListCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginListCmd() {
 	s.Run("List JSON plugins", func() {
 		printer.Clean()
 		mockList := &model.PluginsResponse{
@@ -511,7 +509,7 @@ func (s *MmctlUnitTestSuite) TestPluginListCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPluginDeleteCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginDeleteCmd() {
 	s.Run("Delete one plugin with error", func() {
 		printer.Clean()
 		args := "plugin"
@@ -595,7 +593,7 @@ func (s *MmctlUnitTestSuite) TestPluginDeleteCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPluginPublicKeysCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginPublicKeysCmd() {
 	s.Run("List public key names", func() {
 		printer.Clean()
 		s.client.
@@ -651,7 +649,7 @@ func (s *MmctlUnitTestSuite) TestPluginPublicKeysCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPluginAddPublicKeyCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginAddPublicKeyCmd() {
 	s.Run("Add public keys named after their file", func() {
 		printer.Clean()
 		dir := s.T().TempDir()
@@ -688,7 +686,7 @@ func (s *MmctlUnitTestSuite) TestPluginAddPublicKeyCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPluginDeletePublicKeyCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginDeletePublicKeyCmd() {
 	s.Run("Delete public keys", func() {
 		printer.Clean()
 		s.client.

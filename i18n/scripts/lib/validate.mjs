@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Check a locale's answers against its worklist.
+﻿// Check a locale's answers against its worklist.
 //
 // A payload is one file in <workdir>/translations/<locale>/, answering any part
 // of the worklist, so translators can work on slices of it side by side:

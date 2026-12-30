@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {PureComponent} from 'react';
+﻿import React, {PureComponent} from 'react';
 import type {CSSProperties, MouseEvent} from 'react';
 import {FormattedMessage} from 'react-intl';
 

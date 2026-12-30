@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {RESOURCE_TYPE_ICONS} from './attribute_applies_to_constants';
 import type {ResourceObjectType} from './attribute_applies_to_constants';

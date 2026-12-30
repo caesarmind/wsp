@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type React from 'react';
+﻿import type React from 'react';
 
 import glyphMap from '@workspace/compass-icons/components';
 import type IconProps from '@workspace/compass-icons/components/props';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {defineMessage, type MessageDescriptor} from 'react-intl';
 
 import type {CloudState} from '@workspace/types/cloud';

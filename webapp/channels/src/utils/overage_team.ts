@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {OverActiveUserLimits} from './constants';
+﻿import {OverActiveUserLimits} from './constants';
 
 type CalculateOverageUsersActivatedArgs = {
     seatsPurchased: number;

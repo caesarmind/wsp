@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package audit carries server audit records through context so that
 // handlers and services can enrich the record the API middleware created,

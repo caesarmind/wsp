@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IconGlyphTypes} from '@workspace/compass-icons/IconGlyphs';
+﻿import type {IconGlyphTypes} from '@workspace/compass-icons/IconGlyphs';
 import type {Channel} from '@workspace/types/channels';
 
 import {findMatchingRegistration} from 'utils/channel_matchers';

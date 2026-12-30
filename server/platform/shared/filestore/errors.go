@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package filestore
+﻿package filestore
 
 // FileBackendAuthError is returned when testing a connection and authentication
 // against the file storage backend fails. Backends should wrap the underlying

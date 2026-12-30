@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Post} from '@workspace/types/posts';
+﻿import type {Post} from '@workspace/types/posts';
 
 import {PostTypes} from 'utils/constants';
 

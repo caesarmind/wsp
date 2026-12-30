@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {FormattedMessage, defineMessage} from 'react-intl';
 
 import loadingIcon from 'images/spinner-48x48-blue.apng';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {Button} from '@workspace/compass-ui/components/button';
 import {WithTooltip} from '@workspace/shared/components/tooltip';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ServerError} from '@workspace/types/errors';
+﻿import type {ServerError} from '@workspace/types/errors';
 import type {GetGroupsForUserParams, GetGroupsParams} from '@workspace/types/groups';
 import type {Team} from '@workspace/types/teams';
 

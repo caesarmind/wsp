@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Client methods for the attribute-based access control (ABAC) surface:
 // policy CRUD per resource type plus the CEL authoring proxies.

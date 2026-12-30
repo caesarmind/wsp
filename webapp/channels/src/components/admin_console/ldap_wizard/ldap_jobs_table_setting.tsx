@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useIntl} from 'react-intl';
 
 import JobsTable from 'components/admin_console/jobs';

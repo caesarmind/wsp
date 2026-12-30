@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ClusterInfo} from '@workspace/types/admin';
+﻿import type {ClusterInfo} from '@workspace/types/admin';
 import type {StatusOK} from '@workspace/types/client4';
 import type {AdminConfig, AllowedIPRange, FetchIPResponse, RequestLicenseBody} from '@workspace/types/config';
 import type {Job, JobTypeBase} from '@workspace/types/jobs';

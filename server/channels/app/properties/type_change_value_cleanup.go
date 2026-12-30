@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package properties
+﻿package properties
 
 import (
 	"github.com/workspace/workspace/server/public/model"

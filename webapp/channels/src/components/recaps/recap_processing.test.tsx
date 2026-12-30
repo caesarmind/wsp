@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {Recap} from '@workspace/types/recaps';
 import {RecapStatus} from '@workspace/types/recaps';

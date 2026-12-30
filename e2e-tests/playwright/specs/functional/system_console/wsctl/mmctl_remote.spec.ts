@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, getRandomId, newTestPassword} from '@workspace/playwright-lib';
+﻿import {expect, test, getRandomId, newTestPassword} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify wsctl — the same binary bundled in the server image — can administer the
@@ -12,7 +10,7 @@ import {expect, test, getRandomId, newTestPassword} from '@workspace/playwright-
  * second, independent wsctl container instance from.
  */
 test('creates a user through a remote wsctl container instance', {tag: '@wsctl'}, async ({pw}) => {
-    await pw.ensureMmctl();
+    await pw.ensureWSCTL();
 
     const {adminClient} = await pw.getAdminClient();
 
@@ -21,7 +19,7 @@ test('creates a user through a remote wsctl container instance', {tag: '@wsctl'}
     const email = `${username}@mmtest.com`;
 
     // # Create a user via wsctl running in a separate remote container instance
-    const result = await pw.runMmctl([
+    const result = await pw.runWSCTL([
         'user',
         'create',
         '--username',
@@ -50,13 +48,13 @@ test('creates a user through a remote wsctl container instance', {tag: '@wsctl'}
  * second, independent wsctl container instance from.
  */
 test('reports the same version as the server it is bundled with', {tag: '@wsctl'}, async ({pw}) => {
-    await pw.ensureMmctl();
+    await pw.ensureWSCTL();
 
     const {adminClient} = await pw.getAdminClient();
     const serverConfig = await adminClient.getClientConfig();
 
     // # Query the version reported by the remote wsctl container instance
-    const result = await pw.runMmctl(['version', '--json']);
+    const result = await pw.runWSCTL(['version', '--json']);
     expect(result.exitCode, result.output).toBe(0);
 
     // * Verify the remote wsctl reports the same version as the server it's bundled with

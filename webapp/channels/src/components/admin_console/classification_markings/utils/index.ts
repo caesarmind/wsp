@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField, PropertyFieldOption, PropertyValue} from '@workspace/types/properties';
+﻿import type {PropertyField, PropertyFieldOption, PropertyValue} from '@workspace/types/properties';
 import {PROPERTY_BOUNDS_OPERATOR_AT_OR_BELOW, PROPERTY_BOUNDS_REFERENCE_PARENT} from '@workspace/types/properties';
 
 import {Client4} from 'workspace-redux/client';

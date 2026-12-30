@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {FormattedList} from 'react-intl';
 import {useSelector} from 'react-redux';
 

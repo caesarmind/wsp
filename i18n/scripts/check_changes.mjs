@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Check the translation changes a branch makes since it left its target branch,
+﻿// Check the translation changes a branch makes since it left its target branch,
 // by default master: in CI on every pull request, at the end of a translation
 // run, and by anyone editing a catalog by hand.
 //

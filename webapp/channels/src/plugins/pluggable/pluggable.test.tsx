@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentProps} from 'react';
+﻿import type {ComponentProps} from 'react';
 import React from 'react';
 import {Provider} from 'react-redux';
 

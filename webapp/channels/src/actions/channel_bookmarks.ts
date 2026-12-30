@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@workspace/types/channel_bookmarks';
+﻿import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@workspace/types/channel_bookmarks';
 
 import * as Actions from 'workspace-redux/actions/channel_bookmarks';
 

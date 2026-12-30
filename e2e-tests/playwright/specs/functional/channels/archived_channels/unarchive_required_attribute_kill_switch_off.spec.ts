@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Unarchive with ChannelAttributesRequired off (WS-70717).
  *
  * With the sub-flag off the server enforces Required on no channel attribute,

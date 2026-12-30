@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as TIMEOUTS from '../fixtures/timeouts';
+﻿import * as TIMEOUTS from '../fixtures/timeouts';
 
 import type {LdapUser} from './ldap_server_commands';
 

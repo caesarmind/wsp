@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator} from '@playwright/test';
+﻿import type {Locator} from '@playwright/test';
 import {expect} from '@playwright/test';
 
 const SESSION_ATTRIBUTES_URL = '/admin_console/system_attributes/session_attributes';

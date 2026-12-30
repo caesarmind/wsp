@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import CommentedOn from 'components/post_view/commented_on/commented_on';
 

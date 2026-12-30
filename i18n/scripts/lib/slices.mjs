@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// A locale's work, cut into slices a translator can hold at once, for
+﻿// A locale's work, cut into slices a translator can hold at once, for
 // translators who work side by side. A slice never splits a feature, the keys
 // that share a surface and the first two segments of their name, or, on a
 // surface whose keys are hashes, the source file an item names, unless the

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {detectOverflow} from '@floating-ui/react';
+﻿import {detectOverflow} from '@floating-ui/react';
 import type {Boundary, MiddlewareState} from '@floating-ui/react-dom';
 
 export type HorizontallyWithinOptions = {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {FileInfo} from '@workspace/types/files';
+﻿import type {FileInfo} from '@workspace/types/files';
 import type {PostPriority, PostType} from '@workspace/types/posts';
 import type {ScheduledPost} from '@workspace/types/schedule_post';
 

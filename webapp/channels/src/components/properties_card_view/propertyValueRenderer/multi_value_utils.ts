@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export function toValueList(value: unknown, maxItems?: number): unknown[] {
+﻿export function toValueList(value: unknown, maxItems?: number): unknown[] {
     if (value === null || value === undefined || value === '') {
         return [];
     }

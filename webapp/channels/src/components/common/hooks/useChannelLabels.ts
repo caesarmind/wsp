@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useMemo} from 'react';
+﻿import {useMemo} from 'react';
 
 import {DISPLAY_LABEL_HEADER, DISPLAY_LABEL_INFO} from 'workspace-redux/constants/properties';
 import type {ResolvedChannelAttribute} from 'workspace-redux/selectors/entities/properties';

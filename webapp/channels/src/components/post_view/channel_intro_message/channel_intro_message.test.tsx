@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import userEvent from '@testing-library/user-event';
+﻿import userEvent from '@testing-library/user-event';
 import React from 'react';
 
 jest.mock('components/channel_type_icon/compass_icon_resolver', () => ({

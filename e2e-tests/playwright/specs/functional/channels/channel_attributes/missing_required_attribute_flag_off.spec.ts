@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Missing required channel attribute indicators and messages with ChannelAttributesRequired off.
  *
  * Its own file because it needs the sub-flag off, unlike the other missing_required_attribute specs.

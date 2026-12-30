@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-jest.mock('react-intl', function() {
+﻿jest.mock('react-intl', function() {
     const reactIntl = jest.requireActual('react-intl');
 
     const intl = reactIntl.createIntl({

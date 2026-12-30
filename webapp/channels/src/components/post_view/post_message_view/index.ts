@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect} from 'react-redux';
+﻿import {connect} from 'react-redux';
 
 import {Preferences} from 'workspace-redux/constants';
 import {getTheme, getBool} from 'workspace-redux/selectors/entities/preferences';

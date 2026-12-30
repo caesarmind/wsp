@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Global Classification Banner with the ClassificationMarkings feature flag off.
  * Kept apart from global_classification_banner.spec.ts: a spec file must request one feature flag combination.
  */

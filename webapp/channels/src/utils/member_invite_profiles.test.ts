@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MemberInviteProfile} from '@workspace/types/teams';
+﻿import type {MemberInviteProfile} from '@workspace/types/teams';
 import type {UserProfile} from '@workspace/types/users';
 
 import {TestHelper} from 'utils/test_helper';

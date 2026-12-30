@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Lean helpers for the public-channel ABAC E2E specs.
  *
  * Design rules:

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import type {ReactNode} from 'react';
 
 import {Radio} from '@workspace/compass-ui/components/radio';

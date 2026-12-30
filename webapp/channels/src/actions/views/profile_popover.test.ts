@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getChannelMember} from 'workspace-redux/actions/channels';
+﻿import {getChannelMember} from 'workspace-redux/actions/channels';
 import {getTeamMember} from 'workspace-redux/actions/teams';
 
 import testConfigureStore from 'tests/test_store';

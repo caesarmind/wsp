@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-Cypress.Commands.add('uiSave', () => {
+﻿Cypress.Commands.add('uiSave', () => {
     return cy.findByRole('button', {name: 'Save'}).scrollIntoView().click();
 });
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {CustomStatusDuration} from '@workspace/types/users';
+﻿import {CustomStatusDuration} from '@workspace/types/users';
 
 import {Preferences} from 'workspace-redux/constants';
 import * as GeneralSelectors from 'workspace-redux/selectors/entities/general';

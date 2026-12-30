@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Set on the DOM node (not JSX) so the temporary fallback textarea never shifts layout.
 const OFFSCREEN_TEXTAREA_STYLE: Partial<CSSStyleDeclaration> = {

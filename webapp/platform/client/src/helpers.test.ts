@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {buildQueryString, extractFilenameFromContentDisposition} from './helpers';
+﻿import {buildQueryString, extractFilenameFromContentDisposition} from './helpers';
 
 describe('Helpers', () => {
     test.each([

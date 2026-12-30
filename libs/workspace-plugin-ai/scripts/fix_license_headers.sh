@@ -8,7 +8,6 @@ YEAR=${1:-2023}
 
 # The expected license header
 LICENSE_HEADER="// Copyright (c) ${YEAR}-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information."
 
 # Find all Go files in the repository
 find . -name "*.go" | while read -r file; do
@@ -32,7 +31,6 @@ find . -name "*.go" | while read -r file; do
   if [[ "$FIRST_LINE" == "// Copyright (c) "* && "$FIRST_LINE" == *"Workspace, Inc. All Rights Reserved." ]]; then
     # Already has a copyright line, check the second line
     SECOND_LINE=$(head -n 2 "$file" | tail -n 1)
-    if [[ "$SECOND_LINE" == "// See LICENSE.txt for license information." ]]; then
       # License header is correct, skip
       continue
     fi

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import './menu.scss';
+﻿import './menu.scss';
 
 export {Menu as Container, MENU_CLOSE_ANIMATION_DURATION} from './menu';
 export {SubMenu} from './sub_menu';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useEffect, useMemo} from 'react';
+﻿import React, {memo, useEffect, useMemo} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import {getCurrentUser} from 'workspace-redux/selectors/entities/common';

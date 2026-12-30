@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from './channels';
+﻿import type {Channel} from './channels';
 
 // Equivalent to MessageDescriptor from react-intl
 type MessageDescriptor = {

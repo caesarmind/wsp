@@ -1,6 +1,5 @@
 ﻿//go:build gofuzz
 
-// See LICENSE.txt for license information.
 package app
 
 import (

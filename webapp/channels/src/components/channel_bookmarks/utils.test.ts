@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChannelBookmark} from '@workspace/types/channel_bookmarks';
+﻿import type {ChannelBookmark} from '@workspace/types/channel_bookmarks';
 
 import {getFileDownloadUrl} from 'workspace-redux/utils/file_utils';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect} from 'react-redux';
+﻿import {connect} from 'react-redux';
 
 import {getPost} from 'workspace-redux/selectors/entities/posts';
 import * as PostListUtils from 'workspace-redux/utils/post_list';

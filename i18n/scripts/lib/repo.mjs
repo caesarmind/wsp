@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// A repository's files, read through a tree: read() returns a file's text, or
+﻿// A repository's files, read through a tree: read() returns a file's text, or
 // null if it does not exist; list() returns the file names in a directory. A
 // tree is the working tree or a commit, so the same planning code can describe
 // the run in progress and the commit it started from.

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PlaywrightExtended} from '@workspace/playwright-lib';
+﻿import type {PlaywrightExtended} from '@workspace/playwright-lib';
 import {expect, test} from '@workspace/playwright-lib';
 
 // GET /api/v4/users/me/channels and GET /api/v4/users/me/teams/{team_id}/channels, the two requests

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as Utils from 'utils/utils';
+﻿import * as Utils from 'utils/utils';
 
 export function formatChannelDoughtnutData(totalPublic: any, totalPrivate: any) {
     const channelTypeData = {

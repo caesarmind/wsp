@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import regeneratorRuntime from 'regenerator-runtime';
+﻿import regeneratorRuntime from 'regenerator-runtime';
 
 import type {PluginManifest, ClientPluginManifest} from '@workspace/types/plugins';
 

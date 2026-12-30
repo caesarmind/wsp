@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isArrayOf} from './utilities';
+﻿import {isArrayOf} from './utilities';
 
 /**
  * - `null` - explicitly Channels

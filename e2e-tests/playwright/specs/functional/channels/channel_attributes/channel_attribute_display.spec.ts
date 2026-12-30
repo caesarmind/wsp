@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {CollapsedThreads} from '@workspace/types/config';
+﻿import {CollapsedThreads} from '@workspace/types/config';
 import type {PropertyField} from '@workspace/types/properties';
 
 import {expect, test} from '@workspace/playwright-lib';

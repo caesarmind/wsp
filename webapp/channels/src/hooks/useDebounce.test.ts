@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {renderHook, act} from '@testing-library/react';
+﻿import {renderHook, act} from '@testing-library/react';
 
 import {useDebounce} from './useDebounce';
 

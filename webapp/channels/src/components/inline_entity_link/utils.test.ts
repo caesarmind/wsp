@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {InlineEntityTypes} from './constants';
+﻿import {InlineEntityTypes} from './constants';
 import {parseInlineEntityUrl} from './utils';
 
 describe('parseInlineEntityUrl', () => {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useEffect, useState} from 'react';
+﻿import {useCallback, useEffect, useState} from 'react';
 import type React from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 

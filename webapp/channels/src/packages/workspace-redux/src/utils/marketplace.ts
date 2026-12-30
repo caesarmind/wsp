@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {MarketplaceApp, MarketplacePlugin} from '@workspace/types/marketplace';
+﻿import type {MarketplaceApp, MarketplacePlugin} from '@workspace/types/marketplace';
 
 export function isPlugin(item: MarketplacePlugin | MarketplaceApp): item is MarketplacePlugin {
     return (item as MarketplacePlugin).manifest.id !== undefined;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useMemo} from 'react';
+﻿import {useCallback, useMemo} from 'react';
 import {useSelector} from 'react-redux';
 
 import type {Post} from '@workspace/types/posts';

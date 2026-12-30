@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act} from '@testing-library/react';
+﻿import {act} from '@testing-library/react';
 
 import {SESSION_ATTRIBUTES_GROUP_ID, SESSION_ATTRIBUTES_OBJECT_TYPE} from '@workspace/types/properties_user';
 import type {UserPropertyField} from '@workspace/types/properties_user';

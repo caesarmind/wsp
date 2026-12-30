@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // PluginKVListOptions contains the options for the KVListWithOptions plugin API method.
 type PluginKVListOptions struct {

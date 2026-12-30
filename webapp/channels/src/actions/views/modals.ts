@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {ActionTypes} from 'utils/constants';
+﻿import {ActionTypes} from 'utils/constants';
 
 import type {ModalData} from 'types/actions';
 import type {ThunkActionFunc} from 'types/store';

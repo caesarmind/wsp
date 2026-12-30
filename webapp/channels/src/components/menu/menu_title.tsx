@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {
+﻿import type {
     ReactNode,
 } from 'react';
 import React from 'react';

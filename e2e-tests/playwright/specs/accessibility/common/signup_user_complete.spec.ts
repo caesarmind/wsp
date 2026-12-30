@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('/signup_user_complete accessibility quick check', async ({pw, axe}) => {
     // Set up the page not to redirect to the landing page

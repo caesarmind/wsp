@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Helpers for the HTML artifacts e2e spec: feature-flag toggling, a
 // deterministic self-contained artifact document, and theme preferences.

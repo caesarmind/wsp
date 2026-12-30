@@ -71,7 +71,6 @@ Test metadata is used to identify each `spec` file before it is forwarded for a 
 A `spec` file can have zero or more metadata values separated by spaces (for example, `// Stage: @prod @smoke`). A more full example of what metadata would look like at the start of a `spec` file (for example, `attachment_does_not_collapse_spec.ts`) would be:
 
 ```
-// See LICENSE.txt for license information.
 
 // ***************************************************************
 // - [#] indicates a test step (e.g. # Go to a page)
@@ -131,7 +130,6 @@ The `before()` hook is also a good place to add checks if a test requires a cert
 Putting what you've gone through so far all together, you should have code that looks similar to this template:
 
 ```javascript
-// See LICENSE.txt for license information.
 
 // **********************************************************************
 // - Use [#] in comment to indicate a test step (e.g. # Go to a page)

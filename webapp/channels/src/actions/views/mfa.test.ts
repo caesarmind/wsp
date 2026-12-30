@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-jest.mock('workspace-redux/actions/users');
+﻿jest.mock('workspace-redux/actions/users');
 
 import * as UserActions from 'workspace-redux/actions/users';
 

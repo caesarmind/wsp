@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import chalk from 'chalk';
+﻿import chalk from 'chalk';
 
 import {
     baseGlobalSetup,

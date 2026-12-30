@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 
 // Canonical values: webapp/channels/src/components/admin_console/classification_markings/utils/index.ts
 // (cross-package import not feasible between e2e-tests and webapp)

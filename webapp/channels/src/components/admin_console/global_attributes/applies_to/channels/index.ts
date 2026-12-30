@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// The surface Global Attributes' own "Applies to" card needs to render and save
+﻿// The surface Global Attributes' own "Applies to" card needs to render and save
 // this row. Everything else stays module-private -- a smaller surface is easier
 // to keep stable across the hand-off.
 export {default} from './channels_resource_row';

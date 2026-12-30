@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {batchActions} from 'redux-batched-actions';
+﻿import {batchActions} from 'redux-batched-actions';
 
 import type {ServerError} from '@workspace/types/errors';
 import type {FileInfo} from '@workspace/types/files';

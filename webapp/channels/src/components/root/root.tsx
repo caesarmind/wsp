@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {Route, Switch, Redirect} from 'react-router-dom';
 import type {RouteComponentProps} from 'react-router-dom';
 
@@ -262,7 +260,7 @@ export default class Root extends React.PureComponent<Props, State> {
     };
 
     handleDragOverEvent = (e: DragEvent) => {
-        if (!isTextDroppableEvent(e) && !document.body.classList.contains('focalboard-body')) {
+        if (!isTextDroppableEvent(e) && !document.body.classList.contains('Boards-body')) {
             e.preventDefault();
             e.stopPropagation();
         }

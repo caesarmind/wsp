@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentType} from 'react';
+﻿import type {ComponentType} from 'react';
 import React from 'react';
 import {defineMessages, useIntl} from 'react-intl';
 

@@ -1,4 +1,4 @@
-  /api/v4/reports/users:
+﻿/api/v4/reports/users:
     get:
       tags:
         - reports

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator, Page} from '@playwright/test';
+﻿import type {Locator, Page} from '@playwright/test';
 
 import {expect, test, type PlaywrightExtended} from '@workspace/playwright-lib';
 

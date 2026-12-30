@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -16,7 +14,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestCreateTeamCmd() {
+func (s *WSCTLUnitTestSuite) TestCreateTeamCmd() {
 	mockTeamName := "Mock Team"
 	mockTeamDisplayname := "Mock Display Name"
 	mockTeamEmail := "mock@workspace.com"
@@ -119,7 +117,7 @@ func (s *MmctlUnitTestSuite) TestCreateTeamCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestRenameTeamCmdF() {
+func (s *WSCTLUnitTestSuite) TestRenameTeamCmdF() {
 	s.Run("Team rename should fail when neither name nor display-name is provided", func() {
 		printer.Clean()
 		cmd := &cobra.Command{}
@@ -349,7 +347,7 @@ func (s *MmctlUnitTestSuite) TestRenameTeamCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestListTeamsCmdF() {
+func (s *WSCTLUnitTestSuite) TestListTeamsCmdF() {
 	s.Run("Error retrieving teams", func() {
 		printer.Clean()
 		mockError := errors.New("mock error")
@@ -519,7 +517,7 @@ func (s *MmctlUnitTestSuite) TestListTeamsCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestDeleteTeamsCmd() {
+func (s *WSCTLUnitTestSuite) TestDeleteTeamsCmd() {
 	teamName := "team1"
 	teamID := "teamId"
 
@@ -612,7 +610,7 @@ func (s *MmctlUnitTestSuite) TestDeleteTeamsCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestSearchTeamCmd() {
+func (s *WSCTLUnitTestSuite) TestSearchTeamCmd() {
 	s.Run("Search for an existing team by Name", func() {
 		printer.Clean()
 		teamName := "teamName"
@@ -801,7 +799,7 @@ func (s *MmctlUnitTestSuite) TestSearchTeamCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestModifyTeamsCmd() {
+func (s *WSCTLUnitTestSuite) TestModifyTeamsCmd() {
 	teamName := "team1"
 	teamID := "teamId"
 
@@ -941,7 +939,7 @@ func (s *MmctlUnitTestSuite) TestModifyTeamsCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestRestoreTeamsCmd() {
+func (s *WSCTLUnitTestSuite) TestRestoreTeamsCmd() {
 	teamName := "team1"
 	teamID := "teamId"
 	cmd := &cobra.Command{}

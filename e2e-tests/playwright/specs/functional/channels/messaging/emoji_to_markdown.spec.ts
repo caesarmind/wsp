@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, type ChannelsPage, type ChannelsPost} from '@workspace/playwright-lib';
+﻿import {expect, test, type ChannelsPage, type ChannelsPost} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify an emoji indented by four or more spaces renders as a code block, in the channel and in a reply.

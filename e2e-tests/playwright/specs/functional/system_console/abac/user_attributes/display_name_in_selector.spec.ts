@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 import type {UserPropertyField} from '@workspace/types/properties_user';
 
 import {expect, test, enableABAC, navigateToABACPage} from '@workspace/playwright-lib';

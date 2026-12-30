@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Deterministic ICU lint for the webapp locale catalogs.
  *
  * Every check below fails the run, ordered here from breaks-at-runtime to

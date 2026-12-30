@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import InstalledOAuthApp from 'components/integrations/installed_oauth_app/installed_oauth_app';
 

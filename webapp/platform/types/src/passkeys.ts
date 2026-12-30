@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type Passkey = {
+﻿export type Passkey = {
     id: string;
     user_id: string;
     name: string;

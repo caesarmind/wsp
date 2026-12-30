@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Legacy Attachments (`props.attachments`) → mm_blocks
+﻿// Legacy Attachments (`props.attachments`) → mm_blocks
 
 import type {IntlShape} from 'react-intl';
 

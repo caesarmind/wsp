@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const postMessageAs = require('./post_message_as');
+﻿const postMessageAs = require('./post_message_as');
 
 module.exports = async ({numberOfMessages, ...rest}) => {
     const results = [];

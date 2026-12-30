@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@playwright/test';
+﻿import {test} from '@playwright/test';
 
 import {getAdminClient} from './init';
 

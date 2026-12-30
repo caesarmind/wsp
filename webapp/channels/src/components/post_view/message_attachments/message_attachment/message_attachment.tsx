@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import truncate from 'lodash/truncate';
+﻿import truncate from 'lodash/truncate';
 import React from 'react';
 import type {CSSProperties, JSX, KeyboardEvent, MouseEvent} from 'react';
 import {FormattedMessage} from 'react-intl';

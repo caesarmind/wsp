@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Client4} from 'workspace-redux/client';
+﻿import {Client4} from 'workspace-redux/client';
 import {Posts, Preferences} from 'workspace-redux/constants';
 import {getPreferenceKey} from 'workspace-redux/utils/preference_utils';
 

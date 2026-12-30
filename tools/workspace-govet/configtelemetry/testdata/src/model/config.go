@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 const (
 	SERVICE_SETTINGS_DEFAULT_SITE_URL = "http://localhost:8065"

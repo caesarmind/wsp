@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {randomUUID} from 'crypto';
+﻿import {randomUUID} from 'crypto';
 import nock from 'nock';
 
 import {Client4} from '@workspace/client';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/** Shared payloads for interactive message translation tests. */
+﻿/** Shared payloads for interactive message translation tests. */
 
 export {
     ADAPTIVE_CARDS_COMPLEX,

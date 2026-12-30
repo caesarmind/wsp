@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {useState, useEffect} from 'react';
 import {useSelector} from 'react-redux';
 
@@ -96,7 +94,7 @@ const AppBarPluginComponent = ({
         );
     }
 
-    const boardsEnabled = component.pluginId === suitePluginIds.focalboard;
+    const boardsEnabled = component.pluginId === suitePluginIds.Boards;
 
     return (
         <WithTooltip

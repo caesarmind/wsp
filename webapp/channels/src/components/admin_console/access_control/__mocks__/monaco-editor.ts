@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {jest} from '@jest/globals';
+﻿import {jest} from '@jest/globals';
 
 const monacoMock: {
     editor: {

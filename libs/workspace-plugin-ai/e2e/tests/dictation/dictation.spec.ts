@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Live dictation: the admin picks an OpenAI service for dictation while the
 // agent runs on another service, and the microphone button then shows in every

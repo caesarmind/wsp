@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable no-console */
+﻿/* eslint-disable no-console */
 
 /*
  * This is used for sending data to automation dashboard and

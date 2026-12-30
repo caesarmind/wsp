@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Limits, CloudUsage} from '@workspace/types/cloud';
+﻿import type {Limits, CloudUsage} from '@workspace/types/cloud';
 
 interface LimitsRedux {
     limitsLoaded: boolean;

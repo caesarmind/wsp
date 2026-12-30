@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AppCall, AppCallRequest, AppCallResponse, AppCallValues, AppContext, AppExpand, AppSelectOption} from '@workspace/types/apps';
+﻿import type {AppCall, AppCallRequest, AppCallResponse, AppCallValues, AppContext, AppExpand, AppSelectOption} from '@workspace/types/apps';
 
 import {AppCallResponseTypes} from 'workspace-redux/constants/apps';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {renderHook, act, waitFor} from '@testing-library/react';
+﻿import {renderHook, act, waitFor} from '@testing-library/react';
 import React from 'react';
 import {Provider} from 'react-redux';
 import configureStore from 'redux-mock-store';

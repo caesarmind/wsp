@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const extractZip = require('extract-zip');
+﻿const extractZip = require('extract-zip');
 const shell = require('shelljs');
 
 const shellFind = ({path, pattern}) => {

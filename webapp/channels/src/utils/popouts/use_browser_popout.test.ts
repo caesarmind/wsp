@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {sendToParent, onMessageFromParent} from './use_browser_popout';
+﻿import {sendToParent, onMessageFromParent} from './use_browser_popout';
 
 describe('use_browser_popout', () => {
     let originalAddEventListener: typeof window.addEventListener;

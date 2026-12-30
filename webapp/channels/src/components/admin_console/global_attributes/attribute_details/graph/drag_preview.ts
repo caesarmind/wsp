@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {GRAPH_ROW_DRAG_KIND, type GraphRowDragData} from './drop_classifier';
+﻿import {GRAPH_ROW_DRAG_KIND, type GraphRowDragData} from './drop_classifier';
 
 const GRAPH_ROW_TEST_ID = 'attributeOptionsGraphRow';
 const HONEY_POT_ATTR = 'data-pdnd-honey-pot';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getNearestPoint} from './get_nearest_point';
+﻿import {getNearestPoint} from './get_nearest_point';
 
 describe('getNearestPoint', () => {
     test('should return nearest point', () => {

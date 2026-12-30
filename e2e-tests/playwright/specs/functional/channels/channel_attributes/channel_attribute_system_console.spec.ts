@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Channel Configuration's "Channel attributes" section
  * (WS-70717 follow-up). Lets a sysadmin set a channel's attribute values
  * directly, without visiting the channel itself. Edits batch under the

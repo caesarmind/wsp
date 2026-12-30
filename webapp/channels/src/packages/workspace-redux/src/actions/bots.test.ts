@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import nock from 'nock';
+﻿import nock from 'nock';
 
 import * as BotActions from 'workspace-redux/actions/bots';
 import * as UserActions from 'workspace-redux/actions/users';

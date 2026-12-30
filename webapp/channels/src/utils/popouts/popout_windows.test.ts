@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isDesktopApp} from '@workspace/shared/utils/user_agent';
+﻿import {isDesktopApp} from '@workspace/shared/utils/user_agent';
 
 import DesktopApp from 'utils/desktop_api';
 import {getBasePath} from 'utils/url';

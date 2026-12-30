@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField} from '@workspace/types/properties';
+﻿import type {PropertyField} from '@workspace/types/properties';
 import type {DeepPartial} from '@workspace/types/utilities';
 
 import {renderHookWithContext} from 'tests/react_testing_utils';

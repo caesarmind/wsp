@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-type Listener = (event: Pick<MediaQueryListEvent, 'matches' | 'media'>) => void;
+﻿type Listener = (event: Pick<MediaQueryListEvent, 'matches' | 'media'>) => void;
 
 const listenersByQuery = new Map<string, Set<Listener>>();
 let currentMediaQuery = '';

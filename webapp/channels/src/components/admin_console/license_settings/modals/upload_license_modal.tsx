@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useCallback, type JSX} from 'react';
+﻿import React, {useEffect, useCallback, type JSX} from 'react';
 import {defineMessage, FormattedDate, FormattedMessage, useIntl} from 'react-intl';
 import {useSelector, useDispatch} from 'react-redux';
 

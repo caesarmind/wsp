@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as UserAgent from '@workspace/shared/utils/user_agent';
+﻿import * as UserAgent from '@workspace/shared/utils/user_agent';
 
 import Constants from 'utils/constants';
 import {isServerVersionGreaterThanOrEqualTo} from 'utils/server_version';

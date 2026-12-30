@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, type Page} from '@playwright/test';
+﻿import {expect, type Page} from '@playwright/test';
 
 export type ScrollObservation = {
     distanceFromBottom: number | null;

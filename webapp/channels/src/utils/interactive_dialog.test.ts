@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {ModalIdentifiers} from 'utils/constants';
+﻿import {ModalIdentifiers} from 'utils/constants';
 
 import {MAX_OPEN_DIALOGS, getOpenDialogCount, getTopOpenDialogTriggerId} from './interactive_dialog';
 

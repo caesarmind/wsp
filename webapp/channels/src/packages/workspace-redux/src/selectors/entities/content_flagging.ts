@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {GlobalState} from '@workspace/types/store';
+﻿import type {GlobalState} from '@workspace/types/store';
 
 import type {ContentFlaggingChannelRequestIdentifier, ContentFlaggingTeamRequestIdentifier} from 'workspace-redux/actions/content_flagging';
 import {getFeatureFlagValue} from 'workspace-redux/selectors/entities/general';

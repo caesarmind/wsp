@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import isEmpty from 'lodash/isEmpty';
+﻿import isEmpty from 'lodash/isEmpty';
 import moment from 'moment';
 import React, {useState, type JSX} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';

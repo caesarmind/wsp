@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {CSSTransition} from 'react-transition-group';
 
 import BackIcon from 'components/widgets/icons/back_icon';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +12,7 @@ import (
 
 // listCPAValuesForUser fetches the user's CPA values via the admin HTTP
 // client (field-id → raw-JSON map, same shape the command returns).
-func (s *MmctlE2ETestSuite) listCPAValuesForUser(userID string) map[string]json.RawMessage {
+func (s *WSCTLE2ETestSuite) listCPAValuesForUser(userID string) map[string]json.RawMessage {
 	s.T().Helper()
 	values, _, err := s.th.SystemAdminClient.ListCPAValues(context.Background(), userID)
 	s.Require().NoError(err)
@@ -22,7 +20,7 @@ func (s *MmctlE2ETestSuite) listCPAValuesForUser(userID string) map[string]json.
 }
 
 // cleanCPAValuesForUser removes all CPA values for a user
-func (s *MmctlE2ETestSuite) cleanCPAValuesForUser(userID string) {
+func (s *WSCTLE2ETestSuite) cleanCPAValuesForUser(userID string) {
 	s.T().Helper()
 	existing := s.listCPAValuesForUser(userID)
 	if len(existing) == 0 {
@@ -39,7 +37,7 @@ func (s *MmctlE2ETestSuite) cleanCPAValuesForUser(userID string) {
 	s.Require().NoError(err)
 }
 
-func (s *MmctlE2ETestSuite) TestCPAValueList() {
+func (s *WSCTLE2ETestSuite) TestCPAValueList() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	s.th.App.Srv().SetLicense(model.NewTestLicenseSKU(model.LicenseShortSkuEnterprise))
 
@@ -107,7 +105,7 @@ func (s *MmctlE2ETestSuite) TestCPAValueList() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestCPAValueSet() {
+func (s *WSCTLE2ETestSuite) TestCPAValueSet() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	s.th.App.Srv().SetLicense(model.NewTestLicenseSKU(model.LicenseShortSkuEnterprise))
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState, type JSX} from 'react';
+﻿import React, {useState, type JSX} from 'react';
 import {defineMessage} from 'react-intl';
 import {useDispatch} from 'react-redux';
 import {useHistory} from 'react-router-dom';

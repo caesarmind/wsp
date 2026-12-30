@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// mm_blocks — canonical block schema for the Interactive Messages framework.
+﻿// mm_blocks — canonical block schema for the Interactive Messages framework.
 // The server treats mm_blocks as opaque data; all validation and rendering is client-side.
 //
 // Native payloads use `props.mm_blocks` as a `MmBlock[]`. Each interactive control carries its

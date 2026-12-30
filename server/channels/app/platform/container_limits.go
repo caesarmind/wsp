@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package platform
+﻿package platform
 
 // ContainerLimits holds the effective CPU limit for the current container. The memory
 // limit is read with the other memory diagnostics, see memoryDiagnostics.

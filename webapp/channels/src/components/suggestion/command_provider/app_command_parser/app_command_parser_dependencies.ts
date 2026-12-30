@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IntlShape} from 'react-intl';
+﻿import type {IntlShape} from 'react-intl';
 
 import {isMac} from '@workspace/shared/utils/user_agent';
 import type {Channel} from '@workspace/types/channels';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import HeaderIconWrapper from 'components/channel_header/components/header_icon_wrapper';
 import MentionsIcon from 'components/widgets/icons/mentions_icon';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {ClientError} from '@workspace/client';
 import type {PropertyField, PropertyFieldOption, PropertyValue} from '@workspace/types/properties';

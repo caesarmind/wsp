@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export enum ColumnNames {
+﻿export enum ColumnNames {
     username = 'usernameColumn',
     displayName = 'displayNameColumn',
     email = 'emailColumn',

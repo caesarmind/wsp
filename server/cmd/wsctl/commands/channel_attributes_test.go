@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -69,7 +67,7 @@ func optionIDOf(field *model.PropertyField, name string) string {
 	return ""
 }
 
-func (s *MmctlUnitTestSuite) expectChannelAttributeFieldSearch(fields []*model.PropertyField) {
+func (s *WSCTLUnitTestSuite) expectChannelAttributeFieldSearch(fields []*model.PropertyField) {
 	s.client.
 		EXPECT().
 		SearchPropertyFields(context.TODO(), model.AccessControlPropertyGroupName, model.PropertyFieldSearch{
@@ -81,7 +79,7 @@ func (s *MmctlUnitTestSuite) expectChannelAttributeFieldSearch(fields []*model.P
 		Times(1)
 }
 
-func (s *MmctlUnitTestSuite) TestParseAttributeFlags() {
+func (s *WSCTLUnitTestSuite) TestParseAttributeFlags() {
 	tests := []struct {
 		name    string
 		flags   []string
@@ -125,7 +123,7 @@ func (s *MmctlUnitTestSuite) TestParseAttributeFlags() {
 	}
 }
 
-func (s *MmctlUnitTestSuite) TestChannelAttributeResolver() {
+func (s *WSCTLUnitTestSuite) TestChannelAttributeResolver() {
 	f := newChannelAttributeFixture()
 
 	newResolver := func() *channelAttributeResolver {
@@ -396,7 +394,7 @@ func (s *MmctlUnitTestSuite) TestChannelAttributeResolver() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestChannelAttributesFieldsCmd() {
+func (s *WSCTLUnitTestSuite) TestChannelAttributesFieldsCmd() {
 	f := newChannelAttributeFixture()
 
 	s.Run("plain output lists type, required and options", func() {
@@ -487,7 +485,7 @@ func (s *MmctlUnitTestSuite) TestChannelAttributesFieldsCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestChannelAttributesListCmd() {
+func (s *WSCTLUnitTestSuite) TestChannelAttributesListCmd() {
 	f := newChannelAttributeFixture()
 	channel := &model.Channel{Id: model.NewId(), Name: "ops"}
 
@@ -630,7 +628,7 @@ func (s *MmctlUnitTestSuite) TestChannelAttributesListCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestChannelAttributesSetCmd() {
+func (s *WSCTLUnitTestSuite) TestChannelAttributesSetCmd() {
 	f := newChannelAttributeFixture()
 	channel := &model.Channel{Id: model.NewId(), Name: "ops"}
 	secret := optionIDOf(f.classification, "Secret")
@@ -764,7 +762,7 @@ func (s *MmctlUnitTestSuite) TestChannelAttributesSetCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestMissingRequiredHint() {
+func (s *WSCTLUnitTestSuite) TestMissingRequiredHint() {
 	f := newChannelAttributeFixture()
 	f.program.Attrs["required"] = true
 	missingRequired := model.NewAppError("restoreChannel", missingRequiredAttributesErrorID, nil, "", http.StatusBadRequest)
@@ -840,7 +838,7 @@ func (s *MmctlUnitTestSuite) TestMissingRequiredHint() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestVerifySavedMaskedFields() {
+func (s *WSCTLUnitTestSuite) TestVerifySavedMaskedFields() {
 	f := newChannelAttributeFixture()
 	f.program.Permissions = &model.Permissions{Masking: &model.Masking{}}
 	s.expectChannelAttributeFieldSearch(f.fields())
@@ -918,7 +916,7 @@ func (s *MmctlUnitTestSuite) TestVerifySavedMaskedFields() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestVerifySavedWithoutPermissions() {
+func (s *WSCTLUnitTestSuite) TestVerifySavedWithoutPermissions() {
 	f := newChannelAttributeFixture()
 	s.expectChannelAttributeFieldSearch(f.fields())
 	resolver, err := newChannelAttributeResolver(s.client)
@@ -988,7 +986,7 @@ func newGraphChannelAttribute() *model.PropertyField {
 	}
 }
 
-func (s *MmctlUnitTestSuite) TestChannelAttributeGraph() {
+func (s *WSCTLUnitTestSuite) TestChannelAttributeGraph() {
 	field := newGraphChannelAttribute()
 	company := optionIDOf(field, "Company")
 	engineering := optionIDOf(field, "Engineering")
@@ -1096,7 +1094,7 @@ func (s *MmctlUnitTestSuite) TestChannelAttributeGraph() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestVerifySavedReadBackErrors() {
+func (s *WSCTLUnitTestSuite) TestVerifySavedReadBackErrors() {
 	f := newChannelAttributeFixture()
 	s.expectChannelAttributeFieldSearch(f.fields())
 	resolver, err := newChannelAttributeResolver(s.client)

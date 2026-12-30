@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"os"
@@ -15,7 +13,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestPluginMarketplaceInstallCmd() {
+func (s *WSCTLE2ETestSuite) TestPluginMarketplaceInstallCmd() {
 	testsPath, found := fileutils.FindDir("tests")
 	s.Require().True(found, "failed to find tests directory")
 
@@ -117,14 +115,14 @@ func (s *MmctlE2ETestSuite) TestPluginMarketplaceInstallCmd() {
 	})
 }
 
-func removePluginIfInstalled(c client.Client, s *MmctlE2ETestSuite, pluginID string) {
+func removePluginIfInstalled(c client.Client, s *WSCTLE2ETestSuite, pluginID string) {
 	appErr := pluginDeleteCmdF(c, &cobra.Command{}, []string{pluginID})
 	if appErr != nil {
 		s.Require().Contains(appErr.Error(), "Unable to delete plugin.")
 	}
 }
 
-func (s *MmctlE2ETestSuite) TestPluginMarketplaceListCmd() {
+func (s *WSCTLE2ETestSuite) TestPluginMarketplaceListCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("List Marketplace Plugins for Admin User", func(c client.Client) {

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Block ends that must not run the next block's text into this one once tags are dropped.
 const BLOCK_END = /<\/(?:p|li|h[1-6]|t[dh]|tr|blockquote|div)>|<br\s*\/?>/gi;

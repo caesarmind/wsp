@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/*
+﻿/*
 Package api4 implements the HTTP REST API layer for Workspace server.
 
 This package provides the primary interface between client applications

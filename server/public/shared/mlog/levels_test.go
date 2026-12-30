@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package mlog_test
+﻿package mlog_test
 
 import (
 	"slices"

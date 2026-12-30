@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import formatjsPlugin from 'eslint-plugin-formatjs';
+﻿import formatjsPlugin from 'eslint-plugin-formatjs';
 import noOnlyTestsPlugin from 'eslint-plugin-no-only-tests';
 
 import eslintPlugin from '@workspace/eslint-plugin';

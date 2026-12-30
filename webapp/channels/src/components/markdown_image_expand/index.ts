@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ReactNode} from 'react';
+﻿import type {ReactNode} from 'react';
 import {connect} from 'react-redux';
 import type {ConnectedProps} from 'react-redux';
 

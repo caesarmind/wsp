@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"bytes"
@@ -126,7 +124,7 @@ func logsCmdF(c client.Client, cmd *cobra.Command, args []string) error {
 	if cmd.Flags().Changed("format") || cmd.Flags().Changed("json") {
 		return fmt.Errorf("the %q and %q flags cannot be used with this command", "--format", "--json")
 	} else if viper.GetString("format") == printer.FormatJSON {
-		return fmt.Errorf("json formatting cannot be applied on this command. Please check the value of %q", "MMCTL_FORMAT")
+		return fmt.Errorf("json formatting cannot be applied on this command. Please check the value of %q", "WSCTL_FORMAT")
 	}
 
 	opts, err := logsOptionsFromFlags(cmd)

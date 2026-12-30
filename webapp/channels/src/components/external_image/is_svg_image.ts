@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PostImage} from '@workspace/types/posts';
+﻿import type {PostImage} from '@workspace/types/posts';
 
 export const isSVGImage = (imageMetadata: PostImage | undefined, src: string) => {
     if (!imageMetadata) {

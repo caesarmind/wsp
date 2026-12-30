@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package auth
+﻿package auth
 
 import (
 	"github.com/workspace/workspace/server/public/model"

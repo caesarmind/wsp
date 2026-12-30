@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {GenericContainer, Wait} from 'testcontainers';
+﻿import {GenericContainer, Wait} from 'testcontainers';
 import type {StartedNetwork, StartedTestContainer} from 'testcontainers';
 
 import {OPENSEARCH_ADMIN_PASSWORD, OPENSEARCH_ALIAS, OPENSEARCH_PORT, TESTCONTAINERS_LABELS} from './constants';

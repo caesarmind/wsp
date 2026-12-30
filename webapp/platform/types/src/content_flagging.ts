@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from './channels';
+﻿import type {Channel} from './channels';
 import type {Post} from './posts';
 import type {
     NameMappedPropertyFields,

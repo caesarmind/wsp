@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 // The notify-all confirmation modal appears once a channel has more than this many members.
 const NOTIFY_ALL_THRESHOLD = 5;

@@ -1,4 +1,4 @@
-﻿  /api/v4/access_control_policies:
+﻿/api/v4/access_control_policies:
     put:
       tags:
         - access control

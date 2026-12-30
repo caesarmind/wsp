@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PluginRedux, PluginSetting} from '@workspace/types/plugins';
+﻿import type {PluginRedux, PluginSetting} from '@workspace/types/plugins';
 
 import {getPluginEnabledConfigKey} from '../schema_admin_settings';
 import type {AdminDefinitionSetting} from '../types';

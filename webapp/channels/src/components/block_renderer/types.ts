@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/** Optional 4th arg is legacy attachment `cookie` when the block was translated from `props.attachments`. */
+﻿/** Optional 4th arg is legacy attachment `cookie` when the block was translated from `props.attachments`. */
 export type ActionHandler = (
     actionId: string,
     selectedOption?: string,

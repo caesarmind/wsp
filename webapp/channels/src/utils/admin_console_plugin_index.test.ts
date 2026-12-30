@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IntlShape, MessageDescriptor} from 'react-intl';
+﻿import type {IntlShape, MessageDescriptor} from 'react-intl';
 
 import {samplePlugin1, samplePlugin2, samplePlugin3, samplePlugin4} from 'tests/helpers/admin_console_plugin_index_sample_pluings';
 

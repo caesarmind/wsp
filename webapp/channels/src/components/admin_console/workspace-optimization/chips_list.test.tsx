@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import ChipsList from 'components/admin_console/workspace-optimization/chips_list';
 import type {ChipsInfoType} from 'components/admin_console/workspace-optimization/chips_list';

@@ -1,4 +1,4 @@
-  /api/v4/bots:
+﻿/api/v4/bots:
     post:
       tags:
         - bots

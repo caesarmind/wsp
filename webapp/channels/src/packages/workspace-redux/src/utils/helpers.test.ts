@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {isMinimumServerVersion, isEmail} from 'workspace-redux/utils/helpers';
+﻿import {isMinimumServerVersion, isEmail} from 'workspace-redux/utils/helpers';
 
 describe('Helpers', () => {
     it('isMinimumServerVersion', () => {

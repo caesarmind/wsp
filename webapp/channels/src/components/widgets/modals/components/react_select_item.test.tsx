@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessage} from 'react-intl';
+﻿import {defineMessage} from 'react-intl';
 
 import {getOptionLabel, type SelectOption} from './react_select_item';
 

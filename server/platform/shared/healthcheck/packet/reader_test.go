@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package packet
+﻿package packet
 
 import (
 	"archive/zip"

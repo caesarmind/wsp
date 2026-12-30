@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package api4
+﻿package api4
 
 import (
 	"bytes"
@@ -6270,7 +6268,7 @@ func TestLoginCookies(t *testing.T) {
 			{name: "use case is ignored with a non-trial license", useCase: "mission-ops", landing: "/nato", expectedLocation: siteURL + "/nato"},
 			{name: "relative landing path is ignored with a non-trial license", landing: "nato", expectedLocation: siteURL},
 			{name: "no landing path with a non-trial license", expectedLocation: siteURL},
-			{name: "campaign wins over the landing path", campaign: "focalboard", landing: "/nato", expectedLocation: siteURL + "/boards"},
+			{name: "campaign wins over the landing path", campaign: "Boards", landing: "/nato", expectedLocation: siteURL + "/boards"},
 		}
 
 		for _, tc := range testCases {

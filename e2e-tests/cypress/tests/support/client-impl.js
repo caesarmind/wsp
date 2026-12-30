@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Client4} from '@workspace/client';
+﻿import {Client4} from '@workspace/client';
 
 import clientRequest from '../plugins/client_request';
 

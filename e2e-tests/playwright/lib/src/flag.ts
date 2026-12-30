@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import os from 'node:os';
+﻿import os from 'node:os';
 
 import {expect, test} from '@playwright/test';
 import type {PluginManifest} from '@workspace/types/plugins';

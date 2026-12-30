@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * LOCALIZATION NOTE:
  * This test suite uses test attributes (data-testid, id) for buttons to avoid
  * language dependencies, but still has some localization dependencies:

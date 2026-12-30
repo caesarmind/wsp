@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {render} from '@testing-library/react';
+﻿import {render} from '@testing-library/react';
 import React from 'react';
 
 import matchMedia from 'tests/helpers/match_media_mock';

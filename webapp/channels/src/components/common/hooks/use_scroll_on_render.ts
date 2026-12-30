@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 // useScrollOnRender hook is used to scroll to the element when it is rendered
 // Attach the returned ref to the element you want to scroll to.

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Stub the browser notification API with the given name and permission
+﻿// Stub the browser notification API with the given name and permission
 export function spyNotificationAs(name: string, permission: NotificationPermission) {
     cy.window().then((win) => {
         const stub = cy.stub().as(name);

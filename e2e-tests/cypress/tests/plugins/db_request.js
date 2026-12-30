@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const mapKeys = require('lodash.mapkeys');
+﻿const mapKeys = require('lodash.mapkeys');
 
 function convertKeysToLowercase(obj) {
     return mapKeys(obj, (_, k) => {

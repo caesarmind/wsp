@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback} from 'react';
+﻿import React, {useCallback} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
 import {CheckIcon} from '@workspace/compass-icons/components';

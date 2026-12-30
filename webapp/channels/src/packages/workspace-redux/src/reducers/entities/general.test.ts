@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {GeneralTypes} from 'workspace-redux/action_types';
+﻿import {GeneralTypes} from 'workspace-redux/action_types';
 import reducer from 'workspace-redux/reducers/entities/general';
 
 type ReducerState = ReturnType<typeof reducer>;

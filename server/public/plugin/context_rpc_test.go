@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package plugin
+﻿package plugin
 
 import (
 	"bytes"

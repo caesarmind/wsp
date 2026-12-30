@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {fireEvent} from '@testing-library/react';
+﻿import {fireEvent} from '@testing-library/react';
 import React from 'react';
 
 import ImagePreview from 'components/file_preview_modal/image_preview';

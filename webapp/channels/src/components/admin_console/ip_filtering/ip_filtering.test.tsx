@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 import {IntlProvider} from 'react-intl';
 import {Provider} from 'react-redux';
 import {BrowserRouter as Router} from 'react-router-dom';

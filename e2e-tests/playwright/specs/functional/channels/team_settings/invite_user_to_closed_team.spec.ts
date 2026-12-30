@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {ChannelsPage, expect, test} from '@workspace/playwright-lib';
+﻿import {ChannelsPage, expect, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify that a user with a valid email domain can be invited to a closed team,

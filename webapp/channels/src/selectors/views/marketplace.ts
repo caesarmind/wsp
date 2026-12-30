@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MarketplaceApp, MarketplacePlugin} from '@workspace/types/marketplace';
+﻿import type {MarketplaceApp, MarketplacePlugin} from '@workspace/types/marketplace';
 
 import {createSelector} from 'workspace-redux/selectors/create_selector';
 import {isPlugin} from 'workspace-redux/utils/marketplace';

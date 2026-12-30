@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@workspace/playwright-lib';
+﻿import {test} from '@workspace/playwright-lib';
 
 /**
  * @objective Capture visual snapshots of the signup email page in normal and error states

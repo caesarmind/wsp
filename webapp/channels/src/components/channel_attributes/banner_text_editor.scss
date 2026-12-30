@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Fixed width, like every other control in this tab (.AdvancedTextbox is 390px,
+﻿// Fixed width, like every other control in this tab (.AdvancedTextbox is 390px,
 // .color-input is 160px). A fluid field cannot be bounded here: its flex ancestors
 // size from content, so it would widen the modal instead of wrapping.
 .BannerTextEditor {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useMemo} from 'react';
+﻿import React, {useEffect, useMemo} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import type {PropertyField, PropertyFieldOption, PropertyValue} from '@workspace/types/properties';

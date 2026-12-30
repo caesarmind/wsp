@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useEffect} from 'react';
+﻿import {useCallback, useEffect} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import type {WebSocketMessage} from '@workspace/client';

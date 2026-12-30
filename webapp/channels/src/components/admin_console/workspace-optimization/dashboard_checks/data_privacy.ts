@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {useIntl} from 'react-intl';
+﻿import type {useIntl} from 'react-intl';
 
 import type {AdminConfig} from '@workspace/types/config';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChangeEvent} from 'react';
+﻿import type {ChangeEvent} from 'react';
 import React, {useRef, useState} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch} from 'react-redux';

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 import {MCPServerConfig} from '@/components/system_console/mcp_servers';
 import {PersistMCPServerScope} from '@/components/system_console/mcp_types';

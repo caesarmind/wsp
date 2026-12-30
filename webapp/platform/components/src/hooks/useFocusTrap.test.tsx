@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {render, screen} from '@testing-library/react';
+﻿import {render, screen} from '@testing-library/react';
 import React, {useRef} from 'react';
 
 import {useFocusTrap} from './useFocusTrap';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Editor, JSONContent} from '@tiptap/core';
+﻿import type {Editor, JSONContent} from '@tiptap/core';
 import {MarkdownManager} from '@tiptap/markdown';
 
 type MarkedToken = {type: string; raw: string; text?: string; tokens?: MarkedToken[]};

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {lazyWithRetry} from 'utils/chunk_load';
+﻿import {lazyWithRetry} from 'utils/chunk_load';
 
 // Lazy-wrapped so monaco-editor stays out of the main channels bundle; consumers render inside <Suspense>.
 export const AccessControlTableEditor = lazyWithRetry(() => import(/* webpackChunkName: 'access-control-editors' */ 'components/admin_console/access_control/editors/table_editor/table_editor'));

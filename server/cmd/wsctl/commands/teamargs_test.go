@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -11,7 +9,7 @@ import (
 	"github.com/pkg/errors"
 )
 
-func (s *MmctlUnitTestSuite) TestGetTeamArgs() {
+func (s *WSCTLUnitTestSuite) TestGetTeamArgs() {
 	s.Run("team not found", func() {
 		notFoundTeam := "notfoundteam"
 		notFoundErr := errors.New("team not found")

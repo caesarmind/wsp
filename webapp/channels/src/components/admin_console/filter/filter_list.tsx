@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useCallback} from 'react';
+﻿import React, {memo, useCallback} from 'react';
 
 import type {FilterOption, FilterValues} from './filter';
 import FilterCheckbox from './filter_checkbox';

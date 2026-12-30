@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {PropertyBoundsRule, PropertyChangePolicy, PropertyField, PropertyFieldOption, PropertyPermissionLevel, PropertyRestrictions} from '@workspace/types/properties';
+﻿import type {PropertyBoundsRule, PropertyChangePolicy, PropertyField, PropertyFieldOption, PropertyPermissionLevel, PropertyRestrictions} from '@workspace/types/properties';
 import {
     PROPERTY_BOUNDS_OPERATOR_AT_OR_ABOVE,
     PROPERTY_BOUNDS_OPERATOR_AT_OR_BELOW,

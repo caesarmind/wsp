@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getRandomId} from '../utils';
+﻿import {getRandomId} from '../utils';
 
 import type {ChainableT} from '@/types';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Which subjects a burn-on-read policy governs, and in which channels.
  *
  * burn_on_read_edge_cases.spec.ts covers what happens to drafts and scheduled posts that

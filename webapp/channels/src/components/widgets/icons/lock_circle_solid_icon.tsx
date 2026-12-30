@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useIntl} from 'react-intl';
 
 export default function LockCircleSolidIcon(props: React.HTMLAttributes<HTMLSpanElement>) {

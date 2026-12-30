@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useState, useEffect, useCallback} from 'react';
+﻿import {useState, useEffect, useCallback} from 'react';
 import {useDispatch} from 'react-redux';
 
 import type {AccessControlAttribute} from '@workspace/types/access_control';

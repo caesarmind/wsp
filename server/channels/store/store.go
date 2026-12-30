@@ -1,6 +1,5 @@
 ﻿//go:generate go run layer_generators/main.go
 
-// See LICENSE.txt for license information.
 
 package store
 

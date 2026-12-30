@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Page} from '@playwright/test';
+﻿import type {Page} from '@playwright/test';
 import type {Channel} from '@workspace/types/channels';
 import {CollapsedThreads} from '@workspace/types/config';
 import type {Team} from '@workspace/types/teams';

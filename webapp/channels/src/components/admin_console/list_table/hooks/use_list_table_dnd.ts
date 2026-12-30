@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {monitorForElements} from '@atlaskit/pragmatic-drag-and-drop/element/adapter';
+﻿import {monitorForElements} from '@atlaskit/pragmatic-drag-and-drop/element/adapter';
 import type {Edge} from '@atlaskit/pragmatic-drag-and-drop-hitbox/closest-edge';
 import {extractClosestEdge} from '@atlaskit/pragmatic-drag-and-drop-hitbox/closest-edge';
 import {useEffect} from 'react';

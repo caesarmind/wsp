@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package app
+﻿package app
 
 const MissingChannelMemberError = "app.channel.get_member.missing.app_error"
 const MissingAccountError = "app.user.missing_account.const"

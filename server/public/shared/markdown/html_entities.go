@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//nolint:misspell
+﻿//nolint:misspell
 package markdown
 
 var htmlEntities = map[string]string{

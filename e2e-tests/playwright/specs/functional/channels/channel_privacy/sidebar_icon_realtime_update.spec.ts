@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, getAdminClient} from '@workspace/playwright-lib';
+﻿import {expect, test, getAdminClient} from '@workspace/playwright-lib';
 import type {PlaywrightExtended} from '@workspace/playwright-lib';
 
 // Teams created by pw.initSetup() in each test are tracked here and deleted in

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect} from 'react-redux';
+﻿import {connect} from 'react-redux';
 import {bindActionCreators, type Dispatch} from 'redux';
 
 import {addMessageIntoHistory} from 'workspace-redux/actions/posts';

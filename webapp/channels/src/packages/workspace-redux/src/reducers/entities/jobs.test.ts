@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Job} from '@workspace/types/jobs';
+﻿import type {Job} from '@workspace/types/jobs';
 
 import {JobTypes} from 'workspace-redux/action_types';
 import reducer from 'workspace-redux/reducers/entities/jobs';

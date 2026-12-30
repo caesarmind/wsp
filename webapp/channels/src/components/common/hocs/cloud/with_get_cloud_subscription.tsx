@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import isEmpty from 'lodash/isEmpty';
+﻿import isEmpty from 'lodash/isEmpty';
 import React from 'react';
 import type {ComponentType, JSX} from 'react';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 const UserSearchMaxLimit = 1000
 const UserSearchDefaultLimit = 100

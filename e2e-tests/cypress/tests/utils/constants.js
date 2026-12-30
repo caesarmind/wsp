@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const FEEDBACK_EMAIL = 'test@example.com';
+﻿export const FEEDBACK_EMAIL = 'test@example.com';
 export const ABOUT_LINK = 'https://workspace.com/pl/about-workspace';
 export const ASK_COMMUNITY_LINK = 'https://workspace.com/pl/default-ask-workspace-community/';
 export const HELP_LINK = 'https://workspace.com/pl/help/';

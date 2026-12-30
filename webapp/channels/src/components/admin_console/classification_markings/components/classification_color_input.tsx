@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useCallback, useEffect, useRef, useState} from 'react';
+﻿import React, {memo, useCallback, useEffect, useRef, useState} from 'react';
 import {ChromePicker} from 'react-color';
 import type {ColorResult} from 'react-color';
 import tinycolor from 'tinycolor2';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // IsChannelFieldFillableByCreators reports whether whoever creates a channel
 // can give it a value for field: the value.write tier is one the create

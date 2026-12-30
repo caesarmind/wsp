@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Dispatch} from 'redux';
+﻿import type {Dispatch} from 'redux';
 
 import {supportsHierarchy, type ChannelAttributeComplianceSummary, type ChannelAttributeNotifyResult, type ChannelsMissingAttributeValueList, type PropertyBoundsBreaches, type PropertyBoundsBreachesRequest, type PropertyField, type PropertyFieldOption, type PropertyPermissionLevel} from '@workspace/types/properties';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * What happens to burn-on-read drafts and scheduled posts that outlive their author's
  * access, when a policy revokes the action after they were composed.
  *

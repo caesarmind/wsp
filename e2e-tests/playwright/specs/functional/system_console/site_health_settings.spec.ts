@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 
 import {duration, expect, hasCustomPermissionsSchemesLicense, test} from '@workspace/playwright-lib';
 

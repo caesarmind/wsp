@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable @stylistic/jsx-max-props-per-line */
+﻿/* eslint-disable @stylistic/jsx-max-props-per-line */
 
 import React, {type JSX} from 'react';
 

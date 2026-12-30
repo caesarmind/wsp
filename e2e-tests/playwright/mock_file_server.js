@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable no-console */
+﻿/* eslint-disable no-console */
 
 // A tiny file server that serves the contents of the `asset` directory for use by tests for things like link previews
 // and Markdown images that need an external server which the MM server can contact.

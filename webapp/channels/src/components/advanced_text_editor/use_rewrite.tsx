@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PopoverActions} from '@mui/material/Popover';
+﻿import type {PopoverActions} from '@mui/material/Popover';
 import React, {useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 

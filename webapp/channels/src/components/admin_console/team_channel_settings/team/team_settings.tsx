@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {FormattedMessage, defineMessage} from 'react-intl';
 
 import TeamList from 'components/admin_console/team_channel_settings/team/list';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {
+﻿import {
     ensureTestWebappPlugins,
     expect,
     getAdminClient,

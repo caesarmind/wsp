@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Test Documentation Format Linter
  *
  * This script verifies that all spec files follow the required documentation format:

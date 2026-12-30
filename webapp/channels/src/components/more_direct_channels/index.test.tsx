@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {TestHelper} from 'utils/test_helper';
+﻿import {TestHelper} from 'utils/test_helper';
 
 import type {GlobalState} from 'types/store';
 

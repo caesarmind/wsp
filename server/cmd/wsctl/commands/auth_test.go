@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"os"
@@ -13,7 +11,7 @@ import (
 	"github.com/spf13/viper"
 )
 
-func (s *MmctlUnitTestSuite) TestAuthList() {
+func (s *WSCTLUnitTestSuite) TestAuthList() {
 	originalUser := *currentUser
 	defer func() {
 		SetUser(&originalUser)

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {APIRequestContext} from '@playwright/test';
+﻿import type {APIRequestContext} from '@playwright/test';
 
 import {testConfig} from '@/test_config';
 

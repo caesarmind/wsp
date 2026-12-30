@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {GuestFilter} from '@workspace/types/reports';
+﻿import {GuestFilter} from '@workspace/types/reports';
 import type {UserReport} from '@workspace/types/reports';
 
 import {ColumnNames, RoleFilters, StatusFilter} from '../constants';

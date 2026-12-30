@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useCallback, useState} from 'react';
+﻿import React, {memo, useCallback, useState} from 'react';
 import type {FC, MouseEvent} from 'react';
 
 import {Button} from '@workspace/compass-ui/components/button';

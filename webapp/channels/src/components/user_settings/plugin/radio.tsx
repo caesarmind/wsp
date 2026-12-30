@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useState} from 'react';
+﻿import React, {useCallback, useState} from 'react';
 import {useSelector} from 'react-redux';
 
 import {get as getPreference} from 'workspace-redux/selectors/entities/preferences';

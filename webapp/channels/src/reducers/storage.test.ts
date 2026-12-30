@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import storageReducer from 'reducers/storage';
+﻿import storageReducer from 'reducers/storage';
 
 import {StorageTypes} from 'utils/constants';
 

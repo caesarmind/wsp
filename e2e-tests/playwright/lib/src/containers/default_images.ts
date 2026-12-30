@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Single place to check and bump every image.
+﻿// Single place to check and bump every image.
 // The Workspace server's default is overridable via the SERVER_IMAGE env var (testConfig.serverImage).
 export const WORKSPACE_SERVER_IMAGE = 'workspacedevelopment/workspace-enterprise-edition:master';
 export const POSTGRES_IMAGE = 'postgres:15';

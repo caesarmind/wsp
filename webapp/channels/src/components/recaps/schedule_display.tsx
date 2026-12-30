@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useIntl} from 'react-intl';
+﻿import {useIntl} from 'react-intl';
 
 import {Weekdays, Weekend, EveryDay} from '@workspace/types/recaps';
 

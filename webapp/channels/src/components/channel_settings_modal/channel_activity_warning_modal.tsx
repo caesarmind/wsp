@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState, useCallback, useEffect} from 'react';
+﻿import React, {useState, useCallback, useEffect} from 'react';
 import {FormattedMessage, defineMessage} from 'react-intl';
 
 import ConfirmModal from 'components/confirm_modal';

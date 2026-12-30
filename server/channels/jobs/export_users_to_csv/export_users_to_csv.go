@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package export_users_to_csv
+﻿package export_users_to_csv
 
 import (
 	"fmt"

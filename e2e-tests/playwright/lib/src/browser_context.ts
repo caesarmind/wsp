@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {writeFile} from 'node:fs/promises';
+﻿import {writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import fs from 'node:fs';
 

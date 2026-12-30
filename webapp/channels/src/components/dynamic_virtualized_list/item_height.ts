@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Browsers lay out in fractions of at least 1/64px, anything smaller is floating point noise.
+﻿// Browsers lay out in fractions of at least 1/64px, anything smaller is floating point noise.
 const SUBPIXEL_NOISE = 0.01;
 
 // Rounds a row height up to whole pixels. On scaled displays, sizes read from the DOM can be slightly larger

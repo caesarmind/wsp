@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type React from 'react';
+﻿import type React from 'react';
 
 import {WithTooltip} from '@workspace/shared/components/tooltip';
 import type {PublishedComponentProps, PublishedComponents} from '@workspace/shared/types/global';

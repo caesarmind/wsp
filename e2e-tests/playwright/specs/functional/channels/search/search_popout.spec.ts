@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('WS-65630-1 Search results should show popout button that opens results in a new window', async ({pw}) => {
     const {adminClient, user, team} = await pw.initSetup();

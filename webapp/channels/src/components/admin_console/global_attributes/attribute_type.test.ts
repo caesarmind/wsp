@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {LinkVariantIcon, MenuVariantIcon, PoundIcon} from '@workspace/compass-icons/components';
+﻿import {LinkVariantIcon, MenuVariantIcon, PoundIcon} from '@workspace/compass-icons/components';
 
 import {
     ATTRIBUTE_TYPE_DESCRIPTOR,

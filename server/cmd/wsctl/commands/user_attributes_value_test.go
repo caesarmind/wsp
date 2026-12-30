@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +12,7 @@ import (
 	"go.uber.org/mock/gomock"
 )
 
-func (s *MmctlUnitTestSuite) TestCPAValueListCmd() {
+func (s *WSCTLUnitTestSuite) TestCPAValueListCmd() {
 	s.Run("Should list all CPA values with plain text output format", func() {
 		printer.Clean()
 		printer.SetFormat(printer.FormatPlain)
@@ -339,7 +337,7 @@ func (s *MmctlUnitTestSuite) TestCPAValueListCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCPAValueSetCmd() {
+func (s *WSCTLUnitTestSuite) TestCPAValueSetCmd() {
 	s.Run("Should successfully set single CPA value", func() {
 		printer.Clean()
 		printer.SetFormat(printer.FormatPlain)
@@ -552,7 +550,7 @@ func (s *MmctlUnitTestSuite) TestCPAValueSetCmd() {
 // attribute resolution: when an admin sets a rank value by option name, the
 // name is resolved to the stored option ID. Rank fields share the single-value
 // resolution path with select fields.
-func (s *MmctlUnitTestSuite) TestResolveOptionNamesToIDs() {
+func (s *WSCTLUnitTestSuite) TestResolveOptionNamesToIDs() {
 	secretID := model.NewId()
 	topSecretID := model.NewId()
 	rankField := &model.PropertyField{

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getHistory} from 'utils/browser_history';
+﻿import {getHistory} from 'utils/browser_history';
 import {getSiteURL, isUrlSafe} from 'utils/url';
 
 /**

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 import type {IDMappedObjects} from '@workspace/types/utilities';
 
 import {createSelector} from 'workspace-redux/selectors/create_selector';

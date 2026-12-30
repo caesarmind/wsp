@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-Cypress.Commands.add('uiLogin', (user = {}) => {
+﻿Cypress.Commands.add('uiLogin', (user = {}) => {
     cy.url().should('include', '/login');
 
     // # Type email and password, then Sign in

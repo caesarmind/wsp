@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import type {MultiValueProps} from 'react-select';
 
 import type {Group} from '@workspace/types/groups';

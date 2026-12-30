@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {LayoutModes, splitFormattingBarControls} from './hooks';
+﻿import {LayoutModes, splitFormattingBarControls} from './hooks';
 
 describe('splitFormattingBarControls', () => {
     describe('wide mode — always shows all 9 icons regardless of additional controls', () => {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective E2E tests for Team Settings Modal - Unsaved Changes behavior
  * @reference WS-67920
  */

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect, useMemo, useState} from 'react';
+﻿import {useEffect, useMemo, useState} from 'react';
 
 import {supportsHierarchy} from '@workspace/types/properties';
 

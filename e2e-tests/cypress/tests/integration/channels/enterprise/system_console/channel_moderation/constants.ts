@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const checkboxesTitleToIdMap = {
+﻿export const checkboxesTitleToIdMap = {
     ALL_USERS_MANAGE_PUBLIC_CHANNEL_MEMBERS: 'all_users-public_channel-manage_public_channel_members_and_read_groups-checkbox',
     ALL_USERS_MANAGE_PRIVATE_CHANNEL_MEMBERS: 'all_users-private_channel-manage_private_channel_members_and_read_groups-checkbox',
     ALL_USERS_MANAGE_OAUTH_APPLICATIONS: 'all_users-integrations-manage_oauth-checkbox',

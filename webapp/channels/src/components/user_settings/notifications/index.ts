@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect, type ConnectedProps} from 'react-redux';
+﻿import {connect, type ConnectedProps} from 'react-redux';
 
 import type {PreferencesType} from '@workspace/types/preferences';
 import type {UserProfile} from '@workspace/types/users';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MutableRefObject} from 'react';
+﻿import type {MutableRefObject} from 'react';
 import {useEffect} from 'react';
 
 import {useLatest} from './useLatest';

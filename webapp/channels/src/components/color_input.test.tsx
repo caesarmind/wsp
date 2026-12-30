@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useState} from 'react';
+﻿import React, {useCallback, useState} from 'react';
 
 import {renderWithContext, userEvent, screen, act, fireEvent} from 'tests/react_testing_utils';
 

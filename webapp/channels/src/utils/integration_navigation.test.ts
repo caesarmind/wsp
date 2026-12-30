@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {applyIntegrationGotoLocation} from './integration_navigation';
+﻿import {applyIntegrationGotoLocation} from './integration_navigation';
 
 jest.mock('utils/browser_history', () => ({
     getHistory: () => ({push: jest.fn()}),

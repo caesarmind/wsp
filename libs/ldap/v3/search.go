@@ -1,4 +1,4 @@
-// File contains Search functionality
+﻿// File contains Search functionality
 //
 // https://tools.ietf.org/html/rfc4511
 //
@@ -50,9 +50,6 @@
 //              type            [2] AttributeDescription OPTIONAL,
 //              matchValue      [3] AssertionValue,
 //              dnAttributes    [4] BOOLEAN DEFAULT FALSE }
-//
-//
-
 package ldap
 
 import (

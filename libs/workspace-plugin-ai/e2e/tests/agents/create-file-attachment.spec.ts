@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Response file attachments with deterministic aimock fixtures.
 // 1. DM: the built-in CreateFile tool auto-executes (no approval card) and the

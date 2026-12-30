@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {format} from './index';
+﻿import {format} from './index';
 
 describe('format', () => {
     const htmlOutput = '<div data-codeblock-code="{code}" data-codeblock-language="{language}" data-codeblock-searchedcontent=""></div>';

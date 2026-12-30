@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import turndownService from './turndown';
+﻿import turndownService from './turndown';
 
 describe('utils/turndown workspaceCodeBlock', () => {
     test('should convert a highlighted code block to a fenced block', () => {

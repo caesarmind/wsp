@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {Preferences} from 'workspace-redux/constants';
 import type {Theme} from 'workspace-redux/selectors/entities/preferences';

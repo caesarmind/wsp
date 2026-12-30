@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type LimitsState = {
+﻿export type LimitsState = {
     serverLimits: ServerLimits;
 };
 

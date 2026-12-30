@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Fixtures shared by the call menu's tests and the tests of the wrappers that place it in the channel header and the
+﻿// Fixtures shared by the call menu's tests and the tests of the wrappers that place it in the channel header and the
 // profile popover.
 
 import React from 'react';

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Renderer registry: maps a tool call to the component that renders it. First
 // match wins; no match falls back to the generic ToolCard. Matched components

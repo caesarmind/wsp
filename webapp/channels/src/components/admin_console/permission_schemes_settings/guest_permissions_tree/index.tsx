@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect} from 'react-redux';
+﻿import {connect} from 'react-redux';
 
 import Permissions from 'workspace-redux/constants/permissions';
 import {getLicense} from 'workspace-redux/selectors/entities/general';

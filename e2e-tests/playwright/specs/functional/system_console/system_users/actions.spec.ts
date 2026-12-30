@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {type PlaywrightExtended, expect, test} from '@workspace/playwright-lib';
+﻿import {type PlaywrightExtended, expect, test} from '@workspace/playwright-lib';
 
 test('MM-T5520-1 should activate and deactivate users', async ({pw}) => {
     const {getUser, systemConsolePage} = await setupAndGetRandomUser(pw);

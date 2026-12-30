@@ -1,4 +1,4 @@
-﻿  /api/v4/ldap/sync:
+﻿/api/v4/ldap/sync:
     post:
       tags:
         - LDAP

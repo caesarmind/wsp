@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {loadPostsAround} from 'actions/views/channel';
+﻿import {loadPostsAround} from 'actions/views/channel';
 
 import testConfigureStore from 'tests/test_store';
 import {getHistory} from 'utils/browser_history';

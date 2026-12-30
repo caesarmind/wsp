@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import Constants from 'utils/constants';
+﻿import Constants from 'utils/constants';
 
 import type {ProviderResults} from './suggestion_results';
 

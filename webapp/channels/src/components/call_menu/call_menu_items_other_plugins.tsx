@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import omit from 'lodash/omit';
+﻿import omit from 'lodash/omit';
 import React, {useLayoutEffect, useMemo, useRef, useState} from 'react';
 import type {ReactNode} from 'react';
 import {createPortal} from 'react-dom';

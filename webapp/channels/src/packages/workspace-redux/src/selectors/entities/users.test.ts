@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Channel, ChannelMembership} from '@workspace/types/channels';
+﻿import type {Channel, ChannelMembership} from '@workspace/types/channels';
 import type {Group} from '@workspace/types/groups';
 import type {PreferencesType} from '@workspace/types/preferences';
 import type {GlobalState} from '@workspace/types/store';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {duration, isUpgradePathProjectSelected, test as setup} from '@workspace/playwright-lib';
+﻿import {duration, isUpgradePathProjectSelected, test as setup} from '@workspace/playwright-lib';
 
 import {ensureAbacSuiteBaseline} from './functional/system_console/abac/support';
 

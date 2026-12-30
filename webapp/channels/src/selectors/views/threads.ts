@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import moment from 'moment';
+﻿import moment from 'moment';
 
 import type {Post} from '@workspace/types/posts';
 import type {Team} from '@workspace/types/teams';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {reset as resetNavigator, setPlatform, set as setUserAgent} from 'tests/helpers/user_agent_mocks';
+﻿import {reset as resetNavigator, setPlatform, set as setUserAgent} from 'tests/helpers/user_agent_mocks';
 
 import {getPlatformLabel, getUserAgentLabel} from './platform_detection';
 

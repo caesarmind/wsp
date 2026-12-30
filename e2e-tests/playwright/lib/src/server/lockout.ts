@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {runMmctlLocal} from '../containers/wsctl_container';
+﻿import {runWSCTLLocal} from '../containers/wsctl_container';
 
 import {testConfig} from '@/test_config';
 
@@ -83,7 +81,7 @@ export async function clearAdminLockout(error: unknown): Promise<boolean> {
         if (!testConfig.workspaceContainerId || testConfig.adminUsername.includes('@')) {
             return false;
         }
-        const current = await runMmctlLocal(['config', 'get', fix.onlyIf.key]);
+        const current = await runWSCTLLocal(['config', 'get', fix.onlyIf.key]);
         if (current.exitCode !== 0 || current.output.trim() !== fix.onlyIf.value) {
             return false;
         }
@@ -97,7 +95,7 @@ export async function clearAdminLockout(error: unknown): Promise<boolean> {
     }
 
     for (const [key, value] of Object.entries(fix.settings)) {
-        const result = await runMmctlLocal(['config', 'set', key, value]);
+        const result = await runWSCTLLocal(['config', 'set', key, value]);
         if (result.exitCode !== 0) {
             throw new Error(`Admin is locked out (${fix.reason}) and setting ${key} failed: ${result.output}`);
         }

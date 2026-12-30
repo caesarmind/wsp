@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 import type {SystemConsolePage} from '@workspace/playwright-lib';
 
 const SETTING_NAME = /Check for Security and Release Updates|Enable Security Alerts/;

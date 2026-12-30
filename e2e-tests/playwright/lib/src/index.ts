@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export {test, expect, PlaywrightExtended} from './test_fixture';
+﻿export {test, expect, PlaywrightExtended} from './test_fixture';
 export type {ExtendedFixtures} from './test_fixture';
 export {testConfig, TESTCONTAINERS_SERVICE_NAMES, SERVER_DEPLOYMENTS} from './test_config';
 export type {TestContainersServiceName, ServerDeployment} from './test_config';
@@ -61,8 +59,8 @@ export {
     ensurePostgresSearch,
     ensureFeatureFlag,
     requireSubpathServer,
-    runMmctl,
-    ensureMmctl,
+    runWSCTL,
+    ensureWSCTL,
     upgradeServerImage,
     saveUpgradePhaseLogs,
     ensureDemoPlugin,
@@ -84,7 +82,7 @@ export type {
     InbucketEmail,
     LdapUser,
     KeycloakUser,
-    MmctlResult,
+    WSCTLResult,
     UpgradeLogPhase,
 } from './server';
 

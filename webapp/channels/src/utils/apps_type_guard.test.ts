@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isAppBinding} from '@workspace/types/apps';
+﻿import {isAppBinding} from '@workspace/types/apps';
 
 // isAppField and isAppForm are not exported. Tests exercise them via the
 // exported isAppBinding, which validates a binding's form.fields[] using

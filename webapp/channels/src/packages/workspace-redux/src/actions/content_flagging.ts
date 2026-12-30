@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 import type {ContentFlaggingConfig} from '@workspace/types/content_flagging';
 import type {Post} from '@workspace/types/posts';
 import type {NameMappedPropertyFields, PropertyValue} from '@workspace/types/properties';

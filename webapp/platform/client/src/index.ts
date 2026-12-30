@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type * as WebSocketMessages from './websocket_messages';
+﻿import type * as WebSocketMessages from './websocket_messages';
 
 export {
     default as Client4,

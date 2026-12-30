@@ -11893,19 +11893,19 @@
   },
   "admin.permissions.group.playbook_private.description": {
     "defaultMessage": "Manage private playbooks.",
-    "description": "Description of the Manage Private Playbooks permission group in the scheme editor; 'playbooks' are Workspace Playbooks workflow templates."
+    "description": "Description of the Manage Private Playbooks permission group in the scheme editor; 'playbooks' are Workspace Workflows workflow templates."
   },
   "admin.permissions.group.playbook_private.name": {
     "defaultMessage": "Manage Private Playbooks",
-    "description": "Name of the permission group in the scheme editor covering private playbooks (Workspace Playbooks workflow templates)."
+    "description": "Name of the permission group in the scheme editor covering private playbooks (Workspace Workflows workflow templates)."
   },
   "admin.permissions.group.playbook_public.description": {
     "defaultMessage": "Manage public playbooks.",
-    "description": "Description of the Manage Public Playbooks permission group in the scheme editor; 'playbooks' are Workspace Playbooks workflow templates."
+    "description": "Description of the Manage Public Playbooks permission group in the scheme editor; 'playbooks' are Workspace Workflows workflow templates."
   },
   "admin.permissions.group.playbook_public.name": {
     "defaultMessage": "Manage Public Playbooks",
-    "description": "Name of the permission group in the scheme editor covering public playbooks (Workspace Playbooks workflow templates)."
+    "description": "Name of the permission group in the scheme editor covering public playbooks (Workspace Workflows workflow templates)."
   },
   "admin.permissions.group.posts.description": {
     "defaultMessage": "Write, edit and delete posts.",
@@ -11941,7 +11941,7 @@
   },
   "admin.permissions.group.runs.description": {
     "defaultMessage": "Manage runs.",
-    "description": "Description of the Manage Runs permission group in the scheme editor; 'runs' (noun) are active executions of a playbook in Workspace Playbooks."
+    "description": "Description of the Manage Runs permission group in the scheme editor; 'runs' (noun) are active executions of a playbook in Workspace Workflows."
   },
   "admin.permissions.group.runs.name": {
     "defaultMessage": "Manage Runs",
@@ -12465,7 +12465,7 @@
   },
   "admin.permissions.permission.playbook_private_create.name": {
     "defaultMessage": "Create Private Playbook",
-    "description": "Row label for the permission to create private playbooks, in the System Console permission scheme editor; 'Playbook' is the Workspace Playbooks feature."
+    "description": "Row label for the permission to create private playbooks, in the System Console permission scheme editor; 'Playbook' is the Workspace Workflows feature."
   },
   "admin.permissions.permission.playbook_private_make_public.description": {
     "defaultMessage": "Convert private playbooks to public.",
@@ -12497,7 +12497,7 @@
   },
   "admin.permissions.permission.playbook_public_create.name": {
     "defaultMessage": "Create Public Playbook",
-    "description": "Row label for the permission to create public playbooks, in the System Console permission scheme editor; 'Playbook' is the Workspace Playbooks feature."
+    "description": "Row label for the permission to create public playbooks, in the System Console permission scheme editor; 'Playbook' is the Workspace Workflows feature."
   },
   "admin.permissions.permission.playbook_public_make_private.description": {
     "defaultMessage": "Convert public playbooks to private.",
@@ -13181,7 +13181,7 @@
   },
   "admin.permissions.systemScheme.playbookAdmin": {
     "defaultMessage": "Playbook Administrators",
-    "description": "Section header on the System Scheme permissions editor page for playbook administrator permissions; 'Playbook' is the Workspace Playbooks feature."
+    "description": "Section header on the System Scheme permissions editor page for playbook administrator permissions; 'Playbook' is the Workspace Workflows feature."
   },
   "admin.permissions.systemScheme.playbookAdminSubtitle": {
     "defaultMessage": "Permissions granted to administrators of a playbook.",

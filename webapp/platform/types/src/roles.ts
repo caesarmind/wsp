@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type Role = {
+﻿export type Role = {
     id: string;
     name: string;
     display_name: string;

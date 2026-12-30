@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineConfig, globalIgnores} from 'eslint/config';
+﻿import {defineConfig, globalIgnores} from 'eslint/config';
 import formatjsPlugin from 'eslint-plugin-formatjs';
 import noOnlyTestsPlugin from 'eslint-plugin-no-only-tests';
 

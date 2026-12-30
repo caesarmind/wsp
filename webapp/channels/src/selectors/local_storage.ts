@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getCurrentTeamId, getTeamByName} from 'workspace-redux/selectors/entities/teams';
+﻿import {getCurrentTeamId, getTeamByName} from 'workspace-redux/selectors/entities/teams';
 import {getCurrentUserId} from 'workspace-redux/selectors/entities/users';
 
 import localStorageStore from 'stores/local_storage_store';

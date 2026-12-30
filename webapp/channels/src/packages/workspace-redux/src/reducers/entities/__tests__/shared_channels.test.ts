@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import SharedChannelTypes from '../../../action_types/shared_channels';
+﻿import SharedChannelTypes from '../../../action_types/shared_channels';
 import {remotes} from '../shared_channels';
 
 describe('shared_channels reducer', () => {

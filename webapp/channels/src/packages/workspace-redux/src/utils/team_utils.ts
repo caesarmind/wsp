@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Team} from '@workspace/types/teams';
+﻿import type {Team} from '@workspace/types/teams';
 import type {IDMappedObjects} from '@workspace/types/utilities';
 
 import {General} from '../constants';

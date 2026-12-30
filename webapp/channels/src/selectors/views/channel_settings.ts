@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Permissions} from 'workspace-redux/constants';
+﻿import {Permissions} from 'workspace-redux/constants';
 import {getConfig} from 'workspace-redux/selectors/entities/general';
 import {haveIChannelPermission, haveISystemPermission} from 'workspace-redux/selectors/entities/roles';
 

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-package a
+﻿package a
 
 // Valid: idiomatic empty string comparisons
 func validEmptyStringChecks() {

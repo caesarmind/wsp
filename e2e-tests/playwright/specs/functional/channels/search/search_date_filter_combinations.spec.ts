@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@workspace/playwright-lib';
+﻿import {test} from '@workspace/playwright-lib';
 
 import {searchAndValidate, searchFilterDates, setupSearchDateFilter} from './search_date_filter_helpers';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -17,7 +15,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestListWebhookCmd() {
+func (s *WSCTLUnitTestSuite) TestListWebhookCmd() {
 	teamID := "teamID"
 	incomingWebhookID := "incomingWebhookID"
 	incomingWebhookDisplayName := "incomingWebhookDisplayName"
@@ -229,7 +227,7 @@ func (s *MmctlUnitTestSuite) TestListWebhookCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCreateIncomingWebhookCmd() {
+func (s *WSCTLUnitTestSuite) TestCreateIncomingWebhookCmd() {
 	incomingWebhookID := "incomingWebhookID"
 	channelID := "channelID"
 	userID := "userID"
@@ -332,7 +330,7 @@ func (s *MmctlUnitTestSuite) TestCreateIncomingWebhookCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestModifyIncomingWebhookCmd() {
+func (s *WSCTLUnitTestSuite) TestModifyIncomingWebhookCmd() {
 	incomingWebhookID := "incomingWebhookID"
 	channelID := "channelID"
 	userName := "userName"
@@ -415,7 +413,7 @@ func (s *MmctlUnitTestSuite) TestModifyIncomingWebhookCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCreateOutgoingWebhookCmd() {
+func (s *WSCTLUnitTestSuite) TestCreateOutgoingWebhookCmd() {
 	teamID := "teamID"
 	outgoingWebhookID := "outgoingWebhookID"
 	userID := "userID"
@@ -523,7 +521,7 @@ func (s *MmctlUnitTestSuite) TestCreateOutgoingWebhookCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestModifyOutgoingWebhookCmd() {
+func (s *WSCTLUnitTestSuite) TestModifyOutgoingWebhookCmd() {
 	outgoingWebhookID := "outgoingWebhookID"
 
 	s.Run("Successfully modify outgoing webhook", func() {
@@ -599,7 +597,7 @@ func (s *MmctlUnitTestSuite) TestModifyOutgoingWebhookCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestDeleteWebhookCmd() {
+func (s *WSCTLUnitTestSuite) TestDeleteWebhookCmd() {
 	incomingWebhookID := "incomingWebhookID"
 	outgoingWebhookID := "outgoingWebhookID"
 
@@ -715,7 +713,7 @@ func (s *MmctlUnitTestSuite) TestDeleteWebhookCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestShowWebhookCmd() {
+func (s *WSCTLUnitTestSuite) TestShowWebhookCmd() {
 	incomingWebhookID := "incomingWebhookID"
 	outgoingWebhookID := "outgoingWebhookID"
 	nonExistentID := "nonExistentID"

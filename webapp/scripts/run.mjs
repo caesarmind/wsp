@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable no-console, no-process-env */
+﻿/* eslint-disable no-console, no-process-env */
 
 import chalk from 'chalk';
 import concurrently from 'concurrently';

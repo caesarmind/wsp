@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build e2e
+﻿//go:build e2e
 
 package commands
 
@@ -10,6 +8,6 @@ import (
 	"github.com/stretchr/testify/suite"
 )
 
-func TestMmctlE2ESuite(t *testing.T) {
-	suite.Run(t, new(MmctlE2ETestSuite))
+func TestWSCTLE2ESuite(t *testing.T) {
+	suite.Run(t, new(WSCTLE2ETestSuite))
 }

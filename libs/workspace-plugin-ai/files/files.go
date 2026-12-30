@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package files serves the text contents of Workspace file attachments to the
 // LLM on demand. It exists because the server-extracted text (FileInfo.Content,

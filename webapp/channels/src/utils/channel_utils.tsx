@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {ArchiveLockOutlineIcon, ArchiveOutlineIcon, GlobeIcon, LockOutlineIcon} from '@workspace/compass-icons/components';
+﻿import {ArchiveLockOutlineIcon, ArchiveOutlineIcon, GlobeIcon, LockOutlineIcon} from '@workspace/compass-icons/components';
 import type {Channel, ChannelType} from '@workspace/types/channels';
 import type {Team} from '@workspace/types/teams';
 

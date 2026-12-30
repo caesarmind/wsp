@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type SharedChannelRemote = {
+﻿export type SharedChannelRemote = {
     id: string;
     channel_id: string;
     creator_id: string;

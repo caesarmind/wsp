@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useState, type JSX} from 'react';
+﻿import React, {useEffect, useState, type JSX} from 'react';
 import {useSelector} from 'react-redux';
 
 import {getIsMobileView} from 'selectors/views/browser';

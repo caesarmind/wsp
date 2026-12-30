@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Convert snake_case or camelCase attribute keys to Title Case with spaces
  * (e.g. "user_role" → "User Role"). Splits camelCase on word boundaries only:
  * lowercase→uppercase and acronym runs followed by a capitalized word, so

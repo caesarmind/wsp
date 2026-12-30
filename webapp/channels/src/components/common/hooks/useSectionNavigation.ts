@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useState, useRef, useEffect} from 'react';
+﻿import {useState, useRef, useEffect} from 'react';
 
 interface UseSectionNavigationReturn {
     activeSectionKey: string | null;

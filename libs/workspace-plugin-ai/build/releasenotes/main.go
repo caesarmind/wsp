@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // releasenotes writes the GitHub release notes for a Workspace Agents release
 // with an LLM. See README.md in this directory.

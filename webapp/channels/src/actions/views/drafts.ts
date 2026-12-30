@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {batchActions} from 'redux-batched-actions';
+﻿import {batchActions} from 'redux-batched-actions';
 
 import type {Draft as ServerDraft} from '@workspace/types/drafts';
 import type {FileInfo} from '@workspace/types/files';

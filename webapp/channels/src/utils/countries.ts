@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getData, overwrite} from 'country-list';
+﻿import {getData, overwrite} from 'country-list';
 
 type Country = {
     name: string;

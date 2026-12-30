@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useSelector} from 'react-redux';
+﻿import {useSelector} from 'react-redux';
 
 import {Permissions} from 'workspace-redux/constants';
 import {getChannel} from 'workspace-redux/selectors/entities/channels';

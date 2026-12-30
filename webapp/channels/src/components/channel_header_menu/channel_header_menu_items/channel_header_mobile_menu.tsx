@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ReactNode, JSX} from 'react';
+﻿import type {ReactNode, JSX} from 'react';
 import React, {memo} from 'react';
 
 import type {Channel} from '@workspace/types/channels';

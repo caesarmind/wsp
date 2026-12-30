@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo} from 'react';
+﻿import React, {memo} from 'react';
 
 import type {AppBinding} from '@workspace/types/apps';
 import type {Post} from '@workspace/types/posts';

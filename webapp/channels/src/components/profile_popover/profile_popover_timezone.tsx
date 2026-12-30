@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {DateTime, Duration} from 'luxon';
+﻿import {DateTime, Duration} from 'luxon';
 import React from 'react';
 import {useIntl} from 'react-intl';
 

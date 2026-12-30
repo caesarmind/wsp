@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package sql
+﻿package sql
 
 import (
 	"context"

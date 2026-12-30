@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChartData} from 'chart.js';
+﻿import type {ChartData} from 'chart.js';
 import React from 'react';
 
 import DoughnutChart from 'components/analytics/doughnut_chart';

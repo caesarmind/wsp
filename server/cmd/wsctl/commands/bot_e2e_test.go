@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"fmt"
@@ -12,7 +10,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlE2ETestSuite) TestListBotCmdF() {
+func (s *WSCTLE2ETestSuite) TestListBotCmdF() {
 	s.SetupTestHelper().InitBasic(s.T()).DeleteBots(s.T())
 
 	s.RunForSystemAdminAndLocal("List Bot", func(c client.Client) {
@@ -154,7 +152,7 @@ func (s *MmctlE2ETestSuite) TestListBotCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestBotEnableCmd() {
+func (s *WSCTLE2ETestSuite) TestBotEnableCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 	s.th.App.UpdateConfig(func(cfg *model.Config) { *cfg.ServiceSettings.EnableBotAccountCreation = true })
 
@@ -242,7 +240,7 @@ func (s *MmctlE2ETestSuite) TestBotEnableCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestBotDisableCmd() {
+func (s *WSCTLE2ETestSuite) TestBotDisableCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 	s.th.App.UpdateConfig(func(cfg *model.Config) { *cfg.ServiceSettings.EnableBotAccountCreation = true })
 
@@ -326,7 +324,7 @@ func (s *MmctlE2ETestSuite) TestBotDisableCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestBotAssignCmdF() {
+func (s *WSCTLE2ETestSuite) TestBotAssignCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Assign Bot", func(c client.Client) {
@@ -393,7 +391,7 @@ func (s *MmctlE2ETestSuite) TestBotAssignCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestBotCreateCmdF() {
+func (s *WSCTLE2ETestSuite) TestBotCreateCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	createBots := *s.th.App.Config().ServiceSettings.EnableBotAccountCreation

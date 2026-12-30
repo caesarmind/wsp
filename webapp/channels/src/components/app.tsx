@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {Provider} from 'react-redux';
 import {Router} from 'react-router-dom';
 

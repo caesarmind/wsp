@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {PreferenceType} from '@workspace/types/preferences';
+﻿import type {PreferenceType} from '@workspace/types/preferences';
 
 import {getCurrentUserId} from 'workspace-redux/selectors/entities/users';
 import type {ActionFuncAsync} from 'workspace-redux/types/actions';

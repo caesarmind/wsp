@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createStore} from 'redux';
+﻿import {createStore} from 'redux';
 import type {AnyAction} from 'redux';
 
 import type {ClientPluginManifest, PluginManifest} from '@workspace/types/plugins';

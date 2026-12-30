@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import type {ComponentProps} from 'react';
 
 import {isMac} from '@workspace/shared/utils/user_agent';

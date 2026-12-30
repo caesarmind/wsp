@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback} from 'react';
+﻿import React, {useCallback} from 'react';
 import {useHistory} from 'react-router-dom';
 
 import './three_days_left_trial_modal.scss';

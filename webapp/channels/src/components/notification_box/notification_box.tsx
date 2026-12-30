@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, type JSX} from 'react';
+﻿import React, {memo, type JSX} from 'react';
 import styled, {css} from 'styled-components';
 
 import {AlertOutlineIcon, CheckIcon, InformationOutlineIcon} from '@workspace/compass-icons/components';

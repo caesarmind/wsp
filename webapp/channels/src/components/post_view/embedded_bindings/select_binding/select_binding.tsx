@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import type {IntlShape} from 'react-intl';
 
 import type {AppBinding} from '@workspace/types/apps';

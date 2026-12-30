@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 
 import {fetchMissingChannels} from 'workspace-redux/actions/channels';
 import {getChannel} from 'workspace-redux/selectors/entities/channels';

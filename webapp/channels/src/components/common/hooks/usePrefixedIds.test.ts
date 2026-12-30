@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {renderHook} from '@testing-library/react';
+﻿import {renderHook} from '@testing-library/react';
 
 import usePrefixedIds, {joinIds} from './usePrefixedIds';
 

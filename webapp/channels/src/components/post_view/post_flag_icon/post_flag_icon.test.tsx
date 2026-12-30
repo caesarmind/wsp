@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import PostFlagIcon from 'components/post_view/post_flag_icon/post_flag_icon';
 

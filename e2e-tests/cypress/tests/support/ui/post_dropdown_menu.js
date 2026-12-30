@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {stubClipboard} from '../../utils';
+﻿import {stubClipboard} from '../../utils';
 
 Cypress.Commands.add('uiClickCopyLink', (permalink, postId) => {
     stubClipboard().as('clipboard');

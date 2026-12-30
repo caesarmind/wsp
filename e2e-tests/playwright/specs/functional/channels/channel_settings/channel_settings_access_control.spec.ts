@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective E2E tests for the Membership Policy tab (access_rules) in Channel Settings Modal
  * @reference WS-67326 — public and private channels can carry ABAC membership policies
  */

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {withStackLock} from '../containers/lock';
+﻿import {withStackLock} from '../containers/lock';
 import {logTestcontainers} from '../containers/log';
 import {resolveWorkspaceBootEnv} from '../containers/workspace_container';
 import {getWorkspaceContainerEnv, restartWorkspaceContainer} from '../containers/stack';

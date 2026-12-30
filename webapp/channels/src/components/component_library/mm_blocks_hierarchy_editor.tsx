@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable formatjs/no-literal-string-in-jsx -- component library dev playground */
+﻿/* eslint-disable formatjs/no-literal-string-in-jsx -- component library dev playground */
 
 import classNames from 'classnames';
 import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';

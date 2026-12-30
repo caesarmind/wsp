@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator, Request, Response} from '@playwright/test';
+﻿import type {Locator, Request, Response} from '@playwright/test';
 import {expect} from '@playwright/test';
 
 import ChannelsWithoutValueModal from './channels_without_value_modal';

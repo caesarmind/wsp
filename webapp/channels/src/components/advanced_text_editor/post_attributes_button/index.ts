@@ -1,3 +1,1 @@
-﻿// See LICENSE.txt for license information.
-
-export {default} from './post_attributes_button';
+﻿export {default} from './post_attributes_button';

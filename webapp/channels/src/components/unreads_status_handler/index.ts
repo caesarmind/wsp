@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Location} from 'history';
+﻿import type {Location} from 'history';
 import {connect} from 'react-redux';
 import {withRouter, matchPath} from 'react-router-dom';
 

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package httpclienttimeout reports net/http.Client literals without a Timeout.
 package httpclienttimeout

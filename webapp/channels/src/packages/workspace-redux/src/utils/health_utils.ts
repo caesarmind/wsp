@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {HealthFinding, HealthFindingSeverity} from '@workspace/types/health';
+﻿import type {HealthFinding, HealthFindingSeverity} from '@workspace/types/health';
 
 export type HealthFindingTab = 'open' | HealthFindingSeverity | 'resolved' | 'unknown';
 

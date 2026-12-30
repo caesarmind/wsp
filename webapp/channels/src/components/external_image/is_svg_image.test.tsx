@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isSVGImage} from './is_svg_image';
+﻿import {isSVGImage} from './is_svg_image';
 
 describe('ExternalIImage isSVGImage', () => {
     for (const testCase of [

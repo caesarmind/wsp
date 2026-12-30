@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// The plugin package is used by Workspace server plugins written in go. It also enables the
+﻿// The plugin package is used by Workspace server plugins written in go. It also enables the
 // Workspace server to manage and interact with the running plugin environment.
 //
 // Note that this package exports a large number of types prefixed with Z_. These are public only

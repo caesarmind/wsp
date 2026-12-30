@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * E2E tests for ranked comparison operators in the Membership Policy editor.
  *
  * When the selected attribute is of type `rank`, the simple-mode operator

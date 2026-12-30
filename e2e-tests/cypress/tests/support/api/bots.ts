@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Bot, BotPatch} from '@workspace/types/bots';
+﻿import type {Bot, BotPatch} from '@workspace/types/bots';
 
 import {getRandomId} from '../../utils';
 

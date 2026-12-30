@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Post} from '@workspace/types/posts';
+﻿import type {Post} from '@workspace/types/posts';
 import type {IDMappedObjects} from '@workspace/types/utilities';
 
 import * as EmojiActions from 'workspace-redux/actions/emojis';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {RESOURCE_KEYS} from 'workspace-redux/constants/permissions_sysconsole';
+﻿import {RESOURCE_KEYS} from 'workspace-redux/constants/permissions_sysconsole';
 
 import AdminDefinition from './admin_definition';
 import type {AdminDefinitionSetting, ConsoleAccess} from './types';

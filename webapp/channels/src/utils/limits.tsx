@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {CSSProperties} from 'react';
+﻿import type {CSSProperties} from 'react';
 import type {FormatNumberOptions} from 'react-intl';
 
 import type {ProgressBarProps} from '@workspace/compass-ui/components/progress-bar';

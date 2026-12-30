@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +12,7 @@ import (
 
 // createCPAField posts the given CPAField via the admin HTTP client and
 // returns the server response reshaped as a typed CPAField.
-func (s *MmctlE2ETestSuite) createCPAField(field *model.CPAField) *model.CPAField {
+func (s *WSCTLE2ETestSuite) createCPAField(field *model.CPAField) *model.CPAField {
 	s.T().Helper()
 	created, _, err := s.th.SystemAdminClient.CreateCPAField(context.Background(), field.ToPropertyField())
 	s.Require().NoError(err)
@@ -25,7 +23,7 @@ func (s *MmctlE2ETestSuite) createCPAField(field *model.CPAField) *model.CPAFiel
 
 // listCPAFields fetches all CPA fields via the admin HTTP client, returning
 // them as typed CPAFields.
-func (s *MmctlE2ETestSuite) listCPAFields() []*model.CPAField {
+func (s *WSCTLE2ETestSuite) listCPAFields() []*model.CPAField {
 	s.T().Helper()
 	fields, _, err := s.th.SystemAdminClient.ListCPAFields(context.Background())
 	s.Require().NoError(err)
@@ -41,7 +39,7 @@ func (s *MmctlE2ETestSuite) listCPAFields() []*model.CPAField {
 // getCPAField fetches a single CPA field by ID. There is no single-field HTTP
 // endpoint, so this filters the full list — sufficient for verifying updates
 // in tests with a clean fixture state.
-func (s *MmctlE2ETestSuite) getCPAField(id string) *model.CPAField {
+func (s *WSCTLE2ETestSuite) getCPAField(id string) *model.CPAField {
 	s.T().Helper()
 	for _, f := range s.listCPAFields() {
 		if f.ID == id {
@@ -53,7 +51,7 @@ func (s *MmctlE2ETestSuite) getCPAField(id string) *model.CPAField {
 }
 
 // cleanCPAFields removes all existing CPA fields to ensure clean test state
-func (s *MmctlE2ETestSuite) cleanCPAFields() {
+func (s *WSCTLE2ETestSuite) cleanCPAFields() {
 	s.T().Helper()
 	for _, field := range s.listCPAFields() {
 		_, err := s.th.SystemAdminClient.DeleteCPAField(context.Background(), field.ID)
@@ -61,7 +59,7 @@ func (s *MmctlE2ETestSuite) cleanCPAFields() {
 	}
 }
 
-func (s *MmctlE2ETestSuite) TestCPAFieldListCmd() {
+func (s *WSCTLE2ETestSuite) TestCPAFieldListCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	s.th.App.Srv().SetLicense(model.NewTestLicenseSKU(model.LicenseShortSkuEnterprise))
 
@@ -120,7 +118,7 @@ func (s *MmctlE2ETestSuite) TestCPAFieldListCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestCPAFieldCreateCmd() {
+func (s *WSCTLE2ETestSuite) TestCPAFieldCreateCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	s.th.App.Srv().SetLicense(model.NewTestLicenseSKU(model.LicenseShortSkuEnterprise))
 
@@ -202,7 +200,7 @@ func (s *MmctlE2ETestSuite) TestCPAFieldCreateCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestCPAFieldEditCmd() {
+func (s *WSCTLE2ETestSuite) TestCPAFieldEditCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	s.th.App.Srv().SetLicense(model.NewTestLicenseSKU(model.LicenseShortSkuEnterprise))
 
@@ -455,7 +453,7 @@ func (s *MmctlE2ETestSuite) TestCPAFieldEditCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestCPAFieldDeleteCmd() {
+func (s *WSCTLE2ETestSuite) TestCPAFieldDeleteCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	s.th.App.Srv().SetLicense(model.NewTestLicenseSKU(model.LicenseShortSkuEnterprise))
 

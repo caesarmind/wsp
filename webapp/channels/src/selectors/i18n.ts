@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {General} from 'workspace-redux/constants';
+﻿import {General} from 'workspace-redux/constants';
 import {getConfig} from 'workspace-redux/selectors/entities/general';
 import {getCurrentUserLocale} from 'workspace-redux/selectors/entities/i18n';
 

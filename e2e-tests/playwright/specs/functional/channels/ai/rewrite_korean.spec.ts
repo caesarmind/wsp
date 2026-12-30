@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {koreanTestPhrase, typeHangulWithIme} from '@workspace/playwright-lib';
+﻿import {koreanTestPhrase, typeHangulWithIme} from '@workspace/playwright-lib';
 
 import {expect, test} from './ai_bridge_fixture';
 

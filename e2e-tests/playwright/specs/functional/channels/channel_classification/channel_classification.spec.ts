@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Channel Classification E2E tests.
  * Tests the classification level assignment feature on both new and existing channels.
  *

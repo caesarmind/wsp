@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {duration, expect, test} from '@workspace/playwright-lib';
+﻿import {duration, expect, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify the RHS thread refreshes replies when the center channel has changed.

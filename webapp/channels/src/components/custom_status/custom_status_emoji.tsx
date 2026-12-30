@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useMemo, useRef} from 'react';
+﻿import React, {memo, useMemo, useRef} from 'react';
 import type {MouseEvent, KeyboardEvent} from 'react';
 import {useSelector} from 'react-redux';
 

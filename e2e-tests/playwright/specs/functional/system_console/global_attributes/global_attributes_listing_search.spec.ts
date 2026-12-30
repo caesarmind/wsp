@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Global Attributes listing search.
  * The listing endpoint searches display name and internal name, case-insensitive substring,
  * with `%` and `_` matched literally. Type words ("select") no longer match.

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Shared ABAC test helper functions
  * These functions are used across multiple ABAC test files to reduce duplication
  */

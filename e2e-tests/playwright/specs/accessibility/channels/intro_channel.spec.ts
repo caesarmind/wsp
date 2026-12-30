@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test.fixme('Base channel accessibility', async ({pw, axe}) => {
     // # Create and sign in a new user

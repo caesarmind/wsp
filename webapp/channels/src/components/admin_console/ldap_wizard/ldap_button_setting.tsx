@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useIntl, defineMessages} from 'react-intl';
 
 import type {LdapDiagnosticResult, TestLdapFiltersResponse} from '@workspace/types/admin';

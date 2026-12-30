@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 import (
 	"encoding/json"
@@ -728,7 +726,7 @@ func TestBotHasUserOwner(t *testing.T) {
 		assert.True(t, (&Bot{OwnerId: "abcdefghijklmnopqrstuvwxyz"}).HasUserOwner())
 	})
 
-	for _, pluginID := range []string{"com.workspace.calls", "playbooks", "focalboard"} {
+	for _, pluginID := range []string{"com.workspace.calls", "playbooks", "Boards"} {
 		t.Run(pluginID, func(t *testing.T) {
 			assert.False(t, (&Bot{OwnerId: pluginID}).HasUserOwner())
 		})

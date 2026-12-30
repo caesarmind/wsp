@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useSyncExternalStore} from 'react';
+﻿import {useCallback, useSyncExternalStore} from 'react';
 import {useSelector} from 'react-redux';
 
 import {getCurrentUserId} from 'workspace-redux/selectors/entities/common';

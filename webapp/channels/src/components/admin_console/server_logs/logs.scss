@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Uncapped by the settings width, since log lines are wide.
+﻿// Uncapped by the settings width, since log lines are wide.
 // Background/box-shadow are stripped since the AdminPanel inside now owns
 // that chrome; without this the legacy container doubles it up.
 .admin-console .admin-console__wrapper .admin-console__container.ServerLogs {

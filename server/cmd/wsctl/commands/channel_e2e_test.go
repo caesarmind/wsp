@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"fmt"
@@ -16,7 +14,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestListChannelsCmdF() {
+func (s *WSCTLE2ETestSuite) TestListChannelsCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	var assertChannelNames = func(want []string, lines []any) {
@@ -78,7 +76,7 @@ func (s *MmctlE2ETestSuite) TestListChannelsCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestSearchChannelCmd() {
+func (s *WSCTLE2ETestSuite) TestSearchChannelCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForAllClients("Search nonexistent channel", func(c client.Client) {
@@ -155,7 +153,7 @@ func (s *MmctlE2ETestSuite) TestSearchChannelCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestCreateChannelCmd() {
+func (s *WSCTLE2ETestSuite) TestCreateChannelCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForAllClients("create channel successfully", func(c client.Client) {
@@ -228,7 +226,7 @@ func (s *MmctlE2ETestSuite) TestCreateChannelCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestArchiveChannelsCmdF() {
+func (s *WSCTLE2ETestSuite) TestArchiveChannelsCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("Archive channel", func() {
@@ -266,7 +264,7 @@ func (s *MmctlE2ETestSuite) TestArchiveChannelsCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUnarchiveChannelsCmdF() {
+func (s *WSCTLE2ETestSuite) TestUnarchiveChannelsCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("Unarchive channel", func() {
@@ -312,7 +310,7 @@ func (s *MmctlE2ETestSuite) TestUnarchiveChannelsCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestDeleteChannelsCmd() {
+func (s *WSCTLE2ETestSuite) TestDeleteChannelsCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	previousConfig := s.th.App.Config().ServiceSettings.EnableAPIChannelDeletion
@@ -474,7 +472,7 @@ func (s *MmctlE2ETestSuite) TestDeleteChannelsCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestChannelRenameCmd() {
+func (s *WSCTLE2ETestSuite) TestChannelRenameCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	initChannelName := api4.GenerateTestChannelName()
@@ -585,7 +583,7 @@ func (s *MmctlE2ETestSuite) TestChannelRenameCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestMoveChannelCmd() {
+func (s *WSCTLE2ETestSuite) TestMoveChannelCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 	initChannelName := api4.GenerateTestChannelName()
 	channel, appErr := s.th.App.CreateChannel(s.th.Context, &model.Channel{

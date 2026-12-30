@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export enum NoResultsVariant {
+﻿export enum NoResultsVariant {
     Search = 'Search',
     Files = 'Files',
     ChannelSearch = 'ChannelSearch',

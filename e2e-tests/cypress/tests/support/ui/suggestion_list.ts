@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {SimpleUser} from '@/integration/channels/autocomplete/helpers';
+﻿import type {SimpleUser} from '@/integration/channels/autocomplete/helpers';
 import type {ChainableT} from '@/types';
 
 /**

@@ -1,5 +1,4 @@
-﻿// See LICENSE.txt for license information.
-package commands
+﻿package commands
 
 import (
 	"fmt"
@@ -13,7 +12,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestTeamUserAddCmd() {
+func (s *WSCTLE2ETestSuite) TestTeamUserAddCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})
@@ -164,7 +163,7 @@ func (s *MmctlE2ETestSuite) TestTeamUserAddCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestTeamUsersRemoveCmdF() {
+func (s *WSCTLE2ETestSuite) TestTeamUsersRemoveCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Remove user from team", func(c client.Client) {

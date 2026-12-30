@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useMemo} from 'react';
+﻿import React, {useMemo} from 'react';
 
 import type {Post} from '@workspace/types/posts';
 import type {UserProfile} from '@workspace/types/users';

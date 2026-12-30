@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {handleYoutubeTime} from 'utils/youtube';
+﻿import {handleYoutubeTime} from 'utils/youtube';
 
 describe('Utils.YOUTUBE', () => {
     test('should correctly parse youtube start time formats', () => {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback} from 'react';
+﻿import {useCallback} from 'react';
 import {useDispatch} from 'react-redux';
 
 import {openModal} from 'actions/views/modals';

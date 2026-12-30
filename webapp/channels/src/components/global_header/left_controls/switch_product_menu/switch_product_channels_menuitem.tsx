@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useHistory} from 'react-router-dom';
 
 import {CheckIcon, ProductChannelsIcon} from '@workspace/compass-icons/components';

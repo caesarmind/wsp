@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective Advanced (CEL) mode for the Team-specific membership rules editor on the
  *            System Console per-team page: authoring, validation, save, enforcement and sync.
  * @reference WS-71104

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserProfile} from '@workspace/types/users';
+﻿import type {UserProfile} from '@workspace/types/users';
 
 import {General} from 'workspace-redux/constants';
 import * as ChannelUtils from 'workspace-redux/utils/channel_utils';

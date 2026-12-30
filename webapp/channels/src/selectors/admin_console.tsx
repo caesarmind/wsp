@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import cloneDeep from 'lodash/cloneDeep';
+﻿import cloneDeep from 'lodash/cloneDeep';
 
 import Permissions from 'workspace-redux/constants/permissions';
 import {ResourceToSysConsolePermissionsTable, RESOURCE_KEYS} from 'workspace-redux/constants/permissions_sysconsole';

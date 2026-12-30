@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import deepFreezeAndThrowOnMutation from 'workspace-redux/utils/deep_freeze';
+﻿import deepFreezeAndThrowOnMutation from 'workspace-redux/utils/deep_freeze';
 
 import * as Selectors from './emojis';
 

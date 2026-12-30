@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {v4 as uuidv4} from 'uuid';
+﻿import {v4 as uuidv4} from 'uuid';
 
 import messageMenusData from '../fixtures/hooks/message_menus.json';
 import messageMenusWithDatasourceData from '../fixtures/hooks/message_menus_with_datasource.json';

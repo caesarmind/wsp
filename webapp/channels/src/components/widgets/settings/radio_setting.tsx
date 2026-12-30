@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {memo, useCallback} from 'react';
 import type {ChangeEventHandler} from 'react';
 import {FormattedMessage} from 'react-intl';

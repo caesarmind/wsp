@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"fmt"
@@ -12,7 +10,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestTokenGenerateForUserCmd() {
+func (s *WSCTLE2ETestSuite) TestTokenGenerateForUserCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	tokenDescription := model.NewRandomString(10)
@@ -77,7 +75,7 @@ func (s *MmctlE2ETestSuite) TestTokenGenerateForUserCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestRevokeTokenForAUserCmdF() {
+func (s *WSCTLE2ETestSuite) TestRevokeTokenForAUserCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	previousVal := s.th.App.Config().ServiceSettings.EnableUserAccessTokens

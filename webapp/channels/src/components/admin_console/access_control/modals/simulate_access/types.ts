@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PolicySimulationActionDecision, PolicySimulationSession} from '@workspace/types/access_control';
+﻿import type {PolicySimulationActionDecision, PolicySimulationSession} from '@workspace/types/access_control';
 import type {UserProfile} from '@workspace/types/users';
 
 /**

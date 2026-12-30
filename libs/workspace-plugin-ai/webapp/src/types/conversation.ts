@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Block type discriminator values -- must match Go constants in conversation/content_block.go
 export const BlockTypeText = 'text' as const;

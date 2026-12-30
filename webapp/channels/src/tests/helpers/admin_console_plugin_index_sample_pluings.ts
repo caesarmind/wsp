@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const samplePlugin1 = {
+﻿export const samplePlugin1 = {
     id: 'workspace-autolink',
     name: 'Autolink',
     description: 'Automatically rewrite text matching a regular expression into a Markdown link.',

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package notify_expiring_access_tokens warns the owners of model.UserAccessToken
+﻿// Package notify_expiring_access_tokens warns the owners of model.UserAccessToken
 // ("Personal Access Token" in config and to users, e.g.
 // ServiceSettings.MaximumPersonalAccessTokenLifetimeDays) as their tokens approach
 // expiry.

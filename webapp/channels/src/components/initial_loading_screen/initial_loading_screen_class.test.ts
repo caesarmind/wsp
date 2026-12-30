@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {measureAndReport} from 'utils/performance_telemetry';
+﻿import {measureAndReport} from 'utils/performance_telemetry';
 
 import {InitialLoadingScreenClass} from './initial_loading_screen_class';
 

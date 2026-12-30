@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"github.com/spf13/cobra"
@@ -10,7 +8,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestRolesListCmd() {
+func (s *WSCTLE2ETestSuite) TestRolesListCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("List all available roles", func(c client.Client) {

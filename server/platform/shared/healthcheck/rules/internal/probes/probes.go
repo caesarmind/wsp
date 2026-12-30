@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package probes evaluates the probes of external services that every node runs.
+﻿// Package probes evaluates the probes of external services that every node runs.
 package probes
 
 import (

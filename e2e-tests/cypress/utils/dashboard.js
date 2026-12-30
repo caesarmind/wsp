@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable no-console */
+﻿/* eslint-disable no-console */
 
 /*
  * Environment:

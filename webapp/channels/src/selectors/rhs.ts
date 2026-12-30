@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 import type {Post, PostType} from '@workspace/types/posts';
 
 import {createSelector} from 'workspace-redux/selectors/create_selector';

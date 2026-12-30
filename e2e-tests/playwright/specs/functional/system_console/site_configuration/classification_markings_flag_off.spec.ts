@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Classification markings with the ClassificationMarkings feature flag off.
  * Kept apart from classification_markings.spec.ts: a spec file must request one feature flag combination.
  */

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChannelMembership, ChannelNotifyProps, ChannelType} from '@workspace/types/channels';
+﻿import type {ChannelMembership, ChannelNotifyProps, ChannelType} from '@workspace/types/channels';
 import type {Post, PostType} from '@workspace/types/posts';
 import type {PreferenceType} from '@workspace/types/preferences';
 import type {UserNotifyProps, UserProfile} from '@workspace/types/users';

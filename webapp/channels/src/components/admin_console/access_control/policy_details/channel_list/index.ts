@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import memoize from 'memoize-one';
+﻿import memoize from 'memoize-one';
 import {connect} from 'react-redux';
 import {bindActionCreators} from 'redux';
 import type {Dispatch} from 'redux';

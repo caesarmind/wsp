@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"bytes"
@@ -25,7 +23,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer/human"
 )
 
-func (s *MmctlUnitTestSuite) TestLogsCmd() {
+func (s *WSCTLUnitTestSuite) TestLogsCmd() {
 	const (
 		// testLogMlog is a line as the server writes it, testLogInfo one in an older format
 		testLogMlog       = `{"timestamp":"2026-11-03 08:54:08.903 Z","level":"info","msg":"Server is listening on [::]:8065","caller":"app/server.go:490"}`
@@ -593,14 +591,14 @@ func (s *MmctlUnitTestSuite) TestLogsCmd() {
 		data, _, err := testLogsCmdF(s.client, cmd, []string{})
 
 		s.Require().Error(err)
-		s.Require().Equal(err.Error(), "json formatting cannot be applied on this command. Please check the value of \"MMCTL_FORMAT\"")
+		s.Require().Equal(err.Error(), "json formatting cannot be applied on this command. Please check the value of \"WSCTL_FORMAT\"")
 		s.Require().Len(data, 0)
 
 		viper.Set("format", formatTmp)
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestLogFollower() {
+func (s *WSCTLUnitTestSuite) TestLogFollower() {
 	t0 := time.Date(2026, time.November, 3, 8, 0, 0, 0, time.UTC)
 
 	// perPages holds the page size of each query the last follow made
@@ -903,7 +901,7 @@ func (s *MmctlUnitTestSuite) TestLogFollower() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestLogsUseColors() {
+func (s *WSCTLUnitTestSuite) TestLogsUseColors() {
 	for _, tc := range []struct {
 		name       string
 		env        map[string]string
@@ -927,7 +925,7 @@ func (s *MmctlUnitTestSuite) TestLogsUseColors() {
 	}
 }
 
-func (s *MmctlUnitTestSuite) TestSeenLogs() {
+func (s *WSCTLUnitTestSuite) TestSeenLogs() {
 	t0 := time.Date(2026, time.November, 3, 8, 0, 0, 0, time.UTC)
 
 	s.Run("Forget entries before the cutoff", func() {
@@ -1018,7 +1016,7 @@ func testLogsCmdF(client client.Client, cmd *cobra.Command, args []string) (stdo
 	return data, errBuf.String(), nil
 }
 
-func (s *MmctlUnitTestSuite) TestWarnUnknownPlugins() {
+func (s *WSCTLUnitTestSuite) TestWarnUnknownPlugins() {
 	s.Run("Warn about the IDs no installed plugin has", func() {
 		s.client.
 			EXPECT().

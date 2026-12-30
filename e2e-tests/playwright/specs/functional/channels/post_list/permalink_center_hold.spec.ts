@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ServerChannel} from '@workspace/types/channels';
+﻿import type {ServerChannel} from '@workspace/types/channels';
 import type {Post} from '@workspace/types/posts';
 import type {Team} from '@workspace/types/teams';
 import type {Page} from '@playwright/test';

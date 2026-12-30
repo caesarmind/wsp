@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package llmtest provides test and benchmark helpers for the llm package.
 // It exists so that production code never links against the testing package.

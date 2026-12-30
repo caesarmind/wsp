@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IntlShape} from 'react-intl';
+﻿import type {IntlShape} from 'react-intl';
 
 import {
     ADAPTIVE_CARDS_COMPLEX,

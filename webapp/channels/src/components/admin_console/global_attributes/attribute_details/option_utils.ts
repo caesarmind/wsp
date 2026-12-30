@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyFieldOption} from '@workspace/types/properties';
+﻿import type {PropertyFieldOption} from '@workspace/types/properties';
 
 // Helpers for working with unranked (Select/Multiselect) property-field
 // options, whose order IS array position. The ranked counterparts live in

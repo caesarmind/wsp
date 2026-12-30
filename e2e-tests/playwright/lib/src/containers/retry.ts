@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {errorTestcontainers} from './log';
+﻿import {errorTestcontainers} from './log';
 
 import {duration, wait} from '@/util';
 

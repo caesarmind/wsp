@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MmBlock} from '@workspace/types/mm_blocks';
+﻿import type {MmBlock} from '@workspace/types/mm_blocks';
 
 import {
     createDefaultBlock,

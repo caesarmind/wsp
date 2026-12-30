@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Divider} from '@mui/material';
+﻿import {Divider} from '@mui/material';
 import type {DividerProps} from '@mui/material';
 import type {ElementType} from 'react';
 import React, {useContext} from 'react';

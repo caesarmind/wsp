@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective E2E coverage for public-channel ABAC behavior:
  *   - Default channels are not eligible for ABAC policies (channel-settings + team-settings paths)
  *   - A policy on a public channel surfaces matching users a "Recommended" channel entry

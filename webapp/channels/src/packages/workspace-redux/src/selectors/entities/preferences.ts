@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {CollapsedThreads} from '@workspace/types/config';
+﻿import {CollapsedThreads} from '@workspace/types/config';
 import type {PreferencesType, PreferenceType} from '@workspace/types/preferences';
 import type {GlobalState} from '@workspace/types/store';
 

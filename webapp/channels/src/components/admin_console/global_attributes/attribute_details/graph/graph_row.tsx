@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {DropIndicator} from '@atlaskit/pragmatic-drag-and-drop-react-drop-indicator/border';
+﻿import {DropIndicator} from '@atlaskit/pragmatic-drag-and-drop-react-drop-indicator/border';
 import classNames from 'classnames';
 import React, {useState} from 'react';
 import {defineMessages, FormattedMessage, useIntl} from 'react-intl';

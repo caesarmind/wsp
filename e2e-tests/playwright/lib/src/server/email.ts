@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {testConfig} from '@/test_config';
+﻿import {testConfig} from '@/test_config';
 
 export type InbucketEmail = {
     id: string;

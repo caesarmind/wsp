@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package auth holds the health rules for AD/LDAP, SAML, OAuth, sessions and signup.
+﻿// Package auth holds the health rules for AD/LDAP, SAML, OAuth, sessions and signup.
 package auth
 
 import (

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Translation Layer for the Interactive Messages framework.
+﻿// Translation Layer for the Interactive Messages framework.
 //
 // Detects which payload format is present in post props and normalises it
 // into the canonical mm_blocks schema. Priority order (highest first):

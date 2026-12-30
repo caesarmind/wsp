@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import path from 'path';
+﻿import path from 'path';
 import {fileURLToPath} from 'url';
 
 import {FlatCompat} from '@eslint/eslintrc';
@@ -361,7 +359,6 @@ const base = {
             {
                 source: 'string',
                 style: 'line',
-                content: 'Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.\nSee LICENSE.txt for license information.',
                 trailingNewlines: 2,
             },
         ],

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {DelayedDataLoader, BackgroundDataLoader} from './data_loader';
+﻿import {DelayedDataLoader, BackgroundDataLoader} from './data_loader';
 
 jest.useFakeTimers();
 

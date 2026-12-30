@@ -1,3 +1,1 @@
-﻿// See LICENSE.txt for license information.
-
-export {default} from './button';
+﻿export {default} from './button';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {SearchFileExtensionProvider} from './extension_suggestions_provider';
+﻿import {SearchFileExtensionProvider} from './extension_suggestions_provider';
 
 describe('components/new_search/SearchFileExtensionProvider', () => {
     test('should not provide any file extensions whenever there is not pretext with ext: in it', () => {

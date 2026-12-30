@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {PropertyField, PropertyFieldOption, PropertyGroup, PropertyValue} from '@workspace/types/properties';
+﻿import type {PropertyField, PropertyFieldOption, PropertyGroup, PropertyValue} from '@workspace/types/properties';
 import {supportsOptions} from '@workspace/types/properties';
 import {POST_ATTRIBUTES_PROPERTY_GROUP_NAME, POST_ATTRIBUTES_PROPERTY_OBJECT_TYPE} from '@workspace/types/properties_post';
 import type {GlobalState} from '@workspace/types/store';

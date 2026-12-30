@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import os from 'node:os';
+﻿import os from 'node:os';
 
 import chalk from 'chalk';
 import type {TestInfo} from '@playwright/test';

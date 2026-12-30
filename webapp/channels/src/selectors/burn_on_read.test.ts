@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getPreferenceKey} from 'workspace-redux/utils/preference_utils';
+﻿import {getPreferenceKey} from 'workspace-redux/utils/preference_utils';
 
 import TestHelper from 'packages/workspace-redux/test/test_helper';
 import {LicenseSkus} from 'utils/constants';

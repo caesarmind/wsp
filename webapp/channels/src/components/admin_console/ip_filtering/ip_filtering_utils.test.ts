@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AllowedIPRange} from '@workspace/types/config';
+﻿import type {AllowedIPRange} from '@workspace/types/config';
 
 import {isIPAddressInRanges, validateCIDR} from './ip_filtering_utils';
 

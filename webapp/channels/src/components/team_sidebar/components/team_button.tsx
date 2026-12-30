@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Draggable} from '@hello-pangea/dnd';
+﻿import {Draggable} from '@hello-pangea/dnd';
 import classNames from 'classnames';
 import React, {useCallback, useMemo, type JSX} from 'react';
 import {defineMessages, useIntl} from 'react-intl';

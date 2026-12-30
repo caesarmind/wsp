@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChangeEvent, FormEvent, JSX} from 'react';
+﻿import type {ChangeEvent, FormEvent, JSX} from 'react';
 import React, {useMemo, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';

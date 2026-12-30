@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Unarchiving a channel that lacks a value for a required channel attribute.
  * The dialog asks for the values the person can set and the server refuses the
  * restore without them; when the person can't set them, the channel is restored

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChannelBookmarkWithFileInfo, UpdateChannelBookmarkResponse} from '@workspace/types/channel_bookmarks';
+﻿import type {ChannelBookmarkWithFileInfo, UpdateChannelBookmarkResponse} from '@workspace/types/channel_bookmarks';
 import type {ChannelCategory} from '@workspace/types/channel_categories';
 import type {Channel, ChannelJoinRequest, ChannelMembership, ChannelType} from '@workspace/types/channels';
 import type {Subscription} from '@workspace/types/cloud';

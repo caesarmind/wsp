@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {RecentEmojiData} from '@workspace/types/emojis';
+﻿import type {RecentEmojiData} from '@workspace/types/emojis';
 import type {DeepPartial} from '@workspace/types/utilities';
 
 import {getPreferenceKey} from 'workspace-redux/utils/preference_utils';

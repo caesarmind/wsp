@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo} from 'react';
+﻿import React, {memo} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
 import ContactUsButton from 'components/announcement_bar/contact_sales/contact_us';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import debounce from 'lodash/debounce';
+﻿import debounce from 'lodash/debounce';
 import React, {useCallback, useEffect, useMemo, useState} from 'react';
 import {FormattedMessage, defineMessage, useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';

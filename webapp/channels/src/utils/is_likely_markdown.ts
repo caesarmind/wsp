@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Beyond this size the check isn't worth running on every render
+﻿// Beyond this size the check isn't worth running on every render
 const MAX_LENGTH = 50000;
 
 // Distinct constructs needed before text counts as Markdown, since any single one also appears in

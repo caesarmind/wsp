@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 import type {PropertyField} from '@workspace/types/properties';
 
 import type {ResourceObjectType} from './global_attributes_helpers';

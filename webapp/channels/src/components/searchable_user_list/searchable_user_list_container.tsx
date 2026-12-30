@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState, type JSX} from 'react';
+﻿import React, {useState, type JSX} from 'react';
 
 import type {Channel, ChannelMembership} from '@workspace/types/channels';
 import type {TeamMembership} from '@workspace/types/teams';

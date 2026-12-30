@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 
 import {findMatchingRegistration} from 'utils/channel_matchers';
 import {createPluginErrorLog} from 'utils/plugin_error_log';

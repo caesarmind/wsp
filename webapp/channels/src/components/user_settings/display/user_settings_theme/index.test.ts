@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {ErrorTypes} from 'workspace-redux/action_types';
+﻿import {ErrorTypes} from 'workspace-redux/action_types';
 
 import mockStore from 'tests/test_store';
 

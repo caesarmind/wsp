@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import nock from 'nock';
+﻿import nock from 'nock';
 
 import type {ChannelCategory} from '@workspace/types/channel_categories';
 import {CategorySorting} from '@workspace/types/channel_categories';

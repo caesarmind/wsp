@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AdminConfig} from '@workspace/types/config';
+﻿import type {AdminConfig} from '@workspace/types/config';
 
 import {RESOURCE_KEYS} from 'workspace-redux/constants/permissions_sysconsole';
 

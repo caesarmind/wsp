@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // HTML artifacts: when the agent's CreateFile tool writes an .html file and
 // `enableHTMLArtifacts` is on, the bot post renders it as a sandboxed,

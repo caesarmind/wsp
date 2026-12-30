@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {APIRequestContext, Locator, Page} from '@playwright/test';
+﻿import type {APIRequestContext, Locator, Page} from '@playwright/test';
 import {CollapsedThreads} from '@workspace/types/config';
 import type {UserProfile} from '@workspace/types/users';
 

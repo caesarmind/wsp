@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, testConfig} from '@workspace/playwright-lib';
+﻿import {expect, test, testConfig} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify deleting a root post that has a reply warns about the comment, closes the thread, and removes both messages.

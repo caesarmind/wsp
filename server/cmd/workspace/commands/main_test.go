@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"flag"
@@ -13,8 +10,6 @@ import (
 	"github.com/workspace/workspace/server/v8/channels/testlib"
 )
 
-// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 type TestConfig struct {
 	TestServiceSettings       TestServiceSettings

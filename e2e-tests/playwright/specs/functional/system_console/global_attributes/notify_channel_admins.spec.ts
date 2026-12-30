@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — "Notify all channel admins" (WS-70717).
  *
  * The one part of this feature not worth much as a unit test and everything

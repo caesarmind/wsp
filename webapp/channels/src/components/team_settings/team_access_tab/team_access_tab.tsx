@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useState, useRef} from 'react';
+﻿import React, {useCallback, useState, useRef} from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import type {AccessControlPolicy} from '@workspace/types/access_control';

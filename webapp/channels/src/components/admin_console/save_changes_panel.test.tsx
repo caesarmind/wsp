@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createBrowserHistory} from 'history';
+﻿import {createBrowserHistory} from 'history';
 import React from 'react';
 
 import type {DeepPartial} from '@workspace/types/utilities';

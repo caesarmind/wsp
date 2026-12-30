@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — classification's own attribute page.
  *
  * Classification's fields are created by the Classification Markings page, so the

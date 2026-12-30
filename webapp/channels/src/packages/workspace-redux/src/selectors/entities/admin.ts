@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {LogNodeKey} from '@workspace/types/admin';
+﻿import {LogNodeKey} from '@workspace/types/admin';
 import type {LogObject, LogObjectWithNode} from '@workspace/types/admin';
 import type {DataRetentionCustomPolicies, DataRetentionCustomPolicy} from '@workspace/types/data_retention';
 import type {PluginStatusRedux} from '@workspace/types/plugins';

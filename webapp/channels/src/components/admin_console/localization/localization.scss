@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Compass AdminPanel always renders a body slot; collapse it when auto-translation is off.
+﻿// Compass AdminPanel always renders a body slot; collapse it when auto-translation is off.
 #AutoTranslationSettings [class*='admin-panel__body']:empty {
     display: none;
     padding: 0;

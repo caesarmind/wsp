@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// A project's catalog surfaces, read and written the way their checkers
+﻿// A project's catalog surfaces, read and written the way their checkers
 // require. Every script runs from the root of the repository it translates,
 // whose i18n/config.json names them (see i18n/README.md):
 //

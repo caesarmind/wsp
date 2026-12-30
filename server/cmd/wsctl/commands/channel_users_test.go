@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -15,7 +13,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestChannelUsersAddCmdF() {
+func (s *WSCTLUnitTestSuite) TestChannelUsersAddCmdF() {
 	channelArg := teamID + ":" + channelName
 	mockTeam := model.Team{Id: teamID}
 	mockChannel := model.Channel{Id: channelID, Name: channelName}
@@ -186,7 +184,7 @@ func channelUsersListTestCmd() *cobra.Command {
 	return cmd
 }
 
-func (s *MmctlUnitTestSuite) TestChannelUsersListCmd() {
+func (s *WSCTLUnitTestSuite) TestChannelUsersListCmd() {
 	channelArg := teamID + ":" + channelName
 	mockTeam := model.Team{Id: teamID}
 	mockChannel := model.Channel{Id: channelID, Name: channelName}
@@ -532,7 +530,7 @@ func (s *MmctlUnitTestSuite) TestChannelUsersListCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestChannelUsersRemoveCmd() {
+func (s *WSCTLUnitTestSuite) TestChannelUsersRemoveCmd() {
 	mockUser := model.User{Id: userID, Email: userEmail}
 	mockUser2 := model.User{Id: userID + "2", Email: userID + "2@example.com"}
 	mockUser3 := model.User{Id: userID + "3", Email: userID + "3@example.com"}

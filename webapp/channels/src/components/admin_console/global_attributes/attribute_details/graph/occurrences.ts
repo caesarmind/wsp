@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {OCCURRENCE_KEY_SEPARATOR} from 'components/property_fields/graph';
+﻿import {OCCURRENCE_KEY_SEPARATOR} from 'components/property_fields/graph';
 import type {GraphOccurrence} from 'components/property_fields/graph';
 
 export function flattenOccurrenceTree(roots: GraphOccurrence[]): GraphOccurrence[] {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessage} from 'react-intl';
+﻿import {defineMessage} from 'react-intl';
 
 const cta = defineMessage({
     id: 'licensingPage.overageUsersBanner.cta',

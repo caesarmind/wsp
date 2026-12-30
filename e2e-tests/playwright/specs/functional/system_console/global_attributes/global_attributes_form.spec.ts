@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Global Attributes create/edit form (Definition, options, external
  * source, Applies-to).
  *

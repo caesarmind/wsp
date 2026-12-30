@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField} from './properties';
+﻿import type {PropertyField} from './properties';
 import type {PropertyFieldOwner} from './properties_user';
 
 // Mirrors model/global_attribute_listing.go.

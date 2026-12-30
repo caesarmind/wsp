@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {PropertyField, PropertyValue} from '@workspace/types/properties';
+﻿import type {PropertyField, PropertyValue} from '@workspace/types/properties';
 import type {GlobalState} from '@workspace/types/store';
 import type {DeepPartial} from '@workspace/types/utilities';
 

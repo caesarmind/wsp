@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as teamsActions from 'workspace-redux/actions/teams';
+﻿import * as teamsActions from 'workspace-redux/actions/teams';
 
 import * as teamActions from 'actions/team_actions';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {BrowserContext, Page} from '@playwright/test';
+﻿import type {BrowserContext, Page} from '@playwright/test';
 import type {Client4} from '@workspace/client';
 import type {Team} from '@workspace/types/teams';
 import type {UserProfile} from '@workspace/types/users';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {Client4} from 'workspace-redux/client';
 import {isGuest} from 'workspace-redux/utils/user_utils';

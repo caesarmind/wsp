@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect} from 'react-redux';
+﻿import {connect} from 'react-redux';
 
 import {getConfig, getLicense} from 'workspace-redux/selectors/entities/general';
 import {getCurrentUser} from 'workspace-redux/selectors/entities/users';

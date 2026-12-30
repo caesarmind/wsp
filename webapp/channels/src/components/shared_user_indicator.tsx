@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import type {AriaRole, AriaAttributes} from 'react';
 import React from 'react';
 import {useIntl} from 'react-intl';

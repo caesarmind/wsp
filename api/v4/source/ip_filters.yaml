@@ -1,4 +1,4 @@
-  /api/v4/ip_filtering:
+﻿/api/v4/ip_filtering:
     get:
       tags:
         - ip

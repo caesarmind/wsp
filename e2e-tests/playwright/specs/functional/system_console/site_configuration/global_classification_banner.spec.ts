@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Global Classification Banner — end-to-end tests.
  * Validates that the banner component renders (or does not render) correctly
  * based on property field attrs: feature flag, enabled state, level selection, placement.

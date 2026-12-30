@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// package driver implements a DB driver that can be used by plugins
+﻿// package driver implements a DB driver that can be used by plugins
 // to make SQL queries using RPC. This helps to avoid opening new connections
 // for every plugin, and lets everyone use the central connection
 // pool in the server.

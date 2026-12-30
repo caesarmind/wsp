@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {defineMessage, defineMessages, FormattedMessage, useIntl} from 'react-intl';
 
 import {PlusIcon} from '@workspace/compass-icons/components';

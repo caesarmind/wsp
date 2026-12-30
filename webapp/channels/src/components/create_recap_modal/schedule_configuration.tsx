@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import moment from 'moment-timezone';
+﻿import moment from 'moment-timezone';
 import React, {useMemo} from 'react';
 import {useIntl, FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo} from 'react';
+﻿import React, {memo} from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import * as PostList from 'workspace-redux/utils/post_list';

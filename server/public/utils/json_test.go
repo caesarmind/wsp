@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package utils_test
+﻿package utils_test
 
 import (
 	"encoding/json"

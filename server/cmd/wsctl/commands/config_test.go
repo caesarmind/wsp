@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"bytes"
@@ -27,7 +25,7 @@ const (
 	configFilePluginPayload = "{\"PluginSettings\": {\"Plugins\": {\"plugin.1\": {\"new\": \"key\", \"existing\": \"replacement\"}, \"plugin.2\": {\"this is\": \"new\"}}}}"
 )
 
-func (s *MmctlUnitTestSuite) TestConfigGetCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigGetCmd() {
 	s.Run("Get a string config value for a given key", func() {
 		printer.Clean()
 		args := []string{"SqlSettings.DriverName"}
@@ -436,7 +434,7 @@ func (s *MmctlUnitTestSuite) TestConfigGetCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestConfigSetCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigSetCmd() {
 	s.Run("Set a string config value for a given key", func() {
 		printer.Clean()
 		args := []string{"SqlSettings.DriverName", "postgres"}
@@ -790,14 +788,14 @@ func (s *MmctlUnitTestSuite) TestConfigSetCmd() {
 	})
 }
 
-func captureWarnings(s *MmctlUnitTestSuite) *bytes.Buffer {
+func captureWarnings(s *WSCTLUnitTestSuite) *bytes.Buffer {
 	var buf bytes.Buffer
 	printer.SetErrorWriter(&buf)
 	s.T().Cleanup(func() { printer.SetErrorWriter(os.Stderr) })
 	return &buf
 }
 
-func (s *MmctlUnitTestSuite) TestConfigPatchCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigPatchCmd() {
 	tmpFile, err := os.CreateTemp(os.TempDir(), "config_*.json")
 	s.Require().NoError(err)
 
@@ -948,7 +946,7 @@ func (s *MmctlUnitTestSuite) TestConfigPatchCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestConfigResetCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigResetCmd() {
 	s.Run("Reset a single key", func() {
 		printer.Clean()
 		args := []string{"SqlSettings.DriverName"}
@@ -1049,7 +1047,7 @@ func (s *MmctlUnitTestSuite) TestConfigResetCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestConfigEditCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigEditCmd() {
 	setEditorScript := func(sedExpr string) {
 		script := filepath.Join(s.T().TempDir(), "editor.sh")
 		s.Require().NoError(os.WriteFile(script, []byte("#!/bin/sh\nsed -i.bak '"+sedExpr+"' \"$1\" && rm \"$1.bak\"\n"), 0700))
@@ -1109,7 +1107,7 @@ func (s *MmctlUnitTestSuite) TestConfigEditCmd() {
 	}
 }
 
-func (s *MmctlUnitTestSuite) TestConfigShowCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigShowCmd() {
 	s.Run("Should show config", func() {
 		printer.Clean()
 		mockConfig := &model.Config{}
@@ -1143,7 +1141,7 @@ func (s *MmctlUnitTestSuite) TestConfigShowCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestConfigReloadCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigReloadCmd() {
 	s.Run("Should reload config", func() {
 		printer.Clean()
 
@@ -1172,7 +1170,7 @@ func (s *MmctlUnitTestSuite) TestConfigReloadCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestConfigMigrateCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigMigrateCmd() {
 	s.Run("Should fail without the --local flag", func() {
 		printer.Clean()
 		args := []string{"from", "to"}
@@ -1250,7 +1248,7 @@ func TestCloudRestricted(t *testing.T) {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestConfigRollbackCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigRollbackCmd() {
 	configID := model.NewId()
 	changes := []*model.ConfigChange{{Path: "TeamSettings.SiteName", OldValue: "New Site", NewValue: "Old Site"}}
 	expectRestore := func(dryRun bool, changes []*model.ConfigChange) {
@@ -1450,7 +1448,7 @@ func TestSetConfigValue(t *testing.T) {
 	}
 }
 
-func (s *MmctlUnitTestSuite) TestConfigExportCmd() {
+func (s *WSCTLUnitTestSuite) TestConfigExportCmd() {
 	s.Run("Should get the config as-is", func() {
 		// there is not much to test as the config is returned as-is
 		// adding a test to make sure future changes are not breaking this

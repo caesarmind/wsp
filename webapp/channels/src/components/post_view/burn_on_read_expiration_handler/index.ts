@@ -1,3 +1,1 @@
-﻿// See LICENSE.txt for license information.
-
-export {default} from './burn_on_read_expiration_handler';
+﻿export {default} from './burn_on_read_expiration_handler';

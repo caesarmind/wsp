@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Finalize a run: apply the plan and its payloads to the catalogs, and advance
+﻿// Finalize a run: apply the plan and its payloads to the catalogs, and advance
 // the baseline.
 //
 //   node i18n/scripts/finalize.mjs <workdir> [--no-verify]

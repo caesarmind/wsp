@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {useId, useMemo} from 'react';
 import type {FocusEventHandler, ReactElement} from 'react';
 import {defineMessages, useIntl} from 'react-intl';

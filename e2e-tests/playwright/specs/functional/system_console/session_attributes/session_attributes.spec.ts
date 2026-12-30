@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * E2E tests for System Console > System Attributes > Session Attributes.
  *
  * Covers the seeded session-attribute listing table, per-row TTL/Grace/Enable/

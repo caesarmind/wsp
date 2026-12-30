@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Whether a translation uses a word or phrase of its own language, such as a
+﻿// Whether a translation uses a word or phrase of its own language, such as a
 // UI label or a glossary target, allowing for the inflection the sentence
 // around it needs.
 import {flatten} from './catalogs.mjs';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import Provider from './provider';
+﻿import Provider from './provider';
 import type {ResultsCallback} from './provider';
 import SearchDateSuggestion from './search_date_suggestion';
 

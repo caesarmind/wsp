@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {RenderPermissionsState} from '@workspace/types/render_permissions';
+﻿import type {RenderPermissionsState} from '@workspace/types/render_permissions';
 
 import {RenderPermissionTypes, UserTypes} from 'workspace-redux/action_types';
 

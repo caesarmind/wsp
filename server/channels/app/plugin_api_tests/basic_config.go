@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package plugin_api_tests
+﻿package plugin_api_tests
 
 import "reflect"
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 const MAX_ROOT_HTML_BYTES = 10 * 1024;
 const ONE_YEAR_MAX_AGE = 'max-age=31556926';

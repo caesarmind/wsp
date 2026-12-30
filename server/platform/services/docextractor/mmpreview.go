@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package docextractor
+﻿package docextractor
 
 // MMPreview is a micro-service to convert from any libreoffice supported
 // format into a PDF file, and then we use the regular pdf extractor to convert

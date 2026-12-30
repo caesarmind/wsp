@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type Recap = {
+﻿export type Recap = {
     id: string;
     user_id: string;
     title: string;

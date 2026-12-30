@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getPluginPreferenceKey} from './preferences';
+﻿import {getPluginPreferenceKey} from './preferences';
 
 describe('getPluginPreferenceKey', () => {
     it('Does not go over 32 characters', () => {

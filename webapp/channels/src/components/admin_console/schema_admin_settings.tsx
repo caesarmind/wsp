@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 import {FormattedMessage} from 'react-intl';
 import type {IntlShape, MessageDescriptor} from 'react-intl';
 import {Link} from 'react-router-dom';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Audit} from './audits';
+﻿import type {Audit} from './audits';
 import type {Channel} from './channels';
 import type {Group} from './groups';
 import type {Session} from './sessions';

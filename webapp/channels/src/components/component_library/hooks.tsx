@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useMemo, useState, type JSX} from 'react';
+﻿import React, {useCallback, useMemo, useState, type JSX} from 'react';
 
 import './component_library.scss';
 

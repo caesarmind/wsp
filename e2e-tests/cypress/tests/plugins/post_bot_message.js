@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const axios = require('axios');
+﻿const axios = require('axios');
 module.exports = async ({token, message, props = {}, channelId, rootId, createAt = 0, baseUrl}) => {
     let response;
     try {

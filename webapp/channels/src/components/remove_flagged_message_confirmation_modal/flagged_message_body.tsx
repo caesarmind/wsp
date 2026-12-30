@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useMemo} from 'react';
+﻿import React, {useMemo} from 'react';
 import {useIntl} from 'react-intl';
 
 import type {ContentFlaggingConfig} from '@workspace/types/content_flagging';

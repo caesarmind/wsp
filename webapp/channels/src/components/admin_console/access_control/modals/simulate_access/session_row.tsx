@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useMemo, type JSX} from 'react';
+﻿import React, {useMemo, type JSX} from 'react';
 import {FormattedMessage, FormattedRelativeTime} from 'react-intl';
 
 import type {PolicySimulationSession} from '@workspace/types/access_control';

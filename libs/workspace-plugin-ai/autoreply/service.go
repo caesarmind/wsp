@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package autoreply stores and serves per-channel agent auto-reply settings.
 // Writes are validated and persisted to Postgres; reads on the message trigger

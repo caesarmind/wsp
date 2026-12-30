@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField, PropertyFieldOption, SelectPropertyField} from '@workspace/types/properties';
+﻿import type {PropertyField, PropertyFieldOption, SelectPropertyField} from '@workspace/types/properties';
 
 import {hasOptions, resolveFieldOptionChips, resolveOption, resolveOptionChips} from './property_options';
 

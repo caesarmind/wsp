@@ -1,5 +1,4 @@
-﻿// See LICENSE.txt for license information.
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +13,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlUnitTestSuite) TestGetUserFromArgs() {
+func (s *WSCTLUnitTestSuite) TestGetUserFromArgs() {
 	s.Run("user not found", func() {
 		notFoundEmail := "emailNotfound@notfound.com"
 		notFoundErr := errors.New("user not found")
@@ -106,7 +105,7 @@ func (s *MmctlUnitTestSuite) TestGetUserFromArgs() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestGetUserFromArg_PrefersIdWhenArgLooksLikeId() {
+func (s *WSCTLUnitTestSuite) TestGetUserFromArg_PrefersIdWhenArgLooksLikeId() {
 	resolvers := []struct {
 		name string
 		call func(arg string) (*model.User, error)

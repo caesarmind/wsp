@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 type EmailNotificationContent struct {
 	Subject     string `json:"subject,omitempty"`

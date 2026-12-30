@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessage} from 'react-intl';
+﻿import {defineMessage} from 'react-intl';
 
 import type {ChannelNotifyProps} from '@workspace/types/channels';
 import type {UserNotifyProps} from '@workspace/types/users';

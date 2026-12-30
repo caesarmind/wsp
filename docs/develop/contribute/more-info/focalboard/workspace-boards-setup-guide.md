@@ -9,12 +9,12 @@ From Workspace v7.11, Workspace Boards is a core part of the product that cannot
 </Note>
 
 
-In Workspace v7.10 and earlier releases, **[Workspace Boards](https://workspace.com/boards/)** is the Workspace plugin version of Focalboard that combines project management tools with messaging and collaboration for teams of all sizes. It is installed and enabled by default in Workspace v6.0 and later. For working with Focalboard as a standalone application, please refer to the [Personal Server Setup Guide](/developers/contribute/more-info/focalboard/personal-server-setup-guide).
+In Workspace v7.10 and earlier releases, **[Workspace Boards](https://workspace.com/boards/)** is the Workspace plugin version of Boards that combines project management tools with messaging and collaboration for teams of all sizes. It is installed and enabled by default in Workspace v6.0 and later. For working with Boards as a standalone application, please refer to the [Personal Server Setup Guide](/developers/contribute/more-info/Boards/personal-server-setup-guide).
 
 ## Build the plugin
 
 
-1. Fork the [Focalboard repository](https://github.com/workspace/focalboard) and clone it locally. Clone [Workspace](https://github.com/workspace/workspace) in a sibling directory.
+1. Fork the [Boards repository](https://github.com/workspace/Boards) and clone it locally. Clone [Workspace](https://github.com/workspace/workspace) in a sibling directory.
 2. Define an environment variable ``EXCLUDE_ENTERPRISE`` with a value of ``1``.
 3. To install the dependencies:
 ```
@@ -30,7 +30,7 @@ cd workspace-plugin
 make dist
 ```
 
-Refer to the [dev-release.yml](https://github.com/workspace/focalboard/blob/main/.github/workflows/dev-release.yml#L168) workflow for the up-to-date commands that are run as part of CI.
+Refer to the [dev-release.yml](https://github.com/workspace/Boards/blob/main/.github/workflows/dev-release.yml#L168) workflow for the up-to-date commands that are run as part of CI.
 
 ## Upload and install the plugin
 

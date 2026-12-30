@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {combineReducers} from 'redux';
+﻿import {combineReducers} from 'redux';
 
 import type {ChannelCategory} from '@workspace/types/channel_categories';
 

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // The Settings view's sections, in tab order. Each is a URL segment:
 // /plug/<plugin>/agents/settings/<section>.

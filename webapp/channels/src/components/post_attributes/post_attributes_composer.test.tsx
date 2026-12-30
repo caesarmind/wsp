@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import userEvent from '@testing-library/user-event';
+﻿import userEvent from '@testing-library/user-event';
 import React, {useEffect} from 'react';
 
 import type {FieldType, PropertyField} from '@workspace/types/properties';

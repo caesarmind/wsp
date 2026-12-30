@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {fireEvent, waitFor} from '@testing-library/react';
+﻿import {fireEvent, waitFor} from '@testing-library/react';
 import React from 'react';
 
 import type {EntityCard} from '@workspace/types/posts';

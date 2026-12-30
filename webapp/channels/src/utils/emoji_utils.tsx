@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import emojiRegex from 'emoji-regex';
+﻿import emojiRegex from 'emoji-regex';
 import React from 'react';
 
 import type {Emoji, SystemEmoji} from '@workspace/types/emojis';

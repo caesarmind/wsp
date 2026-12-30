@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useEffect, useMemo, useRef, useState, type JSX} from 'react';
+﻿import React, {memo, useEffect, useMemo, useRef, useState, type JSX} from 'react';
 import AutoSizer from 'react-virtualized-auto-sizer';
 import {VariableSizeList} from 'react-window';
 import InfiniteLoader from 'react-window-infinite-loader';

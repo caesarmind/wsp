@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect, useRef, useState} from 'react';
+﻿import {useEffect, useRef, useState} from 'react';
 
 import type {Team} from '@workspace/types/teams';
 

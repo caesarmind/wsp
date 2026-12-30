@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {currentUserId, dmChannel, makeCallButton, makeState as makeCallMenuState, userId} from 'components/call_menu/call_menu_test_helpers';
+﻿import {currentUserId, dmChannel, makeCallButton, makeState as makeCallMenuState, userId} from 'components/call_menu/call_menu_test_helpers';
 import type {StateOptions} from 'components/call_menu/call_menu_test_helpers';
 
 import type {GlobalState} from 'types/store';

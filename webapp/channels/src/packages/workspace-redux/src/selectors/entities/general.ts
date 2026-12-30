@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ClientConfig, FeatureFlags, ClientLicense} from '@workspace/types/config';
+﻿import type {ClientConfig, FeatureFlags, ClientLicense} from '@workspace/types/config';
 import {POST_ATTRIBUTES_PROPERTY_GROUP_NAME} from '@workspace/types/properties_post';
 import type {UserPropertyField} from '@workspace/types/properties_user';
 import type {GlobalState} from '@workspace/types/store';

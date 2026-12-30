@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useState} from 'react';
+﻿import React, {useEffect, useState} from 'react';
 import {useIntl} from 'react-intl';
 import type {ActionMeta, Options, OnChangeValue} from 'react-select';
 import AsyncSelect from 'react-select/async';

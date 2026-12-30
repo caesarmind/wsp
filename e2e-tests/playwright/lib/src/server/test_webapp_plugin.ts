@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {gzipSync} from 'node:zlib';
+﻿import {gzipSync} from 'node:zlib';
 
 import type {Client4} from '@workspace/client';
 import {expect} from '@playwright/test';

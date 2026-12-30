@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"time"
@@ -12,7 +10,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlE2ETestSuite) TestCreateJobCmdF() {
+func (s *WSCTLE2ETestSuite) TestCreateJobCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	newCmd := func() *cobra.Command {
@@ -55,7 +53,7 @@ func (s *MmctlE2ETestSuite) TestCreateJobCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestShowJobCmdF() {
+func (s *WSCTLE2ETestSuite) TestShowJobCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	job, appErr := s.th.App.CreateJob(s.th.Context, &model.Job{
@@ -92,7 +90,7 @@ func (s *MmctlE2ETestSuite) TestShowJobCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestCancelJobCmdF() {
+func (s *WSCTLE2ETestSuite) TestCancelJobCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("cancel a job without permissions", func() {

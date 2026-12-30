@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentType, ReactNode} from 'react';
+﻿import type {ComponentType, ReactNode} from 'react';
 import type {MessageDescriptor} from 'react-intl';
 import {defineMessages} from 'react-intl';
 

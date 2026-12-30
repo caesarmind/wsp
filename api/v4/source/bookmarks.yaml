@@ -1,4 +1,4 @@
-  /api/v4/channels/{channel_id}/bookmarks:
+﻿/api/v4/channels/{channel_id}/bookmarks:
     get:
       tags:
         - bookmarks

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {teamRuleGuardErrorId} from './team_rule_guards';
+﻿import {teamRuleGuardErrorId} from './team_rule_guards';
 
 describe('teamRuleGuardErrorId', () => {
     test('flags resource attribute references', () => {

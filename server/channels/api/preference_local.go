@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package api4
+﻿package api4
 
 func (api *API) InitPreferenceLocal() {
 	api.BaseRoutes.Preferences.Handle("", api.APILocal(getPreferences)).Methods("GET")

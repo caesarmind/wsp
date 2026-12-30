@@ -22220,8 +22220,6 @@ type Va_list = X__builtin_va_list /* <builtin>:50:27 */
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // Internal interface definitions for SQLite.
 //
 
@@ -22269,8 +22267,6 @@ type Va_list = X__builtin_va_list /* <builtin>:50:27 */
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains code that is specific to MSVC.
 
 //************* End of msvc.h ***********************************************
@@ -22287,8 +22283,6 @@ type Va_list = X__builtin_va_list /* <builtin>:50:27 */
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains code that is specific to Wind River's VxWorks
 // This is not VxWorks.
@@ -22374,8 +22368,6 @@ type Va_list = X__builtin_va_list /* <builtin>:50:27 */
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This header file defines the interface that the SQLite library
 // presents to client programs.  If a C-function, structure, datatype,
 // or constant definition does not appear in this file, then it is
@@ -22537,13 +22529,9 @@ type X__gnuc_va_list = X__builtin_va_list /* /usr/x86_64-w64-mingw32/include/std
 // verify that values returned by these interfaces match the macros in
 // the header, and thus ensure that the application is
 // compiled with matching library and header files.
-//
-//
 //	assert( sqlite3_libversion_number()==SQLITE_VERSION_NUMBER );
 //	assert( strncmp(sqlite3_sourceid(),SQLITE_SOURCE_ID,80)==0 );
 //	assert( strcmp(sqlite3_libversion(),SQLITE_VERSION)==0 );
-//
-//
 // ^The sqlite3_version[] string constant contains the text of [SQLITE_VERSION]
 // macro.  ^The sqlite3_libversion() function returns a pointer to the
 // to the sqlite3_version[] string constant.  The sqlite3_libversion()
@@ -25071,9 +25059,6 @@ type Sqlite3_snapshot = sqlite3_snapshot /* testdata/sqlite-amalgamation-3380500
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-
 type sqlite3_rtree_geometry = struct {
 	FpContext    uintptr
 	FnParam      int32
@@ -25115,9 +25100,6 @@ type sqlite3_rtree_geometry = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-
 type Sqlite3_rtree_geometry = sqlite3_rtree_geometry /* testdata/sqlite-amalgamation-3380500/sqlite3.c:10716:39 */
 type sqlite3_rtree_query_info = struct {
 	FpContext      uintptr
@@ -25651,8 +25633,6 @@ type Sqlite3_rebaser = sqlite3_rebaser /* testdata/sqlite-amalgamation-3380500/s
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // Interfaces to extend FTS5. Using the interfaces defined in this file,
 // FTS5 may be extended with:
 //
@@ -25704,8 +25684,6 @@ type Fts5ExtensionApi1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // Interfaces to extend FTS5. Using the interfaces defined in this file,
 // FTS5 may be extended with:
@@ -26634,8 +26612,6 @@ type X__m512bh = [32]int16 /* /usr/lib/gcc/x86_64-w64-mingw32/10-win32/include/a
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This is the header file for the generic hash-table implementation
 // used in SQLite.
 
@@ -26788,8 +26764,6 @@ type Hash1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This is the header file for the generic hash-table implementation
 // used in SQLite.
 
@@ -28017,8 +27991,6 @@ type VList = int32 /* testdata/sqlite-amalgamation-3380500/sqlite3.c:14664:13 */
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This header file defines the interface that the sqlite page cache
 // subsystem.  The page cache subsystem reads and writes a file a page
 // at a time and provides a journal for rollback.
@@ -28134,8 +28106,6 @@ type DbPage = PgHdr2 /* testdata/sqlite-amalgamation-3380500/sqlite3.c:14715:22 
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This header file defines the interface that the sqlite B-Tree file
 // subsystem.  See comments in the source code for a detailed description
 // of what each interface routine does.
@@ -28176,8 +28146,6 @@ type Btree1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This header file defines the interface that the sqlite B-Tree file
 // subsystem.  See comments in the source code for a detailed description
 // of what each interface routine does.
@@ -28280,8 +28248,6 @@ type BtreePayload = BtreePayload1 /* testdata/sqlite-amalgamation-3380500/sqlite
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // Header file for the Virtual DataBase Engine (VDBE)
 //
 // This header defines the interface to the virtual database engine
@@ -28358,8 +28324,6 @@ type Vdbe1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // Header file for the Virtual DataBase Engine (VDBE)
 //
 // This header defines the interface to the virtual database engine
@@ -28487,8 +28451,6 @@ type RecordCompare = uintptr /* testdata/sqlite-amalgamation-3380500/sqlite3.c:1
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This header file defines the interface that the sqlite page cache
 // subsystem.
 
@@ -28970,8 +28932,6 @@ type RenameCtx1 = struct {
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains macros and a little bit of code that is common to
 // all of the platform-specific files (os_*.c) and is #included into those
 // files.
@@ -29009,8 +28969,6 @@ type RenameCtx1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file implements routines used to report what compile-time options
 // SQLite was built with.
@@ -29102,8 +29060,6 @@ func Xsqlite3CompileOptions(tls *libc.TLS, pnOpt uintptr) uintptr { /* testdata/
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains definitions of global variables and constants.
 // #include "sqliteInt.h"
@@ -29371,8 +29327,6 @@ var Xsqlite3StdType = [6]uintptr{
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This module implements the sqlite3_status() interface and related
 // functionality.
 // #include "sqliteInt.h"
@@ -29386,8 +29340,6 @@ var Xsqlite3StdType = [6]uintptr{
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This is the header file for information that is private to the
 // VDBE.  This information used to all be at the top of the single
 // source code file "vdbe.c".  When that file became too big (over
@@ -29981,8 +29933,6 @@ func Xsqlite3_db_status(tls *libc.TLS, db uintptr, op int32, pCurrent uintptr, p
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the C functions that implement date and time
 // functions for SQLite.
 //
@@ -31544,8 +31494,6 @@ var aDateTimeFuncs = [9]FuncDef{
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains OS interface code that is common to all
 // architectures.
 // #include "sqliteInt.h"
@@ -31987,8 +31935,6 @@ func Xsqlite3_vfs_unregister(tls *libc.TLS, pVfs uintptr) int32 { /* testdata/sq
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains code to support the concept of "benign"
 // malloc failures (when the xMalloc() or xRealloc() method of the
 // sqlite3_mem_methods structure fails to allocate a block of memory
@@ -32020,8 +31966,6 @@ type BenignMallocHooks1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains code to support the concept of "benign"
 // malloc failures (when the xMalloc() or xRealloc() method of the
@@ -32084,8 +32028,6 @@ func Xsqlite3EndBenignMalloc(tls *libc.TLS) { /* testdata/sqlite-amalgamation-33
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains a no-op memory allocation drivers for use when
 // SQLITE_ZERO_MALLOC is defined.  The allocation drivers implemented
 // here always fail.  SQLite will not operate with these drivers.  These
@@ -32107,8 +32049,6 @@ func Xsqlite3EndBenignMalloc(tls *libc.TLS) { /* testdata/sqlite-amalgamation-33
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains low-level memory allocation drivers for when
 // SQLite will use the standard C-library malloc/realloc/free interface
@@ -32270,8 +32210,6 @@ var defaultMethods = Sqlite3_mem_methods{
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains low-level memory allocation drivers for when
 // SQLite will use the standard C-library malloc/realloc/free interface
 // to obtain the memory it needs while adding lots of additional debugging
@@ -32295,8 +32233,6 @@ var defaultMethods = Sqlite3_mem_methods{
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the C functions that implement a memory
 // allocation subsystem for use by SQLite.
 //
@@ -32328,8 +32264,6 @@ var defaultMethods = Sqlite3_mem_methods{
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the C functions that implement a memory
 // allocation subsystem for use by SQLite.
 //
@@ -32383,8 +32317,6 @@ var defaultMethods = Sqlite3_mem_methods{
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the C functions that implement mutexes.
 //
 // This file contains code that is common across all mutex implementations.
@@ -32509,8 +32441,6 @@ func Xsqlite3_mutex_leave(tls *libc.TLS, p uintptr) { /* testdata/sqlite-amalgam
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the C functions that implement mutexes.
 //
 // This implementation in this file does not provide any mutual
@@ -32595,8 +32525,6 @@ func Xsqlite3DefaultMutex(tls *libc.TLS) uintptr { /* testdata/sqlite-amalgamati
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the C functions that implement mutexes for pthreads
 // #include "sqliteInt.h"
 
@@ -32616,8 +32544,6 @@ func Xsqlite3DefaultMutex(tls *libc.TLS) uintptr { /* testdata/sqlite-amalgamati
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the C functions that implement mutexes for Win32.
 // #include "sqliteInt.h"
 
@@ -32635,8 +32561,6 @@ func Xsqlite3DefaultMutex(tls *libc.TLS) uintptr { /* testdata/sqlite-amalgamati
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains code that is specific to Windows.
 
@@ -63311,8 +63235,6 @@ type REGISTERWORDENUMPROCW = uintptr /* /usr/x86_64-w64-mingw32/include/imm.h:18
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // Memory allocation functions used throughout sqlite.
 // #include "sqliteInt.h"
 // #include <stdarg.h>
@@ -64077,8 +63999,6 @@ func Xsqlite3ApiExit(tls *libc.TLS, db uintptr, rc int32) int32 { /* testdata/sq
 //************* Begin file printf.c *****************************************
 // The "printf" code that follows dates from the 1980's.  It is in
 // the public domain.
-//
-//
 //
 // This file contains code for a set of "printf"-like routines.  These
 // routines format strings much like the printf() from the standard C
@@ -66180,8 +66100,6 @@ func Xsqlite3_str_appendf(tls *libc.TLS, p uintptr, zFormat uintptr, va uintptr)
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains C code to implement the TreeView debugging routines.
 // These routines print a parse tree to standard output for debugging and
 // analysis.
@@ -66200,8 +66118,6 @@ func Xsqlite3_str_appendf(tls *libc.TLS, p uintptr, zFormat uintptr, va uintptr)
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code to implement a pseudo-random number
 // generator (PRNG) for SQLite.
 //
@@ -66229,8 +66145,6 @@ type sqlite3PrngType = struct {
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains C code to implement the TreeView debugging routines.
 // These routines print a parse tree to standard output for debugging and
 // analysis.
@@ -66249,8 +66163,6 @@ type sqlite3PrngType = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code to implement a pseudo-random number
 // generator (PRNG) for SQLite.
 //
@@ -66499,8 +66411,6 @@ func Xsqlite3ThreadJoin(tls *libc.TLS, p uintptr, ppOut uintptr) int32 { /* test
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains routines used to translate between UTF-8,
 // UTF-16, UTF-16BE, and UTF-16LE.
 //
@@ -66511,15 +66421,11 @@ func Xsqlite3ThreadJoin(tls *libc.TLS, p uintptr, ppOut uintptr) int32 { /* test
 //  110yyyyy  10xxxxxx                       00000000 00000yyy yyxxxxxx
 //  1110zzzz  10yyyyyy  10xxxxxx             00000000 zzzzyyyy yyxxxxxx
 //  11110uuu  10uuzzzz  10yyyyyy  10xxxxxx   000uuuuu zzzzyyyy yyxxxxxx
-//
-//
 // Notes on UTF-16:  (with wwww+1==uuuuu)
 //
 //      Word-0               Word-1          Value
 //  110110ww wwzzzzyy   110111yy yyxxxxxx    000uuuuu zzzzyyyy yyxxxxxx
 //  zzzzyyyy yyxxxxxx                        00000000 zzzzyyyy yyxxxxxx
-//
-//
 // BOM or Byte Order Mark:
 //     0xff 0xfe   little-endian utf-16 follows
 //     0xfe 0xff   big-endian utf-16 follows
@@ -67035,8 +66941,6 @@ func Xsqlite3Utf16ByteLen(tls *libc.TLS, zIn uintptr, nChar int32) int32 { /* te
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // Utility functions used throughout sqlite.
 //
 // This file contains functions for allocating memory, comparing
@@ -68913,8 +68817,6 @@ func Xsqlite3VListNameToNum(tls *libc.TLS, pIn uintptr, zName uintptr, nName int
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This is the implementation of generic hash-tables
 // used in SQLite.
 // #include "sqliteInt.h"
@@ -69380,8 +69282,6 @@ var azName = [185]uintptr{
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains the VFS implementation for unix-like operating systems
 // include Linux, MacOSX, *BSD, QNX, VxWorks, AIX, HPUX, and others.
 //
@@ -69426,8 +69326,6 @@ var azName = [185]uintptr{
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains code that is specific to Windows.
 // #include "sqliteInt.h"
@@ -69514,8 +69412,6 @@ type winShm = struct {
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains the VFS implementation for unix-like operating systems
 // include Linux, MacOSX, *BSD, QNX, VxWorks, AIX, HPUX, and others.
 //
@@ -69560,8 +69456,6 @@ type winShm = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains code that is specific to Windows.
 // #include "sqliteInt.h"
@@ -71103,9 +70997,6 @@ func winNolockUnlock(tls *libc.TLS, id uintptr, locktype int32) int32 { /* testd
 }
 
 // ****************** End of the no-op lock implementation *********************
-//
-//
-
 // If *pArg is initially negative then this is a query.  Set *pArg to
 // 1 or 0 depending on whether or not bit mask of pFile->ctrlFlags is set.
 //
@@ -73247,8 +73138,6 @@ func Xsqlite3_os_end(tls *libc.TLS) int32 { /* testdata/sqlite-amalgamation-3380
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file implements an in-memory VFS. A database is held as a contiguous
 // block of memory.
 //
@@ -74515,8 +74404,6 @@ func numberOfCachePages(tls *libc.TLS, p uintptr) int32 { /* testdata/sqlite-ama
 }
 
 // ************************************************** General Interfaces ******
-//
-//
 // Initialize and shutdown the page cache subsystem. Neither of these
 // functions are threadsafe.
 func Xsqlite3PcacheInitialize(tls *libc.TLS) int32 { /* testdata/sqlite-amalgamation-3380500/sqlite3.c:50639:20: */
@@ -75066,8 +74953,6 @@ func Xsqlite3PCachePercentDirty(tls *libc.TLS, pCache uintptr) int32 { /* testda
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file implements the default page cache implementation (the
 // sqlite3_pcache interface). It also contains part of the implementation
 // of the SQLITE_CONFIG_PAGECACHE and sqlite3_release_memory() features.
@@ -75169,8 +75054,6 @@ type PCache11 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file implements the default page cache implementation (the
 // sqlite3_pcache interface). It also contains part of the implementation
@@ -76185,8 +76068,6 @@ func Xsqlite3PcacheReleaseMemory(tls *libc.TLS, nReq int32) int32 { /* testdata/
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This module implements an object we call a "RowSet".
 //
 // The RowSet object is a collection of rowids.  Rowids
@@ -76650,8 +76531,6 @@ func Xsqlite3RowSetTest(tls *libc.TLS, pRowSet uintptr, iBatch int32, iRowid Sql
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This is the implementation of the page cache subsystem or "pager".
 //
 // The pager is used to access a database disk file.  It implements
@@ -76671,8 +76550,6 @@ func Xsqlite3RowSetTest(tls *libc.TLS, pRowSet uintptr, iBatch int32, iRowid Sql
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This header file defines the interface to the write-ahead logging
 // system. Refer to the comments below and the header comment attached to
 // the implementation of each function in log.c for further details.
@@ -76725,8 +76602,6 @@ type Wal1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This is the implementation of the page cache subsystem or "pager".
 //
 // The pager is used to access a database disk file.  It implements
@@ -76746,8 +76621,6 @@ type Wal1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This header file defines the interface to the write-ahead logging
 // system. Refer to the comments below and the header comment attached to
 // the implementation of each function in log.c for further details.
@@ -76765,8 +76638,6 @@ type Wal = Wal1 /* testdata/sqlite-amalgamation-3380500/sqlite3.c:53137:20 */
 //************* Continuing where we left off in pager.c *********************
 
 // ****************** NOTES ON THE DESIGN OF THE PAGER ************************
-//
-//
 // This comment block describes invariants that hold when using a rollback
 // journal.  These invariants do not apply for journal_mode=WAL,
 // journal_mode=MEMORY, or journal_mode=OFF.
@@ -76848,9 +76719,6 @@ type Wal = Wal1 /* testdata/sqlite-amalgamation-3380500/sqlite3.c:53137:20 */
 //
 // (13) A SHARED lock is held on the database file while reading any
 //      content out of the database file.
-//
-//
-
 // Macros for troubleshooting.  Normally turned off
 
 // The following two macros are used within the PAGERTRACE() macros above
@@ -76880,8 +76748,6 @@ type Wal = Wal1 /* testdata/sqlite-amalgamation-3380500/sqlite3.c:53137:20 */
 //               |              |                |
 //               |              V                |
 //               +<------WRITER_FINISHED-------->+
-//
-//
 // List of state transitions and the C [function] that performs each:
 //
 //   OPEN              -> READER              [sqlite3PagerSharedLock]
@@ -76895,8 +76761,6 @@ type Wal = Wal1 /* testdata/sqlite-amalgamation-3380500/sqlite3.c:53137:20 */
 //
 //   WRITER_***        -> ERROR               [pager_error]
 //   ERROR             -> OPEN                [pager_unlock]
-//
-//
 //  OPEN:
 //
 //    The pager starts up in this state. Nothing is guaranteed in this
@@ -77061,8 +76925,6 @@ type Wal = Wal1 /* testdata/sqlite-amalgamation-3380500/sqlite3.c:53137:20 */
 //    * There are one or more outstanding references to pages (after the
 //      last reference is dropped the pager should move back to OPEN state).
 //    * The pager is not an in-memory pager.
-//
-//
 // Notes:
 //
 //   * A pager is never in WRITER_DBMOD or WRITER_FINISHED state if the
@@ -77154,8 +77016,6 @@ type PagerSavepoint1 = struct {
 //************* Continuing where we left off in pager.c *********************
 
 // ****************** NOTES ON THE DESIGN OF THE PAGER ************************
-//
-//
 // This comment block describes invariants that hold when using a rollback
 // journal.  These invariants do not apply for journal_mode=WAL,
 // journal_mode=MEMORY, or journal_mode=OFF.
@@ -77237,9 +77097,6 @@ type PagerSavepoint1 = struct {
 //
 // (13) A SHARED lock is held on the database file while reading any
 //      content out of the database file.
-//
-//
-
 // Macros for troubleshooting.  Normally turned off
 
 // The following two macros are used within the PAGERTRACE() macros above
@@ -77269,8 +77126,6 @@ type PagerSavepoint1 = struct {
 //               |              |                |
 //               |              V                |
 //               +<------WRITER_FINISHED-------->+
-//
-//
 // List of state transitions and the C [function] that performs each:
 //
 //   OPEN              -> READER              [sqlite3PagerSharedLock]
@@ -77284,8 +77139,6 @@ type PagerSavepoint1 = struct {
 //
 //   WRITER_***        -> ERROR               [pager_error]
 //   ERROR             -> OPEN                [pager_unlock]
-//
-//
 //  OPEN:
 //
 //    The pager starts up in this state. Nothing is guaranteed in this
@@ -77450,8 +77303,6 @@ type PagerSavepoint1 = struct {
 //    * There are one or more outstanding references to pages (after the
 //      last reference is dropped the pager should move back to OPEN state).
 //    * The pager is not an in-memory pager.
-//
-//
 // Notes:
 //
 //   * A pager is never in WRITER_DBMOD or WRITER_FINISHED state if the
@@ -83767,8 +83618,6 @@ func Xsqlite3PagerSnapshotUnlock(tls *libc.TLS, pPager uintptr) { /* testdata/sq
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains the implementation of a write-ahead log (WAL) used in
 // "journal_mode=WAL" mode.
 //
@@ -84060,8 +83909,6 @@ type WalIndexHdr1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains the implementation of a write-ahead log (WAL) used in
 // "journal_mode=WAL" mode.
@@ -87775,8 +87622,6 @@ func Xsqlite3WalFile(tls *libc.TLS, pWal uintptr) uintptr { /* testdata/sqlite-a
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains code used to implement mutexes on Btree objects.
 // This code really belongs in btree.c.  But btree.c is getting too
 // big and we want to break it down some.  This packaged seemed like
@@ -87791,8 +87636,6 @@ func Xsqlite3WalFile(tls *libc.TLS, pWal uintptr) uintptr { /* testdata/sqlite-a
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file implements an external (disk-based) database using BTrees.
 // For a detailed discussion of BTrees, refer to
 //
@@ -88049,8 +87892,6 @@ type MemPage1 = struct {
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains code used to implement mutexes on Btree objects.
 // This code really belongs in btree.c.  But btree.c is getting too
 // big and we want to break it down some.  This packaged seemed like
@@ -88065,8 +87906,6 @@ type MemPage1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file implements an external (disk-based) database using BTrees.
 // For a detailed discussion of BTrees, refer to
 //
@@ -88693,8 +88532,6 @@ func Xsqlite3BtreeLeaveCursor(tls *libc.TLS, pCur uintptr) { /* testdata/sqlite-
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file implements an external (disk-based) database using BTrees.
 // See the header comment on "btreeInt.h" for additional information.
 // Including a description of file format and an overview of operation.
@@ -101068,8 +100905,6 @@ copy_finished:
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains code use to manipulate "Mem" structure.  A "Mem"
 // stores a single value in the VDBE.  Mem is an opaque structure visible
 // only within the VDBE.  Interface routines refer to a Mem using the
@@ -106953,8 +106788,6 @@ var fakeSortOrder U8 = U8(0) /* testdata/sqlite-amalgamation-3380500/sqlite3.c:8
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains code use to implement APIs that are part of the
 // VDBE.
 // #include "sqliteInt.h"
@@ -108266,8 +108099,6 @@ func Xsqlite3_column_origin_name16(tls *libc.TLS, pStmt uintptr, N int32) uintpt
 }
 
 // ****************************** sqlite3_bind_  ***************************
-//
-//
 // Routines used to attach values to wildcards in a compiled SQL statement.
 // Unbind the value bound to variable i in virtual machine p. This is the
 // the same as binding a NULL value to the column. If the "i" parameter is
@@ -108990,8 +108821,6 @@ preupdate_new_out:
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains code used to insert the values of host parameters
 // (aka "wildcards") into the SQL text output by sqlite3_trace().
 //
@@ -109163,8 +108992,6 @@ func Xsqlite3VdbeExpandSql(tls *libc.TLS, p uintptr, zRawSql uintptr) uintptr { 
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // The code in this file implements the function that runs the
 // bytecode of a prepared statement.
 //
@@ -121333,8 +121160,6 @@ var vfsFlags int32 = SQLITE_OPEN_READWRITE | SQLITE_OPEN_CREATE | SQLITE_OPEN_EX
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains code used to implement incremental BLOB I/O.
 
 // #include "sqliteInt.h"
@@ -121363,8 +121188,6 @@ type Incrblob1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains code used to implement incremental BLOB I/O.
 
@@ -121968,8 +121791,6 @@ func Xsqlite3_blob_reopen(tls *libc.TLS, pBlob uintptr, iRow Sqlite3_int64) int3
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code for the VdbeSorter object, used in concert with
 // a VdbeCursor to sort large numbers of keys for CREATE INDEX statements
 // or by SELECT statements with ORDER BY clauses that cannot be satisfied
@@ -122125,8 +121946,6 @@ type MergeEngine1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code for the VdbeSorter object, used in concert with
 // a VdbeCursor to sort large numbers of keys for CREATE INDEX statements
 // or by SELECT statements with ORDER BY clauses that cannot be satisfied
@@ -124511,8 +124330,6 @@ func Xsqlite3VdbeSorterCompare(tls *libc.TLS, pCsr uintptr, pVal uintptr, nKeyCo
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file implements virtual-tables for examining the bytecode content
 // of a prepared statement.
 // #include "sqliteInt.h"
@@ -124527,8 +124344,6 @@ func Xsqlite3VdbeSorterCompare(tls *libc.TLS, pCsr uintptr, pVal uintptr, nKeyCo
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains code use to implement an in-memory rollback journal.
 // The in-memory rollback journal is used to journal transactions for
@@ -124569,8 +124384,6 @@ type MemJournal1 = struct {
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file implements virtual-tables for examining the bytecode content
 // of a prepared statement.
 // #include "sqliteInt.h"
@@ -124585,8 +124398,6 @@ type MemJournal1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains code use to implement an in-memory rollback journal.
 // The in-memory rollback journal is used to journal transactions for
@@ -124912,8 +124723,6 @@ func Xsqlite3JournalSize(tls *libc.TLS, pVfs uintptr) int32 { /* testdata/sqlite
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains routines used for walking the parser tree for
 // an SQL statement.
 // #include "sqliteInt.h"
@@ -125224,8 +125033,6 @@ func Xsqlite3SelectWalkNoop(tls *libc.TLS, NotUsed uintptr, NotUsed2 uintptr) in
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains routines used for walking the parser tree and
 // resolve all identifiers by associating them with a particular
@@ -127414,8 +127221,6 @@ func resolveSelectStep(tls *libc.TLS, pWalker uintptr, p uintptr) int32 { /* tes
 //    Expr.pTab      Points to the Table object for X.Y
 //    Expr.iColumn   The column index in X.Y.  -1 for the rowid.
 //    Expr.iTable    The VDBE cursor number for X.Y
-//
-//
 // To resolve result-set references, look for expression nodes of the
 // form Z (with no X and Y prefix) where the Z matches the right-hand
 // size of an AS clause in the result-set of a SELECT.  The Z expression
@@ -128755,8 +128560,6 @@ func exprStructSize(tls *libc.TLS, p uintptr) int32 { /* testdata/sqlite-amalgam
 //     dupedExprStructSize()     Size of only the Expr structure
 //     dupedExprNodeSize()       Size of Expr + space for token
 //     dupedExprSize()           Expr + token + subtree components
-//
-//
 //
 // The dupedExprStructSize() function returns two values OR-ed together:
 // (1) the space required for a copy of the Expr structure only and
@@ -134528,8 +134331,6 @@ func Xsqlite3ClearTempRegCache(tls *libc.TLS, pParse uintptr) { /* testdata/sqli
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains C code routines that used to generate VDBE code
 // that implements the ALTER TABLE command.
 // #include "sqliteInt.h"
@@ -136969,8 +136770,6 @@ var aAlterTableFuncs = [5]FuncDef{
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code associated with the ANALYZE command.
 //
 // The ANALYZE command gather statistics about the content of tables
@@ -138834,8 +138633,6 @@ func Xsqlite3AnalysisLoad(tls *libc.TLS, db uintptr, iDb int32) int32 { /* testd
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code used to implement the ATTACH and DETACH commands.
 // #include "sqliteInt.h"
 
@@ -139564,8 +139361,6 @@ func Xsqlite3FixTriggerStep(tls *libc.TLS, pFix uintptr, pStep uintptr) int32 { 
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code used to implement the sqlite3_set_authorizer()
 // API.  This facility is an optional feature of the library.  Embedded
 // systems that do not need this facility may omit it by recompiling
@@ -146018,8 +145813,6 @@ func Xsqlite3WithDelete(tls *libc.TLS, db uintptr, pWith uintptr) { /* testdata/
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains functions used to access the internal hash tables
 // of user defined functions and collation sequences.
 
@@ -146506,8 +146299,6 @@ func Xsqlite3SchemaGet(tls *libc.TLS, db uintptr, pBt uintptr) uintptr { /* test
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains C code routines that are called by the parser
 // in order to generate code for DELETE FROM statements.
 // #include "sqliteInt.h"
@@ -147536,8 +147327,6 @@ func Xsqlite3ResolvePartIdxLabel(tls *libc.TLS, pParse uintptr, iLabel int32) { 
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the C-language implementations for many of the SQL
 // functions of SQLite.  (Some function, and in particular the date and
 // time functions, are implemented separately.)
@@ -149852,8 +149641,6 @@ var aBuiltinFunc = [101]FuncDef{
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code used by the compiler to add foreign key
 // support to compiled SQL statements.
 // #include "sqliteInt.h"
@@ -149938,8 +149725,6 @@ var aBuiltinFunc = [101]FuncDef{
 //
 // TODO: How should dropping a table be handled? How should renaming a
 // table be handled?
-//
-//
 // Query API Notes
 // ---------------
 //
@@ -149954,8 +149739,6 @@ var aBuiltinFunc = [101]FuncDef{
 //
 //   sqlite3FkRequired() - Test to see if FK processing is required.
 //   sqlite3FkOldmask()  - Query for the set of required old.* columns.
-//
-//
 // Externally accessible module functions
 // --------------------------------------
 //
@@ -151286,8 +151069,6 @@ func Xsqlite3FkDelete(tls *libc.TLS, db uintptr, pTab uintptr) { /* testdata/sql
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains C code routines that are called by the parser
 // to handle INSERT statements in SQLite.
 // #include "sqliteInt.h"
@@ -154643,8 +154424,6 @@ func xferOptimization(tls *libc.TLS, pParse uintptr, pDest uintptr, pSelect uint
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // Main file for the SQLite library.  The routines in this file
 // implement the programmer interface to the library.  Routines in
 // other files are for internal use by SQLite and should not be
@@ -155657,8 +155436,6 @@ func Xsqlite3AutoLoadExtensions(tls *libc.TLS, db uintptr) { /* testdata/sqlite-
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code used to implement the PRAGMA command.
 // #include "sqliteInt.h"
 
@@ -160185,8 +159962,6 @@ func Xsqlite3PragmaVtabRegister(tls *libc.TLS, db uintptr, zName uintptr) uintpt
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the implementation of the sqlite3_prepare()
 // interface, and routines that contribute to loading the database schema
 // from disk.
@@ -161286,8 +161061,6 @@ func Xsqlite3_prepare16_v3(tls *libc.TLS, db uintptr, zSql uintptr, nBytes int32
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains C code routines that are called by the parser
 // to handle SELECT statements in SQLite.
 // #include "sqliteInt.h"
@@ -161313,8 +161086,6 @@ type DistinctCtx1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains C code routines that are called by the parser
 // to handle SELECT statements in SQLite.
 // #include "sqliteInt.h"
@@ -163511,8 +163282,6 @@ func multiSelectOrderByKeyInfo(tls *libc.TLS, pParse uintptr, p uintptr, nExtra 
 //   <recursive-table> AS (<setup-query> UNION [ALL] <recursive-query>)
 //                         \___________/             \_______________/
 //                           p->pPrior                      p
-//
-//
 // There is exactly one reference to the recursive-table in the FROM clause
 // of recursive-query, marked with the SrcList->a[].fg.isRecursive flag.
 //
@@ -164496,8 +164265,6 @@ func generateOutputSubroutine(tls *libc.TLS, pParse uintptr, p uintptr, pIn uint
 //
 // The implementation of the latter five subroutines depend on which
 // <operator> is used:
-//
-//
 //             UNION ALL         UNION            EXCEPT          INTERSECT
 //          -------------  -----------------  --------------  -----------------
 //   AltB:   outA, nextA      outA, nextA       outA, nextA         nextA
@@ -165329,8 +165096,6 @@ func renumberCursors(tls *libc.TLS, pParse uintptr, p uintptr, iExcept int32, aC
 //  (25)  If either the subquery or the parent query contains a window
 //        function in the select list or ORDER BY clause, flattening
 //        is not attempted.
-//
-//
 // In this routine, the "p" parameter is a pointer to the outer query.
 // The subquery is p->pSrc->a[iFrom].  isAgg is true if the outer query
 // uses aggregates.
@@ -169169,8 +168934,6 @@ select_end:
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the sqlite3_get_table() and sqlite3_free_table()
 // interface routines.  These are just wrappers around the main
 // interface routine of sqlite3_exec().
@@ -169202,8 +168965,6 @@ type TabResult1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the sqlite3_get_table() and sqlite3_free_table()
 // interface routines.  These are just wrappers around the main
 // interface routine of sqlite3_exec().
@@ -169447,8 +169208,6 @@ func Xsqlite3_free_table(tls *libc.TLS, azResult uintptr) { /* testdata/sqlite-a
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains the implementation for TRIGGERs
 // #include "sqliteInt.h"
 
@@ -172719,8 +172478,6 @@ func updateVirtualTable(tls *libc.TLS, pParse uintptr, pSrc uintptr, pTab uintpt
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code to implement various aspects of UPSERT
 // processing and handling of the Upsert object.
 // #include "sqliteInt.h"
@@ -173028,8 +172785,6 @@ func Xsqlite3UpsertDoUpdate(tls *libc.TLS, pParse uintptr, pUpsert uintptr, pTab
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains code used to implement the VACUUM command.
 //
 // Most of the code in this file may be omitted by defining the
@@ -174767,8 +174522,6 @@ func Xsqlite3_vtab_config(tls *libc.TLS, db uintptr, op int32, va uintptr) int32
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This module contains C code that generates VDBE code used to process
 // the WHERE clause of SQL statements.
 //
@@ -174787,8 +174540,6 @@ func Xsqlite3_vtab_config(tls *libc.TLS, db uintptr, op int32, va uintptr) int32
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains structure and macro definitions for the query
 // planner logic in "where.c".  These definitions are broken out into
@@ -174818,8 +174569,6 @@ type WhereClause1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This module contains C code that generates VDBE code used to process
 // the WHERE clause of SQL statements.
 //
@@ -174838,8 +174587,6 @@ type WhereClause1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains structure and macro definitions for the query
 // planner logic in "where.c".  These definitions are broken out into
@@ -179194,8 +178941,6 @@ func Xsqlite3WhereTabFuncArgs(tls *libc.TLS, pParse uintptr, pItem uintptr, pWC 
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This module contains C code that generates VDBE code used to process
 // the WHERE clause of SQL statements.  This module is responsible for
 // generating the code that loops through a table looking for applicable
@@ -179232,8 +178977,6 @@ type HiddenIndexInfo1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This module contains C code that generates VDBE code used to process
 // the WHERE clause of SQL statements.  This module is responsible for
 // generating the code that loops through a table looking for applicable
@@ -185464,8 +185207,6 @@ __6:
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // #include "sqliteInt.h"
 
 // SELECT REWRITING
@@ -187857,8 +187598,6 @@ func windowExprGtZero(tls *libc.TLS, pParse uintptr, pExpr uintptr) int32 { /* t
 //         AGGSTEP
 //       }
 //       RETURN_ROW
-//
-//
 //   ROWS BETWEEN <expr1> FOLLOWING AND <expr2> FOLLOWING
 //
 //     ... loop started by sqlite3WhereBegin() ...
@@ -188444,8 +188183,6 @@ func Xsqlite3WindowCodeStep(tls *libc.TLS, pParse uintptr, p uintptr, pWInfo uin
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file contains SQLite's SQL parser.
 //
 // The canonical source code to this file ("parse.y") is a Lemon grammar
@@ -192823,8 +192560,6 @@ func Xsqlite3ParserFallback(tls *libc.TLS, iToken int32) int32 { /* testdata/sql
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // An tokenizer for SQL
 //
 // This file contains C code that splits an SQL input string up into
@@ -192881,8 +192616,6 @@ var aiClass = [256]uint8{
 //************* Include keywordhash.h in the middle of tokenize.c ***********
 //************* Begin file keywordhash.h ************************************
 // **** This file contains automatically generated code ******
-//
-//
 // The code in this file has been automatically generated by
 //
 //   sqlite/tool/mkkeywordhash.c
@@ -193981,8 +193714,6 @@ func Xsqlite3RunParser(tls *libc.TLS, pParse uintptr, zSql uintptr) int32 { /* t
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // An tokenizer for SQL
 //
 // This file contains C code that implements the sqlite3_complete() API.
@@ -198325,8 +198056,6 @@ func Xsqlite3_compileoption_get(tls *libc.TLS, N int32) uintptr { /* testdata/sq
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains the implementation of the sqlite3_unlock_notify()
 // API method and its associated functionality.
 // #include "sqliteInt.h"
@@ -198606,8 +198335,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This is an SQLite module implementing full-text search.
 
 // The code in this file is only compiled if:
@@ -198624,8 +198351,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 // bottom up in optimal fashion and are not updatable.  Since trees
 // are built from the bottom up, things will be described from the
 // bottom up.
-//
-//
 // Varints ****
 // The basic unit of encoding is a variable-length integer called a
 // varint.  We encode variable-length integers in little-endian order
@@ -198650,8 +198375,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //     1:    0x01
 //   127:    0x7f
 //   128:    0x81 0x00
-//
-//
 // Document lists ****
 // A doclist (document list) holds a docid-sorted list of hits for a
 // given term.  Doclists hold docids and associated token positions.
@@ -198750,8 +198473,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 // dynamic.  For instance, it may make more sense to have a 2.5k leaf
 // node rather than splitting into 2k and .5k nodes.  My intuition is
 // that this might extend through 2x or 4x the pagesize.
-//
-//
 // Segment interior nodes ****
 // Segment interior nodes store blockids for subtree nodes and terms
 // to describe what data is stored by the each subtree.  Interior
@@ -198794,8 +198515,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 // interior nodes and making the tree too skinny.  The interior nodes
 // at a given height are naturally tracked by interior nodes at
 // height+1, and so on.
-//
-//
 // Segment directory ****
 // The segment directory in table %_segdir stores meta-information for
 // merging and deleting segments, and also the root node of the
@@ -198820,8 +198539,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //
 // If the root node is a leaf node, then start_block,
 // leaves_end_block, and end_block are all 0.
-//
-//
 // Segment merging ****
 // To amortize update costs, segments are grouped into levels and
 // merged in batches.  Each increase in level represents exponentially
@@ -198869,8 +198586,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 // optimizations to things like doclist merging will swing the sweet
 // spot around.
 //
-//
-//
 // Handling of deletions and updates ****
 // Since we're using a segmented structure, with no docid-oriented
 // index into the term index, we clearly cannot simply update the term
@@ -198893,8 +198608,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 
 // FTS3/FTS4 require virtual tables
 
@@ -198916,8 +198629,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // #include "fts3Int.h"
 
 //************* End of fts3_aux.c *******************************************
@@ -198930,8 +198641,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This module contains code that implements a parser for fts3 query strings
 // (the right-hand argument to the MATCH operator). Because the supported
@@ -198949,8 +198658,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This is the implementation of generic hash-tables used in SQLite.
 // We've modified it slightly to serve as a standalone hash table
 // implementation for the full-text indexing module.
@@ -198974,8 +198681,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // Implementation of the full-text-search tokenizer that implements
 // a Porter stemmer.
 
@@ -198998,8 +198703,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This is part of an SQLite module implementing full-text search.
 // This particular file implements the generic tokenizer interface.
@@ -199024,8 +198727,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // Implementation of the "simple" full-text-search tokenizer.
 
 // The code in this file is only compiled if:
@@ -199047,8 +198748,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains code for the "fts3tokenize" virtual table module.
 // An fts3tokenize virtual table is created as follows:
@@ -199090,8 +198789,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file is part of the SQLite FTS3 extension module. Specifically,
 // this file contains code to insert, update and delete rows from FTS3
 // tables. It also contains code to merge FTS3 b-tree segments. Some
@@ -199110,9 +198807,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-
 // #include "fts3Int.h"
 
 //************* End of fts3_snippet.c ***************************************
@@ -199125,8 +198819,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // Implementation of the "unicode" full-text-search tokenizer.
 
@@ -199142,9 +198834,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-
 // DO NOT EDIT THIS MACHINE GENERATED FILE.
 
 //************* End of fts3_unicode2.c **************************************
@@ -199157,8 +198846,6 @@ func Xsqlite3ConnectionClosed(tls *libc.TLS, db uintptr) { /* testdata/sqlite-am
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This SQLite JSON functions.
 //
@@ -206408,8 +206095,6 @@ func rtreecheck(tls *libc.TLS, ctx uintptr, nArg int32, apArg uintptr) { /* test
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file implements an alternative R-Tree virtual table that
 // uses polygons to express the boundaries of 2-dimensional objects.
 //
@@ -208745,8 +208430,6 @@ func Xsqlite3_rtree_query_callback(tls *libc.TLS, db uintptr, zQueryFunc uintptr
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // $Id: icu.c,v 1.7 2007/12/13 21:54:11 drh Exp $
 //
 // This file implements an integration between the ICU library
@@ -208775,8 +208458,6 @@ func Xsqlite3_rtree_query_callback(tls *libc.TLS, db uintptr, zQueryFunc uintptr
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file implements a tokenizer for fts3 based on the ICU library.
 // #include "fts3Int.h"
 
@@ -208790,10 +208471,6 @@ func Xsqlite3_rtree_query_callback(tls *libc.TLS, db uintptr, zQueryFunc uintptr
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-//
-//
 // OVERVIEW
 //
 //  The RBU extension requires that the RBU update be packaged as an
@@ -208879,8 +208556,6 @@ func Xsqlite3_rtree_query_callback(tls *libc.TLS, db uintptr, zQueryFunc uintptr
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains the public interface for the RBU extension.
 
 // SUMMARY
@@ -208919,8 +208594,6 @@ func Xsqlite3_rtree_query_callback(tls *libc.TLS, db uintptr, zQueryFunc uintptr
 // "RBU" stands for "Resumable Bulk Update". As in a large database update
 // transmitted via a wireless network to a mobile device. A transaction
 // applied using this extension is hence refered to as an "RBU update".
-//
-//
 // LIMITATIONS
 //
 // An "RBU update" transaction is subject to the following limitations:
@@ -208944,8 +208617,6 @@ func Xsqlite3_rtree_query_callback(tls *libc.TLS, db uintptr, zQueryFunc uintptr
 //   * CHECK constraints are not enforced.
 //
 //   * No constraint handling mode except for "OR ROLLBACK" is supported.
-//
-//
 // PREPARATION
 //
 // An "RBU update" is stored as a separate SQLite database. A database
@@ -209182,8 +208853,6 @@ type sqlite3rbu = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // $Id: icu.c,v 1.7 2007/12/13 21:54:11 drh Exp $
 //
 // This file implements an integration between the ICU library
@@ -209212,8 +208881,6 @@ type sqlite3rbu = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // This file implements a tokenizer for fts3 based on the ICU library.
 // #include "fts3Int.h"
 
@@ -209227,10 +208894,6 @@ type sqlite3rbu = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-//
-//
 // OVERVIEW
 //
 //  The RBU extension requires that the RBU update be packaged as an
@@ -209316,8 +208979,6 @@ type sqlite3rbu = struct {
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains the public interface for the RBU extension.
 
 // SUMMARY
@@ -209356,8 +209017,6 @@ type sqlite3rbu = struct {
 // "RBU" stands for "Resumable Bulk Update". As in a large database update
 // transmitted via a wireless network to a mobile device. A transaction
 // applied using this extension is hence refered to as an "RBU update".
-//
-//
 // LIMITATIONS
 //
 // An "RBU update" transaction is subject to the following limitations:
@@ -209381,8 +209040,6 @@ type sqlite3rbu = struct {
 //   * CHECK constraints are not enforced.
 //
 //   * No constraint handling mode except for "OR ROLLBACK" is supported.
-//
-//
 // PREPARATION
 //
 // An "RBU update" is stored as a separate SQLite database. A database
@@ -214623,8 +214280,6 @@ func Xsqlite3rbu_temp_size(tls *libc.TLS, pRbu uintptr) Sqlite3_int64 { /* testd
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains an implementation of the "dbstat" virtual table.
 //
 // The dbstat virtual table is used to extract low-level storage
@@ -214647,8 +214302,6 @@ func Xsqlite3rbu_temp_size(tls *libc.TLS, pRbu uintptr) Sqlite3_int64 { /* testd
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains an implementation of the "sqlite_dbpage" virtual table.
 //
@@ -214704,8 +214357,6 @@ type SessionTable1 = struct {
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This file contains an implementation of the "dbstat" virtual table.
 //
 // The dbstat virtual table is used to extract low-level storage
@@ -214728,8 +214379,6 @@ type SessionTable1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file contains an implementation of the "sqlite_dbpage" virtual table.
 //
@@ -220453,8 +220102,6 @@ func Xsqlite3session_config(tls *libc.TLS, op int32, pArg uintptr) int32 { /* te
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // Interfaces to extend FTS5. Using the interfaces defined in this file,
 // FTS5 may be extended with:
 //
@@ -220469,8 +220116,6 @@ func Xsqlite3session_config(tls *libc.TLS, op int32, pArg uintptr) int32 { /* te
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 
 // #include "fts5.h"
@@ -220523,8 +220168,6 @@ type Fts5Global1 = struct {
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // Interfaces to extend FTS5. Using the interfaces defined in this file,
 // FTS5 may be extended with:
 //
@@ -220539,8 +220182,6 @@ type Fts5Global1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 
 // #include "fts5.h"
@@ -220905,8 +220546,6 @@ type Fts5PoslistPopulator = Fts5PoslistPopulator1 /* testdata/sqlite-amalgamatio
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 // Driver template for the LEMON parser generator.
 //
 // The "lemon" program processes an LALR(1) input grammar file, then uses
@@ -221769,9 +221408,6 @@ func sqlite3Fts5ParserFallback(tls *libc.TLS, iToken int32) int32 { /* testdata/
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-
 // #include "fts5Int.h"
 // *
 // This file has no copyright assigned and is placed in the Public Domain.
@@ -221814,9 +221450,6 @@ type CInstIter1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-
 // #include "fts5Int.h"
 // *
 // This file has no copyright assigned and is placed in the Public Domain.
@@ -222641,9 +222274,6 @@ type Builtin = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-
 // #include "fts5Int.h"
 
 func sqlite3Fts5BufferSize(tls *libc.TLS, pRc uintptr, pBuf uintptr, nByte U32) int32 { /* testdata/sqlite-amalgamation-3380500/sqlite3.c:219911:12: */
@@ -223048,8 +222678,6 @@ func sqlite3Fts5TermsetFree(tls *libc.TLS, p uintptr) { /* testdata/sqlite-amalg
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This is an SQLite module implementing full-text search.
 
@@ -224009,8 +223637,6 @@ func sqlite3Fts5ConfigLoad(tls *libc.TLS, pConfig uintptr, iCookie int32) int32 
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 
 // #include "fts5Int.h"
 // #include "fts5parse.h"
@@ -224034,8 +223660,6 @@ type Fts5ExprTerm1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 
 // #include "fts5Int.h"
@@ -226861,8 +226485,6 @@ func sqlite3Fts5ExprPhraseCollist(tls *libc.TLS, pExpr uintptr, iPhrase int32, p
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 
 // #include "fts5Int.h"
 
@@ -226888,8 +226510,6 @@ type Fts5HashEntry1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 
 // #include "fts5Int.h"
@@ -227370,8 +226990,6 @@ func sqlite3Fts5HashScanEntry(tls *libc.TLS, pHash uintptr, pzTerm uintptr, ppDo
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // Low level access to the FTS index stored in the database file. The
 // routines in this file file implement all read and write access to the
 // %_data table. Other parts of the system access this functionality via
@@ -227581,8 +227199,6 @@ type Fts5Data1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // Low level access to the FTS index stored in the database file. The
 // routines in this file file implement all read and write access to the
@@ -233165,8 +232781,6 @@ func sqlite3Fts5IndexLoadConfig(tls *libc.TLS, p uintptr) int32 { /* testdata/sq
 }
 
 // ************************************************************************
-//
-//
 // Below this point is the implementation of the integrity-check
 // functionality.
 
@@ -233517,8 +233131,6 @@ func sqlite3Fts5IndexIntegrityCheck(tls *libc.TLS, p uintptr, cksum U64, bUseCks
 }
 
 // ************************************************************************
-//
-//
 // Below this point is the implementation of the fts5_decode() scalar
 // function only.
 
@@ -233551,8 +233163,6 @@ func sqlite3Fts5IndexReset(tls *libc.TLS, p uintptr) int32 { /* testdata/sqlite-
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This is an SQLite module implementing full-text search.
 
 // #include "fts5Int.h"
@@ -233577,8 +233187,6 @@ type Fts5Auxdata1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This is an SQLite module implementing full-text search.
 
@@ -237423,9 +237031,6 @@ func sqlite3Fts5StorageConfigValue(tls *libc.TLS, p uintptr, z uintptr, pVal uin
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-
 // #include "fts5Int.h"
 
 // *************************************************************************
@@ -238220,8 +237825,6 @@ func fts5Porter_Vowel(tls *libc.TLS, zStem uintptr, nStem int32) int32 { /* test
 }
 
 // *************************************************************************
-//
-//
 // GENERATED CODE STARTS HERE (mkportersteps.tcl)
 
 func fts5PorterStep4(tls *libc.TLS, aBuf uintptr, pnBuf uintptr) int32 { /* testdata/sqlite-amalgamation-3380500/sqlite3.c:236553:12: */
@@ -238635,9 +238238,6 @@ func fts5PorterStep1B(tls *libc.TLS, aBuf uintptr, pnBuf uintptr) int32 { /* tes
 
 //
 // GENERATED CODE ENDS HERE (mkportersteps.tcl)
-//
-//
-
 func fts5PorterStep1A(tls *libc.TLS, aBuf uintptr, pnBuf uintptr) { /* testdata/sqlite-amalgamation-3380500/sqlite3.c:236971:13: */
 	var nBuf int32 = *(*int32)(unsafe.Pointer(pnBuf))
 	if int32(*(*int8)(unsafe.Pointer(aBuf + uintptr(nBuf-1)))) == 's' {
@@ -239040,9 +238640,6 @@ type BuiltinTokenizer = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
-
 // DO NOT EDIT THIS MACHINE GENERATED FILE.
 
 // #include <assert.h>
@@ -239896,8 +239493,6 @@ func sqlite3Fts5UnicodeAscii(tls *libc.TLS, aArray uintptr, aAscii uintptr) { /*
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // Routines for varint serialization and deserialization.
 
 // #include "fts5Int.h"
@@ -240238,8 +239833,6 @@ func sqlite3Fts5GetVarintLen(tls *libc.TLS, iVal U32) int32 { /* testdata/sqlite
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
 //
-//
-//
 // This is an SQLite virtual table module implementing direct access to an
 // existing FTS5 index. The module may create several different types of
 // tables:
@@ -240285,8 +239878,6 @@ type Fts5VocabTable1 = struct {
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This is an SQLite virtual table module implementing direct access to an
 // existing FTS5 index. The module may create several different types of
@@ -241043,8 +240634,6 @@ var fts5Vocab = Sqlite3_module{
 //    May you do good and not evil.
 //    May you find forgiveness for yourself and forgive others.
 //    May you share freely, never taking more than you give.
-//
-//
 //
 // This file demonstrates an eponymous virtual table that returns information
 // about all prepared statements for the database connection.

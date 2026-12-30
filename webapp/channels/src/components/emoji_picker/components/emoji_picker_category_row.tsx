@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo} from 'react';
+﻿import React, {memo} from 'react';
 import type {CSSProperties} from 'react';
 import {FormattedMessage} from 'react-intl';
 

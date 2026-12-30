@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {fireEvent, screen} from '@testing-library/react';
+﻿import {fireEvent, screen} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import React, {useState} from 'react';
 

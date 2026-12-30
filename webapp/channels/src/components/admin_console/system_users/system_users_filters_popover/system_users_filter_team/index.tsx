@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import type {ReactElement} from 'react';
 import React, {useEffect, useState} from 'react';
 import {useIntl} from 'react-intl';

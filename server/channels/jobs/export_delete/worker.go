@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package export_delete
+﻿package export_delete
 
 import (
 	"path/filepath"

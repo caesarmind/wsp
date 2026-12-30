@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import baseLocalForage from 'localforage';
+﻿import baseLocalForage from 'localforage';
 import {extendPrototype} from 'localforage-observable';
 import type {Store} from 'redux';
 import {batchActions} from 'redux-batched-actions';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import '@testing-library/jest-dom';
+﻿import '@testing-library/jest-dom';
 
 import {fireEvent} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';

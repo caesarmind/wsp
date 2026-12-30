@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-function* distributeItems(total, divider) {
+﻿function* distributeItems(total, divider) {
     if (divider === 0) {
         yield 0;
     } else {

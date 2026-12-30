@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import ChannelFilterIntl from 'components/sidebar/channel_filter/channel_filter';
 

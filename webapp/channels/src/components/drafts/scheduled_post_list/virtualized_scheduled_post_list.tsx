@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import debounce from 'lodash/debounce';
 import type {CSSProperties} from 'react';
 import React, {useMemo, useRef, useCallback, useEffect} from 'react';

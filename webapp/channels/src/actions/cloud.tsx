@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ServerError} from '@workspace/types/errors';
+﻿import type {ServerError} from '@workspace/types/errors';
 
 import {CloudTypes} from 'workspace-redux/action_types';
 import {getCloudCustomer, getCloudProducts, getCloudSubscription} from 'workspace-redux/actions/cloud';

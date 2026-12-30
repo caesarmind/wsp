@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package mobile_session_metadata
+﻿package mobile_session_metadata
 
 import (
 	"time"

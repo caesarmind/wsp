@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import * as Selectors from 'workspace-redux/selectors/entities/bots';
+﻿import * as Selectors from 'workspace-redux/selectors/entities/bots';
 import deepFreezeAndThrowOnMutation from 'workspace-redux/utils/deep_freeze';
 
 describe('Selectors.Bots', () => {

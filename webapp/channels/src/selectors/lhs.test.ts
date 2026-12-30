@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as PreferencesSelectors from 'workspace-redux/selectors/entities/preferences';
+﻿import * as PreferencesSelectors from 'workspace-redux/selectors/entities/preferences';
 
 import type {GlobalState} from 'types/store';
 import {LhsPage} from 'types/store/lhs';

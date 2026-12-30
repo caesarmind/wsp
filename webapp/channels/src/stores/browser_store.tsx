@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getHistory} from 'utils/browser_history';
+﻿import {getHistory} from 'utils/browser_history';
 import {ErrorPageTypes, StoragePrefixes, LandingPreferenceTypes} from 'utils/constants';
 import * as Utils from 'utils/utils';
 

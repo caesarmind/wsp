@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyChangePolicy, PropertyField, PropertyPermissionLevel} from '@workspace/types/properties';
+﻿import type {PropertyChangePolicy, PropertyField, PropertyPermissionLevel} from '@workspace/types/properties';
 
 import {getPropertyFieldChangePolicy, isPropertyFieldRequired} from 'workspace-redux/utils/property_utils';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState} from 'react';
+﻿import React, {useState} from 'react';
 import {useIntl} from 'react-intl';
 
 import {SettingsTypes} from 'utils/constants';

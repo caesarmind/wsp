@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChainableT} from '../../types';
+﻿import type {ChainableT} from '../../types';
 
 Cypress.Commands.add('uiGetLHS', () => {
     return cy.get('#SidebarContainer').should('be.visible');

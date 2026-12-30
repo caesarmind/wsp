@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createMemoryHistory} from 'history';
+﻿import {createMemoryHistory} from 'history';
 import React from 'react';
 
 import type {HealthFinding} from '@workspace/types/health';

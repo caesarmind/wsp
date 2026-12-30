@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import hlJS from 'highlight.js/lib/core';
+﻿import hlJS from 'highlight.js/lib/core';
 import ini from 'highlight.js/lib/languages/ini';
 import javascript from 'highlight.js/lib/languages/javascript';
 import plaintext from 'highlight.js/lib/languages/plaintext';

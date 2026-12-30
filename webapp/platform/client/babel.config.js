@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-module.exports = {
+﻿module.exports = {
     presets: [
         ['@babel/preset-env', {targets: {node: 'current'}}],
         '@babel/preset-typescript',

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package einterfaces
+﻿package einterfaces
 
 import (
 	saml2 "github.com/workspace/gosaml2"

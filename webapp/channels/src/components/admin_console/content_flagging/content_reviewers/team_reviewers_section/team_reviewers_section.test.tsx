@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {TeamReviewerSetting} from '@workspace/types/config';
 import type {Team} from '@workspace/types/teams';

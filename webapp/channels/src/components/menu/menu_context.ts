@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createContext, useMemo, useRef} from 'react';
+﻿import {createContext, useMemo, useRef} from 'react';
 
 interface MenuSubmenuContextType {
     close?: () => void;

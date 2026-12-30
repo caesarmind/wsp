@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 type ChannelView struct {
 	ChannelId                 string `json:"channel_id"`

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {BotCreateWarnings} from './bot_create_warnings';
+﻿import type {BotCreateWarnings} from './bot_create_warnings';
 import {
     BOT_CREATE_WARNINGS_PARAM,
     hasBotCreateWarnings,

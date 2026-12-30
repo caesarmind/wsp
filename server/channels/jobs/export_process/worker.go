@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package export_process
+﻿package export_process
 
 import (
 	"context"

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useCallback, useMemo} from 'react';
+﻿import React, {memo, useCallback, useMemo} from 'react';
 import type {ReactNode, ChangeEvent} from 'react';
 
 import type {EmailSettings} from '@workspace/types/config';

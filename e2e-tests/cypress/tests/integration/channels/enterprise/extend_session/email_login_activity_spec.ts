@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getAdminAccount} from '@/support/env';
+﻿import {getAdminAccount} from '@/support/env';
 
 // ***************************************************************
 // - [#] indicates a test step (e.g. # Go to a page)

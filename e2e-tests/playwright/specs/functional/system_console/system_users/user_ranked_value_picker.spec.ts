@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * E2E tests for the ranked-value combobox on the System Console user detail page.
  *
  * A ranked Custom Profile Attribute renders the Compass attribute combobox: a typeable field

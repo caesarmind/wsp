@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const axios = require('axios');
+﻿const axios = require('axios');
 
 module.exports = async ({data = {}, headers, method = 'get', url}) => {
     let response;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Work out what a translation run has to do, and write each locale's worklist.
+﻿// Work out what a translation run has to do, and write each locale's worklist.
 //
 //   node i18n/scripts/plan_translations.mjs <workdir>
 //       [--upstream <ref> | --base <rev>] [--sync | --sync-from <ref>]

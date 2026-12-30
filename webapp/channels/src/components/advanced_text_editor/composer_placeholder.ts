@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IntlShape} from 'react-intl';
+﻿import type {IntlShape} from 'react-intl';
 
 import {createPluginErrorLog} from 'utils/plugin_error_log';
 

@@ -1,4 +1,4 @@
-  /api/v4/jobs:
+﻿/api/v4/jobs:
     get:
       tags:
         - jobs

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable no-alert */
+﻿/* eslint-disable no-alert */
 /* eslint-disable formatjs/no-literal-string-in-jsx -- component library dev playground */
 
 import classNames from 'classnames';

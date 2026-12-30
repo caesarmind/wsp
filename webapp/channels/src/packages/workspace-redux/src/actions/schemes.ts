@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Scheme, SchemeScope, SchemePatch} from '@workspace/types/schemes';
+﻿import type {Scheme, SchemeScope, SchemePatch} from '@workspace/types/schemes';
 
 import {SchemeTypes} from 'workspace-redux/action_types';
 import {Client4} from 'workspace-redux/client';

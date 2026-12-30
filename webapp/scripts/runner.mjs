@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Writable} from 'node:stream';
+﻿import {Writable} from 'node:stream';
 
 import blessed from 'blessed';
 import stripAnsi from 'strip-ansi';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useFloating, offset, useClick, useDismiss, useInteractions} from '@floating-ui/react';
+﻿import {useFloating, offset, useClick, useDismiss, useInteractions} from '@floating-ui/react';
 import type {Editor} from '@tiptap/react';
 import React, {forwardRef, memo, useCallback, useEffect, useImperativeHandle, useMemo, useState} from 'react';
 import {useIntl} from 'react-intl';

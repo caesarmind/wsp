@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import type {PreferencesType} from '@workspace/types/preferences';

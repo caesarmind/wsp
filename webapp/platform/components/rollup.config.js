@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import commonjs from '@rollup/plugin-commonjs';
+﻿import commonjs from '@rollup/plugin-commonjs';
 import resolve from '@rollup/plugin-node-resolve';
 import {transform} from '@swc/core';
 import scss from 'rollup-plugin-scss';

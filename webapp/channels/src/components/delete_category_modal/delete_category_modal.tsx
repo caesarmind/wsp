@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback} from 'react';
+﻿import React, {useCallback} from 'react';
 import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 
 import {GenericModal} from '@workspace/components';

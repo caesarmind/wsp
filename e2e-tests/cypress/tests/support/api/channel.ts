@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel, ChannelMembership, ChannelType} from '@workspace/types/channels';
+﻿import type {Channel, ChannelMembership, ChannelType} from '@workspace/types/channels';
 import type {UserProfile} from '@workspace/types/users';
 
 import {getRandomId} from '../../utils';

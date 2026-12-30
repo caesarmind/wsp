@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {AlreadyExistsError, Attribute, Change, Client} from 'ldapts';
+﻿import {AlreadyExistsError, Attribute, Change, Client} from 'ldapts';
 import {test} from '@playwright/test';
 import type {AdminConfig} from '@workspace/types/config';
 import type {Group} from '@workspace/types/groups';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useRef, type JSX} from 'react';
+﻿import React, {memo, useRef, type JSX} from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import type {Channel, ChannelMembership} from '@workspace/types/channels';

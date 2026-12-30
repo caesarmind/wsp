@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@workspace/playwright-lib';
+﻿import {test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify that Browse Channels modal search results prioritize channels whose DisplayName matches the search

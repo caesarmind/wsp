@@ -1,4 +1,4 @@
-  /api/v4/teams:
+﻿/api/v4/teams:
     post:
       tags:
         - teams

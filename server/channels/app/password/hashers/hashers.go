@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package hashers provides several implementations of password hashing functions.
+﻿// Package hashers provides several implementations of password hashing functions.
 //
 // This package allows for seamless migrations of password hashing methods. To
 // migrate to a new hasher in the future, the steps needed are:

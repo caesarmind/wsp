@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Client4} from 'workspace-redux/client';
+﻿import {Client4} from 'workspace-redux/client';
 
 import {getCurrentLocale, getTranslations} from 'selectors/i18n';
 

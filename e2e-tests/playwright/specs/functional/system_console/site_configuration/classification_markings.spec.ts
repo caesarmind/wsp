@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Classification markings (Enterprise-tier license + ClassificationMarkings feature flag).
  * Covers admin UI for presets, save validation, preset-change confirmation, and custom preset detection.
  *

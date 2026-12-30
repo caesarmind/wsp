@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import type {ReactNode} from 'react';
 import React, {memo} from 'react';
 import type {MessageDescriptor} from 'react-intl';

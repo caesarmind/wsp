@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {PostActionIntegrationFormat} from '@workspace/types/integration_actions';
 import type {PostImage, PostType} from '@workspace/types/posts';

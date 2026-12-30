@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {GroupBase, StylesConfig} from 'react-select';
+﻿import type {GroupBase, StylesConfig} from 'react-select';
 
 // getThemedSelectStyles gives a react-select the theme's colours in place of react-select's own light ones, which
 // nothing overrides in the System Console. It only sets colours, so it can be combined with layout styles.

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createMemoryHistory} from 'history';
+﻿import {createMemoryHistory} from 'history';
 import React from 'react';
 import {Router} from 'react-router-dom';
 

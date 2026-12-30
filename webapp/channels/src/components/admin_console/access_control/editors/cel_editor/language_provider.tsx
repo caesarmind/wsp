@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as monaco from 'monaco-editor';
+﻿import * as monaco from 'monaco-editor';
 import {useEffect} from 'react';
 
 const POLICY_LANGUAGE_NAME = 'expressionLanguage';

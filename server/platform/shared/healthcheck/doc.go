@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package healthcheck contains the built-in health rule engine behind the System Console's
+﻿// Package healthcheck contains the built-in health rule engine behind the System Console's
 // Site health page and wsctl health check. The rule catalog lives in the rules package, whose
 // documentation covers how to write a rule, including never recommending a fix the license
 // cannot use.

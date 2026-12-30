@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package api4
+﻿package api4
 
 import "github.com/workspace/workspace/server/public/model"
 

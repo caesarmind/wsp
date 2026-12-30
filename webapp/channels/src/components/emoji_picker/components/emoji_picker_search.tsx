@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {
+﻿import React, {
     forwardRef,
     memo,
 } from 'react';

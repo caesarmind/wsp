@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {defineMessages, useIntl} from 'react-intl';
 
 import {GRAPH_MAX_DEPTH, GRAPH_MAX_PARENTS_PER_VALUE} from 'components/property_fields/graph';

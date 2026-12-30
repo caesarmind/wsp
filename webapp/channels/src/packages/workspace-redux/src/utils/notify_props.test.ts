@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {getEmailInterval} from 'workspace-redux/utils/notify_props';
+﻿import {getEmailInterval} from 'workspace-redux/utils/notify_props';
 
 import {Preferences} from '../constants';
 

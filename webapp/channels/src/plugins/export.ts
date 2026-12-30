@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable @typescript-eslint/no-require-imports */
+﻿/* eslint-disable @typescript-eslint/no-require-imports */
 
 import type {JSX} from 'react';
 import * as reactJSXDevRuntime from 'react/jsx-dev-runtime';

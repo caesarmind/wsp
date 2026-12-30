@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package eventbus lets plugins publish typed events, subscribe to each other's events, and
+﻿// Package eventbus lets plugins publish typed events, subscribe to each other's events, and
 // call each other's actions. It holds per-node state only and reaches plugins through
 // HookInvoker, so it never depends on the app layer.
 package eventbus

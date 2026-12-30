@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import fs from 'fs';
+﻿import fs from 'fs';
 import path from 'path';
 
 const availableAssets = fs.readdirSync(__dirname).filter((file) => !file.endsWith('.ts'));

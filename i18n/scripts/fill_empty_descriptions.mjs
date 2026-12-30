@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Write an agent's descriptions into en.json, after find_empty_descriptions.mjs
+﻿// Write an agent's descriptions into en.json, after find_empty_descriptions.mjs
 // and before plan_translations.mjs.
 //
 //   node i18n/scripts/fill_empty_descriptions.mjs <workdir>

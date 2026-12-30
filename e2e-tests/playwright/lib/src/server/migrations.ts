@@ -1,9 +1,7 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 
 import {getAdminClientHealing} from './admin_lockout';
-import {runMmctlLocal} from './wsctl';
+import {runWSCTLLocal} from './wsctl';
 
 import {testConfig} from '@/test_config';
 import {duration, wait} from '@/util';
@@ -37,7 +35,7 @@ async function startPhase2Migration(client: Client4): Promise<void> {
         return;
     }
 
-    const result = await runMmctlLocal([
+    const result = await runWSCTLLocal([
         'job',
         'create',
         'migrations',

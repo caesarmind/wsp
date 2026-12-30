@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo} from 'react';
+﻿import React, {memo} from 'react';
 import {useSelector} from 'react-redux';
 
 import type {UserProfile} from '@workspace/types/users';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import hoistStatics from 'hoist-non-react-statics';
+﻿import hoistStatics from 'hoist-non-react-statics';
 import React from 'react';
 
 type DeferredRenderWrapperState = {

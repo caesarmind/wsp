@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState, useCallback} from 'react';
+﻿import React, {useState, useCallback} from 'react';
 import {Route} from 'react-router-dom';
 
 import AnnouncementBar from 'components/announcement_bar';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // ConfigHistoryEntry describes a configuration saved by a database-backed config store.
 type ConfigHistoryEntry struct {

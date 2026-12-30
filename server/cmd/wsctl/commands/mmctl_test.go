@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -85,7 +83,7 @@ func newSliceValue(t *testing.T, f *pflag.Flag) pflag.Value {
 	return fs.Lookup(f.Name).Value
 }
 
-func (s *MmctlUnitTestSuite) TestNewTestCmd() {
+func (s *WSCTLUnitTestSuite) TestNewTestCmd() {
 	base := &cobra.Command{}
 	base.Flags().StringSlice("slice", []string{"a"}, "")
 	base.Flags().StringArray("array", []string{"a"}, "")
@@ -118,13 +116,13 @@ func (s *MmctlUnitTestSuite) TestNewTestCmd() {
 	}
 }
 
-type MmctlUnitTestSuite struct {
+type WSCTLUnitTestSuite struct {
 	suite.Suite
 	mockCtrl *gomock.Controller
 	client   *mocks.MockClient
 }
 
-func (s *MmctlUnitTestSuite) SetupTest() {
+func (s *WSCTLUnitTestSuite) SetupTest() {
 	viper.Reset()
 	printer.Clean()
 	printer.SetFormat(printer.FormatJSON)
@@ -134,46 +132,46 @@ func (s *MmctlUnitTestSuite) SetupTest() {
 	s.client = mocks.NewMockClient(s.mockCtrl)
 }
 
-func (s *MmctlUnitTestSuite) TearDownTest() {
+func (s *WSCTLUnitTestSuite) TearDownTest() {
 	s.mockCtrl.Finish()
 	viper.Reset()
 }
 
-type MmctlE2ETestSuite struct {
+type WSCTLE2ETestSuite struct {
 	suite.Suite
 	th *api4.TestHelper
 }
 
-func (s *MmctlE2ETestSuite) SetupTest() {
+func (s *WSCTLE2ETestSuite) SetupTest() {
 	printer.Clean()
 	printer.SetFormat(printer.FormatJSON)
 }
 
-func (s *MmctlE2ETestSuite) SetupSubTest() {
+func (s *WSCTLE2ETestSuite) SetupSubTest() {
 	printer.Clean()
 }
 
-func (s *MmctlE2ETestSuite) TearDownTest() {
+func (s *WSCTLE2ETestSuite) TearDownTest() {
 	// Remove the test helper from the structure to avoid reusing the same helper between tests
 	s.th = nil
 }
 
-func (s *MmctlE2ETestSuite) SetupTestHelper() *api4.TestHelper {
+func (s *WSCTLE2ETestSuite) SetupTestHelper() *api4.TestHelper {
 	s.th = api4.Setup(s.T())
 	return s.th
 }
 
-func (s *MmctlE2ETestSuite) SetupTestHelperWithConfig(updateConfig func(cfg *model.Config)) *api4.TestHelper {
+func (s *WSCTLE2ETestSuite) SetupTestHelperWithConfig(updateConfig func(cfg *model.Config)) *api4.TestHelper {
 	s.th = api4.SetupConfig(s.T(), updateConfig)
 	return s.th
 }
 
-func (s *MmctlE2ETestSuite) SetupTestHelperWithDatabaseConfigStore() *api4.TestHelper {
+func (s *WSCTLE2ETestSuite) SetupTestHelperWithDatabaseConfigStore() *api4.TestHelper {
 	s.th = api4.SetupWithDatabaseConfigStore(s.T())
 	return s.th
 }
 
-func (s *MmctlE2ETestSuite) SetupEnterpriseTestHelper() *api4.TestHelper {
+func (s *WSCTLE2ETestSuite) SetupEnterpriseTestHelper() *api4.TestHelper {
 	if EnableEnterpriseTests != "true" {
 		s.T().SkipNow()
 	}
@@ -181,7 +179,7 @@ func (s *MmctlE2ETestSuite) SetupEnterpriseTestHelper() *api4.TestHelper {
 	return s.th
 }
 
-func (s *MmctlE2ETestSuite) SetupMessageExportTestHelper() *api4.TestHelper {
+func (s *WSCTLE2ETestSuite) SetupMessageExportTestHelper() *api4.TestHelper {
 	if EnableEnterpriseTests != "true" {
 		s.T().SkipNow()
 	}
@@ -208,7 +206,7 @@ func (s *MmctlE2ETestSuite) SetupMessageExportTestHelper() *api4.TestHelper {
 // and Local clients. Several commands work in the same way when used
 // by a fully privileged user and through the local mode, so this
 // helper facilitates checking both
-func (s *MmctlE2ETestSuite) RunForSystemAdminAndLocal(testName string, fn func(client.Client)) {
+func (s *WSCTLE2ETestSuite) RunForSystemAdminAndLocal(testName string, fn func(client.Client)) {
 	s.Run(testName+"/SystemAdminClient", func() {
 		fn(s.th.SystemAdminClient)
 	})
@@ -220,7 +218,7 @@ func (s *MmctlE2ETestSuite) RunForSystemAdminAndLocal(testName string, fn func(c
 
 // RunForAllClients runs a test function for all the clients
 // registered in the TestHelper
-func (s *MmctlE2ETestSuite) RunForAllClients(testName string, fn func(client.Client)) {
+func (s *WSCTLE2ETestSuite) RunForAllClients(testName string, fn func(client.Client)) {
 	s.Run(testName+"/Client", func() {
 		fn(s.th.Client)
 	})
@@ -234,14 +232,14 @@ func (s *MmctlE2ETestSuite) RunForAllClients(testName string, fn func(client.Cli
 	})
 }
 
-func (s *MmctlE2ETestSuite) CheckErrorID(err error, errorId string) {
+func (s *WSCTLE2ETestSuite) CheckErrorID(err error, errorId string) {
 	api4.CheckErrorID(s.T(), err, errorId)
 }
 
 // Helper functions for compliance export job testing
 
 // getMostRecentJobWithId gets the most recent job with the specified ID
-func (s *MmctlE2ETestSuite) getMostRecentJobWithId(id string) *model.Job {
+func (s *WSCTLE2ETestSuite) getMostRecentJobWithId(id string) *model.Job {
 	list, _, err := s.th.SystemAdminClient.GetJobsByType(context.Background(), model.JobTypeMessageExport, 0, 1)
 	s.Require().NoError(err)
 	s.Require().Len(list, 1)
@@ -250,7 +248,7 @@ func (s *MmctlE2ETestSuite) getMostRecentJobWithId(id string) *model.Job {
 }
 
 // checkJobForStatus polls until the job with the specified ID reaches the expected status
-func (s *MmctlE2ETestSuite) checkJobForStatus(id string, status string) {
+func (s *WSCTLE2ETestSuite) checkJobForStatus(id string, status string) {
 	doneChan := make(chan bool)
 	var job *model.Job
 	go func() {
@@ -272,7 +270,7 @@ func (s *MmctlE2ETestSuite) checkJobForStatus(id string, status string) {
 }
 
 // runJobForTest creates a job and waits for it to complete
-func (s *MmctlE2ETestSuite) runJobForTest(jobData map[string]string) *model.Job {
+func (s *WSCTLE2ETestSuite) runJobForTest(jobData map[string]string) *model.Job {
 	job, _, err := s.th.SystemAdminClient.CreateJob(context.Background(),
 		&model.Job{Type: model.JobTypeMessageExport, Data: jobData})
 	s.Require().NoError(err)

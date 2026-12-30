@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import cssVars from 'css-vars-ponyfill';
+﻿import cssVars from 'css-vars-ponyfill';
 import React from 'react';
 
 import {PreferenceTypes} from 'workspace-redux/action_types';

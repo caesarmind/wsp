@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import MissingRequiredAttributesNotice from 'components/channel_attributes/missing_required_attributes_notice';
 import LoadingScreen from 'components/loading_screen';

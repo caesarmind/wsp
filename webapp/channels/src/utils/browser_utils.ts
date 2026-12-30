@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Wrapper for window.location.reload to make it mockable in tests.
  */
 export function reloadPage(): void {

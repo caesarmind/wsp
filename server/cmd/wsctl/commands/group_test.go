@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -15,7 +13,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestListLdapGroupsCmd() {
+func (s *WSCTLUnitTestSuite) TestListLdapGroupsCmd() {
 	s.Run("Failure getting Ldap Groups", func() {
 		printer.Clean()
 		mockError := errors.New("mock error")
@@ -56,7 +54,7 @@ func (s *MmctlUnitTestSuite) TestListLdapGroupsCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestTeamGroupEnableCmd() {
+func (s *WSCTLUnitTestSuite) TestTeamGroupEnableCmd() {
 	s.Run("Enable unexisting team", func() {
 		printer.Clean()
 
@@ -217,7 +215,7 @@ func (s *MmctlUnitTestSuite) TestTeamGroupEnableCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestTeamGroupDisableCmd() {
+func (s *WSCTLUnitTestSuite) TestTeamGroupDisableCmd() {
 	s.Run("Disable existing team", func() {
 		printer.Clean()
 		teamArg := "example-team-id"
@@ -291,7 +289,7 @@ func (s *MmctlUnitTestSuite) TestTeamGroupDisableCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestChannelGroupListCmd() {
+func (s *WSCTLUnitTestSuite) TestChannelGroupListCmd() {
 	s.Run("List groups for existing channel and team, when a single group exists", func() {
 		printer.Clean()
 
@@ -598,7 +596,7 @@ func (s *MmctlUnitTestSuite) TestChannelGroupListCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestTeamGroupListCmd() {
+func (s *WSCTLUnitTestSuite) TestTeamGroupListCmd() {
 	s.Run("Team group list returns error when passing a nonexistent team", func() {
 		printer.Clean()
 
@@ -704,7 +702,7 @@ func (s *MmctlUnitTestSuite) TestTeamGroupListCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestTeamGroupStatusCmd() {
+func (s *WSCTLUnitTestSuite) TestTeamGroupStatusCmd() {
 	s.Run("Should fail when team is not found", func() {
 		printer.Clean()
 
@@ -800,7 +798,7 @@ func (s *MmctlUnitTestSuite) TestTeamGroupStatusCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestChannelGroupStatusCmd() {
+func (s *WSCTLUnitTestSuite) TestChannelGroupStatusCmd() {
 	s.Run("Should fail to get group constrain status of a channel when team is not found", func() {
 		printer.Clean()
 
@@ -958,7 +956,7 @@ func (s *MmctlUnitTestSuite) TestChannelGroupStatusCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestChannelGroupEnableCmdF() {
+func (s *WSCTLUnitTestSuite) TestChannelGroupEnableCmdF() {
 	s.Run("Enable group constraints with existing team and channel", func() {
 		printer.Clean()
 
@@ -1312,7 +1310,7 @@ func (s *MmctlUnitTestSuite) TestChannelGroupEnableCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestChannelGroupDisableCmdF() {
+func (s *WSCTLUnitTestSuite) TestChannelGroupDisableCmdF() {
 	s.Run("Disable group constraints with existing team and channel", func() {
 		printer.Clean()
 
@@ -1542,7 +1540,7 @@ func (s *MmctlUnitTestSuite) TestChannelGroupDisableCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserGroupRestoreCmd() {
+func (s *WSCTLUnitTestSuite) TestUserGroupRestoreCmd() {
 	s.Run("User group restore command restores deleted user group", func() {
 		printer.Clean()
 

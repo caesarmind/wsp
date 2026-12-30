@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MmButtonBlock, MmColumnSetBlock, MmContainerBlock} from '@workspace/types/mm_blocks';
+﻿import type {MmButtonBlock, MmColumnSetBlock, MmContainerBlock} from '@workspace/types/mm_blocks';
 
 import {translateBlockKit} from './block_kit';
 

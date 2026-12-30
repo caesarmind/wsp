@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useMemo} from 'react';
+﻿import {useCallback, useMemo} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import type {Agent} from '@workspace/types/agents';

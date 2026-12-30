@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChainableT} from '@/types';
+﻿import type {ChainableT} from '@/types';
 
 function uiSearchPosts(searchTerm: string) {
     // # Enter the search terms and hit enter to start the search

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {History} from 'history';
+﻿import type {History} from 'history';
 
 jest.unmock('utils/browser_history');
 

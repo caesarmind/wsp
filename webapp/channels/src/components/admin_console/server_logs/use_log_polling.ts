@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useEffect, useRef} from 'react';
+﻿import {useCallback, useEffect, useRef} from 'react';
 
 type UseLogPollingOptions = {
     fetchLogs: () => Promise<void>;

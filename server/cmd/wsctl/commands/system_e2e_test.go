@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"os"
@@ -13,7 +11,7 @@ import (
 	"github.com/workspace/workspace/server/public/model"
 )
 
-func (s *MmctlE2ETestSuite) TestGetBusyCmd() {
+func (s *WSCTLE2ETestSuite) TestGetBusyCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	s.th.App.Srv().Platform().Busy.Set(time.Minute)
@@ -39,7 +37,7 @@ func (s *MmctlE2ETestSuite) TestGetBusyCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestNukeUsersCmd() {
+func (s *WSCTLE2ETestSuite) TestNukeUsersCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("Delete all users as unprivileged user should not work", func() {
@@ -116,7 +114,7 @@ func (s *MmctlE2ETestSuite) TestNukeUsersCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestSetBusyCmd() {
+func (s *WSCTLE2ETestSuite) TestSetBusyCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	s.th.App.Srv().Platform().Busy.Clear()
@@ -146,7 +144,7 @@ func (s *MmctlE2ETestSuite) TestSetBusyCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestClearBusyCmd() {
+func (s *WSCTLE2ETestSuite) TestClearBusyCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	s.th.App.Srv().Platform().Busy.Set(time.Minute)
@@ -175,7 +173,7 @@ func (s *MmctlE2ETestSuite) TestClearBusyCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestSupportPacketCmdF() {
+func (s *WSCTLE2ETestSuite) TestSupportPacketCmdF() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	printer.SetFormat(printer.FormatPlain)

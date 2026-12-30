@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {PreferencesType} from '@workspace/types/preferences';
+﻿import type {PreferencesType} from '@workspace/types/preferences';
 import type {GlobalState} from '@workspace/types/store';
 
 import {General, Preferences} from 'workspace-redux/constants';

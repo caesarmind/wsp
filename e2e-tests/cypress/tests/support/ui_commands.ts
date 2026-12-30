@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import localforage from 'localforage';
+﻿import localforage from 'localforage';
 
 import * as TIMEOUTS from '../fixtures/timeouts';
 import type {ChainableT} from '../types';

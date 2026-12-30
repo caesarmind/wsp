@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import mockStore from 'tests/test_store';
+﻿import mockStore from 'tests/test_store';
 
 import {loadConfigAndMe} from './index';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import AccessHistoryModal from 'components/access_history_modal/access_history_modal';
 

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-// Package immut implements immutable types.
+﻿// Package immut implements immutable types.
 package immut
 
 /*

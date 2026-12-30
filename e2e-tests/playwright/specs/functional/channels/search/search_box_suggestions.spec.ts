@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('Search box suggestion must be case insensitive', async ({pw}) => {
     const {user} = await pw.initSetup();

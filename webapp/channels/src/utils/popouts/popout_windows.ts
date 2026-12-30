@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PopoutViewProps} from '@workspace/desktop-api';
+﻿import type {PopoutViewProps} from '@workspace/desktop-api';
 import {isDesktopApp} from '@workspace/shared/utils/user_agent';
 import type {ChannelType} from '@workspace/types/channels';
 

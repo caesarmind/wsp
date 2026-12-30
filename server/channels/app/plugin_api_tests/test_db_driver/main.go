@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package main_test
+﻿package main_test
 
 import (
 	"database/sql"

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, type JSX} from 'react';
+﻿import React, {memo, type JSX} from 'react';
 import type {ListChildComponentProps} from 'react-window';
 
 import type {Channel} from '@workspace/types/channels';

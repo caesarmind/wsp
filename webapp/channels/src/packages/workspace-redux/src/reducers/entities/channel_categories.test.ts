@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ChannelCategory} from '@workspace/types/channel_categories';
+﻿import type {ChannelCategory} from '@workspace/types/channel_categories';
 import type {DeepPartial, IDMappedObjects} from '@workspace/types/utilities';
 
 import {ChannelCategoryTypes, ChannelTypes, TeamTypes} from 'workspace-redux/action_types';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserProfile} from '@workspace/types/users';
+﻿import type {UserProfile} from '@workspace/types/users';
 
 import {batchGetProfilesInGroupChannel} from 'workspace-redux/actions/users';
 import {getUserIdsInChannels} from 'workspace-redux/selectors/entities/users';

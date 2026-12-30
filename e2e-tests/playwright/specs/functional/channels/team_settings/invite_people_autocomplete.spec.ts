@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {decomposeKorean, expect, koreanTestPhrase, test, typeHangulCharacterWithIme} from '@workspace/playwright-lib';
+﻿import {decomposeKorean, expect, koreanTestPhrase, test, typeHangulCharacterWithIme} from '@workspace/playwright-lib';
 
 async function openInvitePeopleModal(pw: any, adminUser: any, team: any) {
     const {channelsPage} = await pw.testBrowser.login(adminUser);

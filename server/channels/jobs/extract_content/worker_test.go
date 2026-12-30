@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package extract_content
+﻿package extract_content
 
 import (
 	"errors"

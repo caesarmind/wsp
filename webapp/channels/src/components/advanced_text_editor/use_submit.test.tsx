@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createElement} from 'react';
+﻿import {createElement} from 'react';
 
 import type {DeepPartial} from '@workspace/types/utilities';
 

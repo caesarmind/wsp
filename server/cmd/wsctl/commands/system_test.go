@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"fmt"
@@ -23,7 +21,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlUnitTestSuite) TestNukeUsersCmd() {
+func (s *WSCTLUnitTestSuite) TestNukeUsersCmd() {
 	s.Run("Delete all users", func() {
 		printer.Clean()
 		cmd := newTestCmd(s.T(), SystemNukeUsersCmd)
@@ -60,7 +58,7 @@ func (s *MmctlUnitTestSuite) TestNukeUsersCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestGetBusyCmd() {
+func (s *WSCTLUnitTestSuite) TestGetBusyCmd() {
 	s.Run("GetBusy when not set", func() {
 		printer.Clean()
 		sbs := &model.ServerBusyState{}
@@ -112,7 +110,7 @@ func (s *MmctlUnitTestSuite) TestGetBusyCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestSetBusyCmd() {
+func (s *WSCTLUnitTestSuite) TestSetBusyCmd() {
 	s.Run("SetBusy 900 seconds", func() {
 		printer.Clean()
 		const minutes = 15
@@ -146,7 +144,7 @@ func (s *MmctlUnitTestSuite) TestSetBusyCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestClearBusyCmd() {
+func (s *WSCTLUnitTestSuite) TestClearBusyCmd() {
 	s.Run("ClearBusy", func() {
 		printer.Clean()
 		s.client.
@@ -177,7 +175,7 @@ func (s *MmctlUnitTestSuite) TestClearBusyCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestServerVersionCmd() {
+func (s *WSCTLUnitTestSuite) TestServerVersionCmd() {
 	s.Run("Print server version", func() {
 		printer.Clean()
 
@@ -211,7 +209,7 @@ func (s *MmctlUnitTestSuite) TestServerVersionCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestServerStatusCmd() {
+func (s *WSCTLUnitTestSuite) TestServerStatusCmd() {
 	systemPingOpts := model.SystemPingOptions{FullStatus: true, RESTSemantics: true}
 
 	s.Run("Print server status - all healthy", func() {
@@ -372,7 +370,7 @@ func (s *MmctlUnitTestSuite) TestServerStatusCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestSupportPacketCmdF() {
+func (s *WSCTLUnitTestSuite) TestSupportPacketCmdF() {
 	printer.SetFormat(printer.FormatPlain)
 	s.T().Cleanup(func() { printer.SetFormat(printer.FormatJSON) })
 

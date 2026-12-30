@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package marketplace
+﻿package marketplace
 
 import (
 	"testing"

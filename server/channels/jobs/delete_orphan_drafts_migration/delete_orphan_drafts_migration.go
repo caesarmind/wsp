@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package delete_orphan_drafts_migration
+﻿package delete_orphan_drafts_migration
 
 import (
 	"strconv"

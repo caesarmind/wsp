@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective Channel Settings → Membership Policy tab is read-only when the saved rule needs the
  *            Advanced (CEL) editor, and the server refuses channel admin writes to such a rule.
  * @reference WS-71104

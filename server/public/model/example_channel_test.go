@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model_test
+﻿package model_test
 
 import (
 	"context"

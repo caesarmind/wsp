@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {PluggableComponentType, PluggableProps} from 'plugins/pluggable/pluggable';
 import {lazyWithRetry} from 'utils/chunk_load';

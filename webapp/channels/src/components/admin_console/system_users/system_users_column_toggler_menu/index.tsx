@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Column, CoreColumn} from '@tanstack/react-table';
+﻿import type {Column, CoreColumn} from '@tanstack/react-table';
 import React from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 

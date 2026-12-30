@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {flexRender} from '@tanstack/react-table';
+﻿import {flexRender} from '@tanstack/react-table';
 import type {SortDirection, Table, Row} from '@tanstack/react-table';
 import classNames from 'classnames';
 import React, {useMemo, useState} from 'react';

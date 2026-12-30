@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const enum WebSocketEvents {
+﻿export const enum WebSocketEvents {
     Typing = 'typing',
     Posted = 'posted',
     PostEdited = 'post_edited',

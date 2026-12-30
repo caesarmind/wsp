@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Whether this checkout is a translation run, the only kind of branch that may
+﻿// Whether this checkout is a translation run, the only kind of branch that may
 // change a non-English catalog. Anything else leaves them to the next run, even
 // to remove keys en.json dropped, so that it never conflicts with one.
 //

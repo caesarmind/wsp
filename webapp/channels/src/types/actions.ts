@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ActionResult} from 'workspace-redux/types/actions';
+﻿import type {ActionResult} from 'workspace-redux/types/actions';
 
 export type SuccessResult = {data: any};
 

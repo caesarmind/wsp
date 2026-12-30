@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import PQueue from 'p-queue';
+﻿import PQueue from 'p-queue';
 import React from 'react';
 
 import type {Channel} from '@workspace/types/channels';

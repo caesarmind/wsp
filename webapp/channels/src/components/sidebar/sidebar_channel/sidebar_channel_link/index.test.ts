@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {SharedChannelTypes, WebSocketTypes} from 'workspace-redux/action_types';
+﻿import {SharedChannelTypes, WebSocketTypes} from 'workspace-redux/action_types';
 
 import configureStore from 'store';
 

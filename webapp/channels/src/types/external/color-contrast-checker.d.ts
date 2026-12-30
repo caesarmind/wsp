@@ -1,3 +1,1 @@
-﻿// See LICENSE.txt for license information.
-
-declare module 'color-contrast-checker';
+﻿declare module 'color-contrast-checker';

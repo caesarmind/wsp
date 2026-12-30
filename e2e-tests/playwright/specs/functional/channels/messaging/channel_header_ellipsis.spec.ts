@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, type ChannelsPage, type PlaywrightExtended} from '@workspace/playwright-lib';
+﻿import {expect, test, type ChannelsPage, type PlaywrightExtended} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify a short and a long channel header render a leading quote and use an ellipsis when the text overflows.

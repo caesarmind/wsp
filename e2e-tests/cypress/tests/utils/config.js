@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export function getKeycloakServerSettings() {
+﻿export function getKeycloakServerSettings() {
     const baseUrl = Cypress.config('baseUrl');
     const {keycloakBaseUrl, keycloakAppName} = Cypress.expose();
     const idpDescriptorUrl = `${keycloakBaseUrl}/auth/realms/${keycloakAppName}`;

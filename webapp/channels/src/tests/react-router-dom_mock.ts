@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-(global as any).historyMock = {
+﻿(global as any).historyMock = {
     length: -1,
     action: 'PUSH',
     location: {

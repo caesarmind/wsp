@@ -1,4 +1,4 @@
-﻿  "/api/v4/properties/groups/{group_name}/{object_type}/fields":
+﻿"/api/v4/properties/groups/{group_name}/{object_type}/fields":
     post:
       tags:
         - properties

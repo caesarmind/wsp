@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {getAgents} from 'workspace-redux/actions/agents';
 import {savePreferences} from 'workspace-redux/actions/preferences';

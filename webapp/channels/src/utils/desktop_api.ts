@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import semver from 'semver';
+﻿import semver from 'semver';
 
 import type {DesktopAPI, PopoutViewProps, Theme, SessionAttributeField} from '@workspace/desktop-api';
 import {isDesktopApp} from '@workspace/shared/utils/user_agent';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/*
+﻿/*
 Package app provides the business logic layer for Workspace Channels.
 
 This package serves as the core business logic layer that sits between the API layer (api4)

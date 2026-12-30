@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {AppBinding, AppCallResponse} from '@workspace/types/apps';
 import type {Post} from '@workspace/types/posts';

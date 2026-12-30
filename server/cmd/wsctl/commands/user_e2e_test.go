@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -16,7 +14,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestUserActivateCmd() {
+func (s *WSCTLE2ETestSuite) TestUserActivateCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})
@@ -66,7 +64,7 @@ func (s *MmctlE2ETestSuite) TestUserActivateCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUserDeactivateCmd() {
+func (s *WSCTLE2ETestSuite) TestUserDeactivateCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})
@@ -116,7 +114,7 @@ func (s *MmctlE2ETestSuite) TestUserDeactivateCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestSearchUserCmd() {
+func (s *WSCTLE2ETestSuite) TestSearchUserCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForAllClients("Search for an existing user", func(c client.Client) {
@@ -204,7 +202,7 @@ func (s *MmctlE2ETestSuite) TestSearchUserCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestListUserCmd() {
+func (s *WSCTLE2ETestSuite) TestListUserCmd() {
 	s.SetupTestHelper().InitBasic(s.T()).DeleteBots(s.T())
 
 	// populate map for checking
@@ -398,7 +396,7 @@ func (s *MmctlE2ETestSuite) TestListUserCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUserInviteCmdf() {
+func (s *WSCTLE2ETestSuite) TestUserInviteCmdf() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForAllClients("Invite user", func(c client.Client) {
@@ -467,7 +465,7 @@ func (s *MmctlE2ETestSuite) TestUserInviteCmdf() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestResetUserMfaCmd() {
+func (s *WSCTLE2ETestSuite) TestResetUserMfaCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId(), MfaActive: true, MfaSecret: "secret"})
@@ -533,7 +531,7 @@ func (s *MmctlE2ETestSuite) TestResetUserMfaCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestVerifyUserEmailWithoutTokenCmd() {
+func (s *WSCTLE2ETestSuite) TestVerifyUserEmailWithoutTokenCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})
@@ -580,7 +578,7 @@ func (s *MmctlE2ETestSuite) TestVerifyUserEmailWithoutTokenCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestCreateUserCmd() {
+func (s *WSCTLE2ETestSuite) TestCreateUserCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForAllClients("Should not create a user w/o username", func(c client.Client) {
@@ -705,7 +703,7 @@ func (s *MmctlE2ETestSuite) TestCreateUserCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestDeleteUsersCmd() {
+func (s *WSCTLE2ETestSuite) TestDeleteUsersCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Delete user", func(c client.Client) {
@@ -843,7 +841,7 @@ func (s *MmctlE2ETestSuite) TestDeleteUsersCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUserConvertCmdF() {
+func (s *WSCTLE2ETestSuite) TestUserConvertCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForAllClients("Error when no flag provided", func(c client.Client) {
@@ -939,7 +937,7 @@ func (s *MmctlE2ETestSuite) TestUserConvertCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestPromoteGuestToUserCmd() {
+func (s *WSCTLE2ETestSuite) TestPromoteGuestToUserCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})
@@ -971,7 +969,7 @@ func (s *MmctlE2ETestSuite) TestPromoteGuestToUserCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestDemoteUserToGuestCmd() {
+func (s *WSCTLE2ETestSuite) TestDemoteUserToGuestCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})
@@ -1001,7 +999,7 @@ func (s *MmctlE2ETestSuite) TestDemoteUserToGuestCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestMigrateAuthCmd() {
+func (s *WSCTLE2ETestSuite) TestMigrateAuthCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	configForLdap(s.th)
 
@@ -1095,7 +1093,7 @@ func (s *MmctlE2ETestSuite) TestMigrateAuthCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) cleanUpPreferences(userID string) {
+func (s *WSCTLE2ETestSuite) cleanUpPreferences(userID string) {
 	s.T().Helper()
 
 	// Delete any existing preferences
@@ -1110,7 +1108,7 @@ func (s *MmctlE2ETestSuite) cleanUpPreferences(userID string) {
 	s.NoError(err)
 }
 
-func (s *MmctlE2ETestSuite) TestPreferenceListCmd() {
+func (s *WSCTLE2ETestSuite) TestPreferenceListCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.cleanUpPreferences(s.th.BasicUser.Id)
@@ -1201,7 +1199,7 @@ func (s *MmctlE2ETestSuite) TestPreferenceListCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestPreferenceGetCmd() {
+func (s *WSCTLE2ETestSuite) TestPreferenceGetCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.cleanUpPreferences(s.th.BasicUser.Id)
@@ -1262,7 +1260,7 @@ func (s *MmctlE2ETestSuite) TestPreferenceGetCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestPreferenceUpdateCmd() {
+func (s *WSCTLE2ETestSuite) TestPreferenceUpdateCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	preference1 := model.Preference{UserId: s.th.BasicUser.Id, Category: "display_settings", Name: "collapsed_reply_threads", Value: "threads_view"}
@@ -1443,7 +1441,7 @@ func (s *MmctlE2ETestSuite) TestPreferenceUpdateCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestPreferenceDeleteCmd() {
+func (s *WSCTLE2ETestSuite) TestPreferenceDeleteCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.cleanUpPreferences(s.th.BasicUser.Id)
@@ -1549,7 +1547,7 @@ func (s *MmctlE2ETestSuite) TestPreferenceDeleteCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestSendPasswordResetEmailCmd() {
+func (s *WSCTLE2ETestSuite) TestSendPasswordResetEmailCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 	s.RunForAllClients("all users can send password reset email", func(c client.Client) {
 		printer.Clean()
@@ -1582,7 +1580,7 @@ func (s *MmctlE2ETestSuite) TestSendPasswordResetEmailCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUserEditUsernameCmd() {
+func (s *WSCTLE2ETestSuite) TestUserEditUsernameCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{
@@ -1661,7 +1659,7 @@ func (s *MmctlE2ETestSuite) TestUserEditUsernameCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUserEditEmailCmd() {
+func (s *WSCTLE2ETestSuite) TestUserEditEmailCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{
@@ -1740,7 +1738,7 @@ func (s *MmctlE2ETestSuite) TestUserEditEmailCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUserEditAuthdataCmd() {
+func (s *WSCTLE2ETestSuite) TestUserEditAuthdataCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{
@@ -1833,7 +1831,7 @@ func (s *MmctlE2ETestSuite) TestUserEditAuthdataCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUserStatusGetCmd() {
+func (s *WSCTLE2ETestSuite) TestUserStatusGetCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Get the status of a specific user", func(c client.Client) {
@@ -1902,7 +1900,7 @@ func (s *MmctlE2ETestSuite) TestUserStatusGetCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUserStatusSetCmd() {
+func (s *WSCTLE2ETestSuite) TestUserStatusSetCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.RunForSystemAdminAndLocal("Set the status of a specific user", func(c client.Client) {

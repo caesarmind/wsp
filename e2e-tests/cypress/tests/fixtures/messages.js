@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-module.exports = {
+﻿module.exports = {
     TINY: `${Date.now()} : Hi`,
     SMALL: `${Date.now()} : Hello world`,
     MEDIUM: `${Date.now()} The quick brown fox jumps over the lazy dog`,

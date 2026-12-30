@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export function oxfordJoinNames(names: string[]): string {
+﻿export function oxfordJoinNames(names: string[]): string {
     if (names.length === 0) {
         return '';
     }

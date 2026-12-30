@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"github.com/spf13/cobra"
@@ -11,7 +9,7 @@ import (
 	"github.com/workspace/workspace/server/public/model"
 )
 
-func (s *MmctlE2ETestSuite) TestResetPermissionsCmd() {
+func (s *WSCTLE2ETestSuite) TestResetPermissionsCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	s.Run("Shouldn't let a non-system-admin reset a role's permissions", func() {

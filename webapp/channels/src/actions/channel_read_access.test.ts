@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel, ChannelMembership} from '@workspace/types/channels';
+﻿import type {Channel, ChannelMembership} from '@workspace/types/channels';
 
 import {ChannelTypes, TeamTypes, UserTypes} from 'workspace-redux/action_types';
 import {fetchMyCategories} from 'workspace-redux/actions/channel_categories';

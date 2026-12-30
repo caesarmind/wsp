@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AnyAction} from 'redux';
+﻿import type {AnyAction} from 'redux';
 
 import {SearchTypes, UserTypes} from 'workspace-redux/action_types';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Stage: @prod
+﻿// Stage: @prod
 // Group: @channels @multi_team_and_dm
 
 import * as TIMEOUTS from '@/fixtures/timeouts';

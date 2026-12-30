@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {PROPERTY_TEXT_VALUE_MAX_LENGTH} from './properties';
+﻿import {PROPERTY_TEXT_VALUE_MAX_LENGTH} from './properties';
 
 describe('PROPERTY_TEXT_VALUE_MAX_LENGTH', () => {
     test('matches the server\'s PropertyFieldValueTypeTextMaxLength (server/public/model/property_field_attrs_validation.go)', () => {

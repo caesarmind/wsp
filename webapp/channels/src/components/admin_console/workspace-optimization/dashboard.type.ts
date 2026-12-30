@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type DataModel = {
+﻿export type DataModel = {
     [key: string]: {
         title: string;
         description: string;

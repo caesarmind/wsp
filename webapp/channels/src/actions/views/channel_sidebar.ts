@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createCategory as createCategoryRedux, moveChannelsToCategory} from 'workspace-redux/actions/channel_categories';
+﻿import {createCategory as createCategoryRedux, moveChannelsToCategory} from 'workspace-redux/actions/channel_categories';
 import {General} from 'workspace-redux/constants';
 import {CategoryTypes} from 'workspace-redux/constants/channel_categories';
 import {getCategory, makeGetChannelIdsForCategory} from 'workspace-redux/selectors/entities/channel_categories';

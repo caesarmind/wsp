@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective A real team sync job creates the addition/removal system posts, which are
  * rendered correctly in the affected user's DM from the system bot.
  * @reference WS-69100

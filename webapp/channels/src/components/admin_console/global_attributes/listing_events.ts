@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// The listing is composed server-side, so a property field websocket event only
+﻿// The listing is composed server-side, so a property field websocket event only
 // updates the Redux copy of one field, never the rows (applies-to, owners, source
 // and name conflicts all derive from other fields). The websocket handlers call
 // notifyAttributeFieldChanged so a mounted listing can refetch.

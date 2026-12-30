@@ -1,4 +1,4 @@
-  "/api/v4/users/{user_id}/status":
+﻿"/api/v4/users/{user_id}/status":
     get:
       tags:
         - status

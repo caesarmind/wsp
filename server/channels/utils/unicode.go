@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package utils
+﻿package utils
 
 import "golang.org/x/text/unicode/norm"
 

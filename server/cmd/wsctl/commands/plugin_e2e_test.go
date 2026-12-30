@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"fmt"
@@ -18,7 +16,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestPluginAddCmd() {
+func (s *WSCTLE2ETestSuite) TestPluginAddCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	pluginPath := filepath.Join(server.GetPackagePath(), "tests", "testplugin.tar.gz")
@@ -161,7 +159,7 @@ func (s *MmctlE2ETestSuite) TestPluginAddCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestPluginInstallURLCmd() {
+func (s *WSCTLE2ETestSuite) TestPluginInstallURLCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	testsDir := filepath.Join(server.GetPackagePath(), "tests")
@@ -286,7 +284,7 @@ func (s *MmctlE2ETestSuite) TestPluginInstallURLCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestPluginDeleteCmd() {
+func (s *WSCTLE2ETestSuite) TestPluginDeleteCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	testsDir := filepath.Join(server.GetPackagePath(), "tests")
@@ -389,7 +387,7 @@ func (s *MmctlE2ETestSuite) TestPluginDeleteCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestPluginListCmdF() {
+func (s *WSCTLE2ETestSuite) TestPluginListCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("Error when appropriate permissions are not available", func() {
@@ -472,7 +470,7 @@ func (s *MmctlE2ETestSuite) TestPluginListCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestPluginDisableCmd() {
+func (s *WSCTLE2ETestSuite) TestPluginDisableCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	pluginID := "testplugin"

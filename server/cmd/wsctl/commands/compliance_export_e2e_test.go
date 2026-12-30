@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"archive/zip"
@@ -20,7 +18,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlE2ETestSuite) TestComplianceExportListCmdE2E() {
+func (s *WSCTLE2ETestSuite) TestComplianceExportListCmdE2E() {
 	s.SetupMessageExportTestHelper()
 
 	s.Run("no permissions", func() {
@@ -136,7 +134,7 @@ func (s *MmctlE2ETestSuite) TestComplianceExportListCmdE2E() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestComplianceExportShowCmdE2E() {
+func (s *WSCTLE2ETestSuite) TestComplianceExportShowCmdE2E() {
 	s.SetupMessageExportTestHelper()
 
 	now := model.GetMillis()
@@ -207,7 +205,7 @@ func (s *MmctlE2ETestSuite) TestComplianceExportShowCmdE2E() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestComplianceExportCancelCmdE2E() {
+func (s *WSCTLE2ETestSuite) TestComplianceExportCancelCmdE2E() {
 	s.SetupMessageExportTestHelper()
 
 	s.Run("no permissions", func() {
@@ -310,7 +308,7 @@ func (s *MmctlE2ETestSuite) TestComplianceExportCancelCmdE2E() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestComplianceExportDownloadCmdE2E() {
+func (s *WSCTLE2ETestSuite) TestComplianceExportDownloadCmdE2E() {
 	s.SetupMessageExportTestHelper()
 
 	s.Run("no permissions", func() {
@@ -598,7 +596,7 @@ func (s *MmctlE2ETestSuite) TestComplianceExportDownloadCmdE2E() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestComplianceExportMmctlJobStartTimeE2E() {
+func (s *WSCTLE2ETestSuite) TestComplianceExportWSCTLJobStartTimeE2E() {
 	s.SetupMessageExportTestHelper()
 
 	s.RunForSystemAdminAndLocal("wsctl job uses batch_start_time from previous regular job", func(c client.Client) {

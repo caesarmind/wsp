@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {type ReactNode} from 'react';
 import {FormattedMessage, defineMessage, defineMessages} from 'react-intl';
 import {connect, shallowEqual} from 'react-redux';

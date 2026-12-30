@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect} from '@playwright/test';
+﻿import {expect} from '@playwright/test';
 
 import BaseModal from '@/ui/components/system_console/base_modal';
 

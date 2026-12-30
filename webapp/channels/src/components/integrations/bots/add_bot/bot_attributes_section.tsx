@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useRef} from 'react';
+﻿import React, {useEffect, useRef} from 'react';
 import type {JSX} from 'react';
 import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 

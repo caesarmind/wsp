@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AppFormValues} from '@workspace/types/apps';
+﻿import type {AppFormValues} from '@workspace/types/apps';
 import type {DialogElement} from '@workspace/types/integrations';
 
 import {

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-// Channel attributes live in the same PSAv2 group as Classification Markings.
+﻿// Channel attributes live in the same PSAv2 group as Classification Markings.
 export const ACCESS_CONTROL_PROPERTY_GROUP = 'access_control';
 
 export const CHANNEL_OBJECT_TYPE = 'channel';

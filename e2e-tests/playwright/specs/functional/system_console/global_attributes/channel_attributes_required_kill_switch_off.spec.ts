@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * ChannelAttributesRequired OFF (server default).
  */
 

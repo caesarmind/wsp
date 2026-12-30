@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective E2E tests for policy create/edit/delete in Team Settings Modal
  * @reference WS-67594
  */

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {User} from './env';
+﻿import type {User} from './env';
 import {getAdminAccount} from './env';
 
 import type {ChainableT, ResponseT} from '@/types';

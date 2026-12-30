@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// The E2E server config pins DefaultMessageEditor to markdown, so new users start on the classic textarea.
+﻿// The E2E server config pins DefaultMessageEditor to markdown, so new users start on the classic textarea.
 
 import {
     expect,

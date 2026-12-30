@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-jest.mock('workspace-redux/selectors/entities/channels', () => ({
+﻿jest.mock('workspace-redux/selectors/entities/channels', () => ({
     ...jest.requireActual('workspace-redux/selectors/entities/channels'),
     getMyChannels: jest.fn(() => []),
     getMyChannelMemberships: jest.fn(() => {}),

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useCallback, useMemo} from 'react';
+﻿import React, {memo, useCallback, useMemo} from 'react';
 import type {ChangeEventHandler} from 'react';
 
 import type {MatrixConfig} from '@workspace/types/apps';

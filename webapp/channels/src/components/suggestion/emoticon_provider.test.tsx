@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {CustomEmoji, Emoji} from '@workspace/types/emojis';
+﻿import type {CustomEmoji, Emoji} from '@workspace/types/emojis';
 
 import {GeneralTypes} from 'workspace-redux/action_types';
 import {Client4} from 'workspace-redux/client';

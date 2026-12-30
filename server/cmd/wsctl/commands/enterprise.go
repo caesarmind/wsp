@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build enterprise
+﻿//go:build enterprise
 
 // This file is needed to ensure the enterprise code get complied
 // when running tests. See https://workspace.atlassian.net/browse/WS-54929

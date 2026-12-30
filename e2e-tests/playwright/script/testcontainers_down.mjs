@@ -1,5 +1,4 @@
 ﻿#!/usr/bin/env node
-// See LICENSE.txt for license information.
 
 // Reused containers are deliberately left running after a Playwright process exits, so there's no
 // in-process teardown to call from a fresh invocation of this script — it finds and removes them

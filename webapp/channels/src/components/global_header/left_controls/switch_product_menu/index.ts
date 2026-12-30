@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export {
+﻿export {
     SwitchProductMenu as default,
     ELEMENT_ID_FOR_SWITCH_PRODUCT_MENU,
     ELEMENT_ID_FOR_SWITCH_PRODUCT_MENU_BUTTON,

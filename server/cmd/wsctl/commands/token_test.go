@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -48,7 +46,7 @@ func TestParseExpiresIn(t *testing.T) {
 	}
 }
 
-func (s *MmctlUnitTestSuite) TestGenerateTokenForAUserCmd() {
+func (s *WSCTLUnitTestSuite) TestGenerateTokenForAUserCmd() {
 	s.Run("Should generate a token for a user", func() {
 		printer.Clean()
 
@@ -187,7 +185,7 @@ func (s *MmctlUnitTestSuite) TestGenerateTokenForAUserCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestListTokensOfAUserCmdF() {
+func (s *WSCTLUnitTestSuite) TestListTokensOfAUserCmdF() {
 	s.Run("Should list access tokens of a user", func() {
 		printer.Clean()
 
@@ -323,7 +321,7 @@ func (s *MmctlUnitTestSuite) TestListTokensOfAUserCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestRotateTokenCmdF() {
+func (s *WSCTLUnitTestSuite) TestRotateTokenCmdF() {
 	s.Run("Should rotate a token and print the new secret", func() {
 		printer.Clean()
 
@@ -396,7 +394,7 @@ func (s *MmctlUnitTestSuite) TestRotateTokenCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestRevokeTokenForAUserCmdF() {
+func (s *WSCTLUnitTestSuite) TestRevokeTokenForAUserCmdF() {
 	s.Run("Should revoke user access tokens", func() {
 		printer.Clean()
 

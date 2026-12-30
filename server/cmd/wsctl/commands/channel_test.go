@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -32,7 +30,7 @@ const (
 	channelDisplayName = "channelDisplayName"
 )
 
-func (s *MmctlUnitTestSuite) TestSearchChannelCmdF() {
+func (s *WSCTLUnitTestSuite) TestSearchChannelCmdF() {
 	s.Run("Search for an existing channel on an existing team", func() {
 		printer.Clean()
 		mockTeam := model.Team{Id: teamID}
@@ -154,7 +152,7 @@ func (s *MmctlUnitTestSuite) TestSearchChannelCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestModifyChannelCmdF() {
+func (s *WSCTLUnitTestSuite) TestModifyChannelCmdF() {
 	s.Run("Both public and private the same value (false)", func() {
 		printer.Clean()
 
@@ -583,7 +581,7 @@ func (s *MmctlUnitTestSuite) TestModifyChannelCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestArchiveChannelCmdF() {
+func (s *WSCTLUnitTestSuite) TestArchiveChannelCmdF() {
 	s.Run("Archive channel without args returns an error", func() {
 		printer.Clean()
 
@@ -851,7 +849,7 @@ func (s *MmctlUnitTestSuite) TestArchiveChannelCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestListChannelsCmd() {
+func (s *WSCTLUnitTestSuite) TestListChannelsCmd() {
 	emptyChannels := []*model.Channel{}
 
 	s.Run("Team is not found", func() {
@@ -1967,7 +1965,7 @@ func (s *MmctlUnitTestSuite) TestListChannelsCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUnarchiveChannelCmdF() {
+func (s *WSCTLUnitTestSuite) TestUnarchiveChannelCmdF() {
 	s.Run("Unarchive channel without args returns an error", func() {
 		printer.Clean()
 
@@ -2407,7 +2405,7 @@ func (s *MmctlUnitTestSuite) TestUnarchiveChannelCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestRenameChannelCmd() {
+func (s *WSCTLUnitTestSuite) TestRenameChannelCmd() {
 	s.Run("It should fail when no name and display name is supplied", func() {
 		printer.Clean()
 
@@ -2901,7 +2899,7 @@ func (s *MmctlUnitTestSuite) TestRenameChannelCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestMoveChannelCmdF() {
+func (s *WSCTLUnitTestSuite) TestMoveChannelCmdF() {
 	s.Run("Move a channel to another team by using names", func() {
 		printer.Clean()
 
@@ -3414,7 +3412,7 @@ func (s *MmctlUnitTestSuite) TestMoveChannelCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCreateChannelCmd() {
+func (s *WSCTLUnitTestSuite) TestCreateChannelCmd() {
 	s.Run("should not create channel without display name", func() {
 		printer.Clean()
 
@@ -3876,7 +3874,7 @@ func (s *MmctlUnitTestSuite) TestCreateChannelCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestDeleteChannelsCmd() {
+func (s *WSCTLUnitTestSuite) TestDeleteChannelsCmd() {
 	teamName := "team1"
 	teamID := "teamId"
 	mockTeam := model.Team{

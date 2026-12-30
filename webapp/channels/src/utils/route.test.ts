@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ClientLicense} from '@workspace/types/config';
+﻿import type {ClientLicense} from '@workspace/types/config';
 import type {UserProfile} from '@workspace/types/users';
 
 import {checkIfMFARequired} from './route';

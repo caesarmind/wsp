@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, type ChannelsPage} from '@workspace/playwright-lib';
+﻿import {expect, test, type ChannelsPage} from '@workspace/playwright-lib';
 
 async function openInfo(channelsPage: ChannelsPage) {
     const settings = await channelsPage.openChannelSettings();

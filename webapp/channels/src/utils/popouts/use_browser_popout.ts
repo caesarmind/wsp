@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect} from 'react';
+﻿import {useEffect} from 'react';
 import {useHistory} from 'react-router-dom';
 
 import {isDesktopApp} from '@workspace/shared/utils/user_agent';

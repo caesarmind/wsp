@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, getAdminClient} from '@workspace/playwright-lib';
+﻿import {expect, test, getAdminClient} from '@workspace/playwright-lib';
 import type {PlaywrightExtended} from '@workspace/playwright-lib';
 
 // Teams here are created on the shared admin account, so track and delete them instead of letting

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isLikelyMarkdown} from './is_likely_markdown';
+﻿import {isLikelyMarkdown} from './is_likely_markdown';
 
 describe('utils/isLikelyMarkdown', () => {
     test.each([

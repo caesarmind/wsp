@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package search
+﻿package search
 
 import (
 	"net/url"

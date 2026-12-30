@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect} from 'react';
+﻿import {useEffect} from 'react';
 
 import {expirationScheduler} from 'utils/burn_on_read_expiration_scheduler';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as path from 'path';
+﻿import * as path from 'path';
 
 import {defineConfig} from 'cypress';
 

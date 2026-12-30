@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import moment from 'moment-timezone';
+﻿import moment from 'moment-timezone';
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 

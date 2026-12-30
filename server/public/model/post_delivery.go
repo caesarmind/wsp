@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // Delivery mechanisms recorded in the mechanism field of a postDelivered audit record.
 const (

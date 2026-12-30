@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 //go:build ignore
 
@@ -23,7 +22,6 @@ func main() {
 	}
 
 	var output bytes.Buffer
-	output.WriteString("// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.\n// See LICENSE.txt for license information.\n\npackage prompts\n\n// Automatically generated convenience vars for the filenames in prompts/\nconst (\n")
 
 	for _, entry := range entries {
 		if !entry.IsDir() && filepath.Ext(entry.Name()) == ".tmpl" {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {GraphFieldRef} from './page_all_access_control_field_options';
+﻿import type {GraphFieldRef} from './page_all_access_control_field_options';
 
 /** True when chips cannot be named from the inlined option list. */
 export function computeAssignmentPrefetch(field: Pick<GraphFieldRef, 'attrs'>, ids: string[]): boolean {

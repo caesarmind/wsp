@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyFieldOption} from '@workspace/types/properties';
+﻿import type {PropertyFieldOption} from '@workspace/types/properties';
 
 import {GRAPH_MAX_DEPTH, GRAPH_MAX_PARENTS_PER_VALUE} from 'components/property_fields/graph';
 

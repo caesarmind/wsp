@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useState} from 'react';
+﻿import React, {useCallback, useState} from 'react';
 import type {ChangeEvent} from 'react';
 import {defineMessages} from 'react-intl';
 

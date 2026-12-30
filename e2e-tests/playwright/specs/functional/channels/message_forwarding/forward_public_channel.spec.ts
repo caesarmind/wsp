@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, ForwardMessageModal, test} from '@workspace/playwright-lib';
+﻿import {expect, ForwardMessageModal, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify a root post in a public channel can be forwarded to another public channel.

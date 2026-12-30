@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// i18n/glossary/: en.json is the term inventory, and <locale>.json holds each
+﻿// i18n/glossary/: en.json is the term inventory, and <locale>.json holds each
 // term's target in that locale. See i18n/glossary/README.md. The core project's
 // glossary applies to every project; another project's own i18n/glossary/, if
 // it has one, adds the terms only it uses.

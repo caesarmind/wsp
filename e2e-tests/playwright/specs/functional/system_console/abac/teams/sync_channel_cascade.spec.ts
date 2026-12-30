@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective A team sync removal cascades to private channel membership.
  *
  * When a user is removed from a private ABAC-governed team, the server calls

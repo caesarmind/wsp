@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getQuotableSelection} from './get_quotable_selection';
+﻿import {getQuotableSelection} from './get_quotable_selection';
 
 const postId = 'abcdefghijklmnopqrstuvwxyz';
 const otherPostId = 'zyxwvutsrqponmlkjihgfedcba';

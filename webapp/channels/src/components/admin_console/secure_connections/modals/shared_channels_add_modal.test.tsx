@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, waitFor, within} from '@testing-library/react';
+﻿import {act, waitFor, within} from '@testing-library/react';
 import React from 'react';
 
 import type {ChannelWithTeamData} from '@workspace/types/channels';

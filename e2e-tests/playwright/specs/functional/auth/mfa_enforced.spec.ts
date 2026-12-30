@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test, testConfig} from '@workspace/playwright-lib';
+﻿import {test, testConfig} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify an unenrolled user is sent to MFA setup when MFA is enabled and enforced.

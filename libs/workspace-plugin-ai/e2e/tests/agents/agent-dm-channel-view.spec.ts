@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // An agent's DM in the Channels app shows the Agents product's chat (registerChannelViewComponent),
 // with the chat's title bar in place of the host's channel header, and the agent's recent chats nested

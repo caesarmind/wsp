@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import AdminDefinition from 'components/admin_console/admin_definition';
+﻿import AdminDefinition from 'components/admin_console/admin_definition';
 
 import type {GlobalState} from 'types/store';
 

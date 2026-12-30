@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export {makeClient} from './client';
+﻿export {makeClient} from './client';
 export {PlaywrightClient4} from './playwright_client';
 export {createRandomChannel} from './channel';
 export {initSetup, getAdminClient} from './init';
@@ -104,8 +102,8 @@ export {defaultFeatureFlags} from './default_feature_flags';
 export {ensurePhase2MigrationCompleted} from './migrations';
 export {ensureInternalSiteUrl, ensureServerEnv, ensureSiteUrl, requireSubpathServer} from './server_env';
 export {generateTotp, enableUserMfa} from './mfa';
-export {runMmctl, runMmctlLocal, ensureMmctl} from './wsctl';
-export type {MmctlResult} from './wsctl';
+export {runWSCTL, runWSCTLLocal, ensureWSCTL} from './wsctl';
+export type {WSCTLResult} from './wsctl';
 export {upgradeServerImage} from './version';
 export {saveUpgradePhaseLogs} from './upgrade_logs';
 export type {UpgradeLogPhase} from './upgrade_logs';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {renderHookWithContext} from 'tests/react_testing_utils';
+﻿import {renderHookWithContext} from 'tests/react_testing_utils';
 
 import {useBookmarkDragDrop} from './use_bookmark_drag_drop';
 

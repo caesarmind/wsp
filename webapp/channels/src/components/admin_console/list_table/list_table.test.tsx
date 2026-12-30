@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createColumnHelper, getCoreRowModel, useReactTable} from '@tanstack/react-table';
+﻿import {createColumnHelper, getCoreRowModel, useReactTable} from '@tanstack/react-table';
 import React from 'react';
 
 import {renderWithContext, screen, userEvent} from 'tests/react_testing_utils';

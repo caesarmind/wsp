@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type React from 'react';
+﻿import type React from 'react';
 import {defineMessage} from 'react-intl';
 import type {Store} from 'redux';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getContrastingSimpleColor} from 'workspace-redux/utils/theme_utils';
+﻿import {getContrastingSimpleColor} from 'workspace-redux/utils/theme_utils';
 
 /**
  * Background colours of the option-chip palette, keyed by the token name that is

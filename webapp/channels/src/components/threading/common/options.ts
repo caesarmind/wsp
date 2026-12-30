@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentProps} from 'react';
+﻿import type {ComponentProps} from 'react';
 
 import type Timestamp from 'components/timestamp';
 

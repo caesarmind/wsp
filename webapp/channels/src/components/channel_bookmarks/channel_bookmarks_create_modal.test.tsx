@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {ChannelBookmark} from '@workspace/types/channel_bookmarks';
 

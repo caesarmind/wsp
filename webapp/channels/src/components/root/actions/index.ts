@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {History} from 'history';
+﻿import type {History} from 'history';
 
 import type {ServerError} from '@workspace/types/errors';
 import type {UserProfile} from '@workspace/types/users';

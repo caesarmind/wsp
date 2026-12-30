@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {render} from '@testing-library/react';
+﻿import {render} from '@testing-library/react';
 import type {History} from 'history';
 import React from 'react';
 

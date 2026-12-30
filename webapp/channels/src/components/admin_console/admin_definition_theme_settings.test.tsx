@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AdminConfig, ClientLicense} from '@workspace/types/config';
+﻿import type {AdminConfig, ClientLicense} from '@workspace/types/config';
 
 import AdminDefinition from './admin_definition';
 import SchemaAdminSettings, {getConfigFromState} from './schema_admin_settings';

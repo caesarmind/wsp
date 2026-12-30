@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChainableT} from '@/types';
+﻿import type {ChainableT} from '@/types';
 
 Cypress.Commands.add('uiGetEmojiPicker', (): ChainableT<JQuery> => {
     return cy.get('#emojiPicker').should('be.visible');

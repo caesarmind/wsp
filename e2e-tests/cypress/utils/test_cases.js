@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable no-console */
+﻿/* eslint-disable no-console */
 
 // See reference: https://support.smartbear.com/tm4j-cloud/api-docs/
 

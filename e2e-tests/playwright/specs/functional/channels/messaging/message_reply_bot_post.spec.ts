@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Page} from '@playwright/test';
+﻿import type {Page} from '@playwright/test';
 import {CollapsedThreads} from '@workspace/types/config';
 
 import {expect, PlaywrightClient4, test, testConfig} from '@workspace/playwright-lib';

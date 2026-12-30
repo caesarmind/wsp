@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type StorageItem<T = any> = {
+﻿export type StorageItem<T = any> = {
     timestamp: Date;
     value: T;
 };

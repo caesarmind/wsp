@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useContext, useMemo, useState} from 'react';
+﻿import React, {useCallback, useContext, useMemo, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import type {UserAutocomplete} from '@workspace/types/autocomplete';

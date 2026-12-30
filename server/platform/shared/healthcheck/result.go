@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package healthcheck
+﻿package healthcheck
 
 type Result struct {
 	State   State

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {HealthFinding, HealthFindingFilter, HealthFindingList} from '@workspace/types/health';
+﻿import type {HealthFinding, HealthFindingFilter, HealthFindingList} from '@workspace/types/health';
 
 import {HealthTypes} from 'workspace-redux/action_types';
 import {logError} from 'workspace-redux/actions/errors';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {duration, expect, test, type ChannelsPage} from '@workspace/playwright-lib';
+﻿import {duration, expect, test, type ChannelsPage} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify message search displays matching results in the right-hand side, rendering markdown

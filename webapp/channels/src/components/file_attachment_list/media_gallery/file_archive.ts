@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Zip, ZipPassThrough} from 'fflate';
+﻿import {Zip, ZipPassThrough} from 'fflate';
 
 import type {FileInfo} from '@workspace/types/files';
 

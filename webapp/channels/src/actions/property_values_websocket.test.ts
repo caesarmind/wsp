@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyValue} from '@workspace/types/properties';
+﻿import type {PropertyValue} from '@workspace/types/properties';
 
 import {PropertyTypes} from 'workspace-redux/action_types';
 import {fetchPropertyValues} from 'workspace-redux/actions/properties';

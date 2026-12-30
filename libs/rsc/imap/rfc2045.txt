@@ -1,10 +1,4 @@
-
-
-
-
-
-
-Network Working Group                                          N. Freed
+﻿Network Working Group                                          N. Freed
 Request for Comments: 2045                                     Innosoft
 Obsoletes: 1521, 1522, 1590                               N. Borenstein
 Category: Standards Track                                 First Virtual

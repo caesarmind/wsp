@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Compile-time drift tripwire between this plugin's mirrored editor prop
 // contracts and the workspace webapp's exported editor prop types. Never

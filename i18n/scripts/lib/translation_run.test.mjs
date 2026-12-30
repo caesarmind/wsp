@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import assert from 'node:assert/strict';
+﻿import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {after, before, describe, test} from 'node:test';
 

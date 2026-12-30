@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import userEvent from '@testing-library/user-event';
+﻿import userEvent from '@testing-library/user-event';
 import React from 'react';
 
 import type {Post} from '@workspace/types/posts';

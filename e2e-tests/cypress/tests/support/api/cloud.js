@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-Cypress.Commands.add('apiGetCloudProducts', () => {
+﻿Cypress.Commands.add('apiGetCloudProducts', () => {
     return cy.request({
         headers: {'X-Requested-With': 'XMLHttpRequest'},
         url: '/api/v4/cloud/products',

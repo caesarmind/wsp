@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getAdminAccount} from '@/support/env';
+﻿import {getAdminAccount} from '@/support/env';
 import * as TIMEOUTS from '@/fixtures/timeouts';
 
 const admin = getAdminAccount();

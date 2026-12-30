@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 
 export const WYSIWYG_PREF_CATEGORY = 'display_settings';
 export const WYSIWYG_PREF_NAME = 'wysiwyg_editor';

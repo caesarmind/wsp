@@ -1,6 +1,5 @@
 ﻿#!/bin/bash
 
-# See LICENSE.txt for license information.
 
 set -euo pipefail
 

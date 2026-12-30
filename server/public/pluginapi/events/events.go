@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package events holds the types plugins use inside OnEvent handlers and shares typed field
+﻿// Package events holds the types plugins use inside OnEvent handlers and shares typed field
 // access with the actions package.
 package events
 

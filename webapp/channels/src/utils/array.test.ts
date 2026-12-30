@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {partitionAt} from './array';
+﻿import {partitionAt} from './array';
 
 describe('partitionAt', () => {
     it('splits at the given index', () => {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {SelectOption} from 'components/widgets/modals/components/react_select_item';
+﻿import type {SelectOption} from 'components/widgets/modals/components/react_select_item';
 
 import {
     optionsOfMessageNotificationSoundsSelect,

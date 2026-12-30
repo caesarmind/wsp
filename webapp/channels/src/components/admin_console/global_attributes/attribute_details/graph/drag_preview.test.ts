@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createGraphRowDragPreview, GRAPH_ROW_DRAG_PREVIEW_PAD_PX, graphRowDragDataAtPoint} from './drag_preview';
+﻿import {createGraphRowDragPreview, GRAPH_ROW_DRAG_PREVIEW_PAD_PX, graphRowDragDataAtPoint} from './drag_preview';
 import {GRAPH_ROW_DRAG_KIND} from './drop_classifier';
 
 function graphRowEl(optionName: string, parentName: string) {

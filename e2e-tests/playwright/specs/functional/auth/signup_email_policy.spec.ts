@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, getRecentEmail, test} from '@workspace/playwright-lib';
+﻿import {expect, getRecentEmail, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify signup without email verification lands on the team-join page.

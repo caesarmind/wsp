@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useMemo, memo} from 'react';
+﻿import React, {useMemo, memo} from 'react';
 import {useIntl} from 'react-intl';
 
 import {CreationOutlineIcon} from '@workspace/compass-icons/components';

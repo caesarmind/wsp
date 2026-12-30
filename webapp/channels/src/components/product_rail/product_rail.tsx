@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {DragDropContext, Draggable, Droppable} from '@hello-pangea/dnd';
+﻿import {DragDropContext, Draggable, Droppable} from '@hello-pangea/dnd';
 import type {DropResult} from '@hello-pangea/dnd';
 import classNames from 'classnames';
 import React, {forwardRef, useEffect, useRef, useState} from 'react';

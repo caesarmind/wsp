@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField, PropertyFieldOption} from '@workspace/types/properties';
+﻿import type {PropertyField, PropertyFieldOption} from '@workspace/types/properties';
 
 import type {ResolvedChannelAttribute} from 'workspace-redux/selectors/entities/properties';
 

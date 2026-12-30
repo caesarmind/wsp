@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChangeEvent, MouseEvent, ReactNode} from 'react';
+﻿import type {ChangeEvent, MouseEvent, ReactNode} from 'react';
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';

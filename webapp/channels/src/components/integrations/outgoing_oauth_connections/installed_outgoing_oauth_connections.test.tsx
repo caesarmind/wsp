@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import nock from 'nock';
+﻿import nock from 'nock';
 import React from 'react';
 
 import type {OutgoingOAuthConnection} from '@workspace/types/integrations';

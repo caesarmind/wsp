@@ -1,4 +1,4 @@
-  /api/v4/content_flagging/flag/config:
+﻿/api/v4/content_flagging/flag/config:
     get:
       summary: Get content flagging configuration
       description: |

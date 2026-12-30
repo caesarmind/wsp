@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type React from 'react';
+﻿import type React from 'react';
 
 /**
  * TourTip series props shared by composer tips. When `singleTip` is true, tips

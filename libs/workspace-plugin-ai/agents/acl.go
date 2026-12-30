@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package agents owns AI agent CRUD, version history, LLM service discovery,
 // and agent access-control rules shared by REST handlers and in-process MCP.

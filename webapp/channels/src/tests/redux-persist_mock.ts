@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-jest.mock('redux-persist', () => {
+﻿jest.mock('redux-persist', () => {
     const {combineReducers} = require('redux');
     const real = jest.requireActual('redux-persist');
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {type Locator, expect} from '@playwright/test';
+﻿import {type Locator, expect} from '@playwright/test';
 
 export default class SwitchProductMenu {
     readonly container: Locator;

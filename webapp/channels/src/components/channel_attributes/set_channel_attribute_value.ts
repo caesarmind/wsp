@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Dispatch} from 'redux';
+﻿import type {Dispatch} from 'redux';
 
 import {PropertyTypes} from 'workspace-redux/action_types';
 import {Client4} from 'workspace-redux/client';

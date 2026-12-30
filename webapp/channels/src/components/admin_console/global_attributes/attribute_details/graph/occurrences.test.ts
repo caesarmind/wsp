@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyFieldOption} from '@workspace/types/properties';
+﻿import type {PropertyFieldOption} from '@workspace/types/properties';
 
 import {canvasOccurrenceKey, expandOccurrences, indexOptions, OCCURRENCE_KEY_SEPARATOR} from 'components/property_fields/graph';
 import type {GraphOccurrence} from 'components/property_fields/graph';

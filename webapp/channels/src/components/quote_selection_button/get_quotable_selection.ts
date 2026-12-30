@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import turndownService from 'utils/turndown';
+﻿import turndownService from 'utils/turndown';
 
 const MESSAGE_TEXT_SELECTOR = '.post-message__text';
 const CENTER_POST_ID_PREFIX = 'post_';

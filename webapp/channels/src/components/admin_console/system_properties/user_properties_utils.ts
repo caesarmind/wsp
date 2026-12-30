@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import groupBy from 'lodash/groupBy';
+﻿import groupBy from 'lodash/groupBy';
 import isEmpty from 'lodash/isEmpty';
 import {useMemo} from 'react';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import noop from 'lodash/noop';
+﻿import noop from 'lodash/noop';
 import React, {useCallback, useRef} from 'react';
 import {FormattedMessage} from 'react-intl';
 

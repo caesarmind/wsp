@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('should open right-hand sidebar when demo plugin App Bar button is clicked', async ({pw}) => {
     // # Setup

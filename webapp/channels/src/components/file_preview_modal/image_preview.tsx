@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {useEffect, useRef} from 'react';
 
 import type {FileInfo} from '@workspace/types/files';

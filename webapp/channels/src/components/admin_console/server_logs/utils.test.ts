@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {LogLevelEnum, LogNodeKey} from '@workspace/types/admin';
+﻿import {LogLevelEnum, LogNodeKey} from '@workspace/types/admin';
 
 import type {LogObjectWithAdditionalInfo} from './types';
 import {LEVEL_GROUPS, formatLogValue, groupLevels, levelGroup, logRowTimeFormat, logRowTimeLength, logsNeedDate, newestLogTimes, nextDayStart} from './utils';

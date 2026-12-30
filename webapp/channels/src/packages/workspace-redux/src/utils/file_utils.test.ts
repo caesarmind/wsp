@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {FileInfo} from '@workspace/types/files';
+﻿import type {FileInfo} from '@workspace/types/files';
 
 import {Client4} from 'workspace-redux/client';
 import * as FileUtils from 'workspace-redux/utils/file_utils';

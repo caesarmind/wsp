@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {EMOJI_PATTERN} from 'utils/emoticons';
+﻿import {EMOJI_PATTERN} from 'utils/emoticons';
 
 import PlainRenderer from './plain_renderer';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 
 import CheckboxCheckedIcon from 'components/widgets/icons/checkbox_checked_icon';
 import CheckboxPartialIcon from 'components/widgets/icons/checkbox_partial_icon';

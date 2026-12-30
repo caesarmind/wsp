@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package post_persistent_notifications
+﻿package post_persistent_notifications
 
 import (
 	"time"

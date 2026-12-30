@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package mail
+﻿package mail
 
 import (
 	"testing"

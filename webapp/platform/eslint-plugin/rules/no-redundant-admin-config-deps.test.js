@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {RuleTester} from 'eslint';
+﻿import {RuleTester} from 'eslint';
 
 import rule from './no-redundant-admin-config-deps.js';
 

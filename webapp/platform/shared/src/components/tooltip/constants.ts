@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Some of these constants duplicate ones in utils/constants.tsx in the web app.
+﻿// Some of these constants duplicate ones in utils/constants.tsx in the web app.
 
 export const RootHtmlPortalId = 'root-portal';
 

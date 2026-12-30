@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build unit
+﻿//go:build unit
 
 package commands
 
@@ -14,7 +12,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlUnitTestSuite) TestReportPostsCmdF() {
+func (s *WSCTLUnitTestSuite) TestReportPostsCmdF() {
 	s.Run("no channel specified", func() {
 		printer.Clean()
 

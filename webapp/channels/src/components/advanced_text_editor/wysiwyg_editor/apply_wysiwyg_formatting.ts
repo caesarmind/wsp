@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Editor} from '@tiptap/core';
+﻿import type {Editor} from '@tiptap/core';
 
 import type {MarkdownMode} from 'utils/markdown/apply_markdown';
 

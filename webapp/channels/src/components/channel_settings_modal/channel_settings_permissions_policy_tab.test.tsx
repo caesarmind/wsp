@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {
     ACCESS_CONTROL_ACTION_DOWNLOAD_FILE,

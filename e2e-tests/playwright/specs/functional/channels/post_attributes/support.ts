@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator, Page, Request} from '@playwright/test';
+﻿import type {Locator, Page, Request} from '@playwright/test';
 import type {Client4} from '@workspace/client';
 import type {Post} from '@workspace/types/posts';
 import type {FieldType, PropertyField, PropertyIdentity, PropertyPermissionLevel} from '@workspace/types/properties';

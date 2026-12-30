@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {uploadFile} from 'actions/file_actions';
+﻿import {uploadFile} from 'actions/file_actions';
 
 import testConfigureStore from 'tests/test_store';
 

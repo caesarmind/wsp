@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// ### Plugin Bundles
+﻿// ### Plugin Bundles
 //
 // A plugin bundle consists of a server and/or webapp component designed to extend the
 // functionality of the server. Bundles are first extracted to the configured local directory

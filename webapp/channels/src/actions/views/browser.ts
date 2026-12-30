@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Constants, ActionTypes, WindowSizes} from 'utils/constants';
+﻿import {Constants, ActionTypes, WindowSizes} from 'utils/constants';
 
 export function emitBrowserWindowResized(windowSize?: string) {
     let newWindowSize = windowSize;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Post, PostMetadata} from '@workspace/types/posts';
+﻿import type {Post, PostMetadata} from '@workspace/types/posts';
 
 import {getRandomId} from '@/util';
 

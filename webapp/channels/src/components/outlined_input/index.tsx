@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {OutlinedInput as MUIOutlineInput} from '@mui/material';
+﻿import {OutlinedInput as MUIOutlineInput} from '@mui/material';
 import type {OutlinedInputProps} from '@mui/material';
 import React from 'react';
 

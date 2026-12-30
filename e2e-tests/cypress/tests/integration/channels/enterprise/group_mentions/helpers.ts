@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as TIMEOUTS from '@/fixtures/timeouts';
+﻿import * as TIMEOUTS from '@/fixtures/timeouts';
 
 export function enableGroupMention(groupName: string, groupID: string, userEmail?: string): void {
     // # Visit Group Configurations page

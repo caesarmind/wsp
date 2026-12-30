@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect} from 'react-redux';
+﻿import {connect} from 'react-redux';
 
 import {getConfig} from 'workspace-redux/selectors/entities/general';
 import {getCurrentRelativeTeamUrl} from 'workspace-redux/selectors/entities/teams';

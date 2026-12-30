@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable max-lines */
+﻿/* eslint-disable max-lines */
 
 import deepEqual from 'fast-deep-equal';
 import React from 'react';

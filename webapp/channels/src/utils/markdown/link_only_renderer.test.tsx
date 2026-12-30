@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {formatWithRenderer} from 'utils/markdown';
+﻿import {formatWithRenderer} from 'utils/markdown';
 import LinkOnlyRenderer from 'utils/markdown/link_only_renderer';
 
 describe('formatWithRenderer | LinkOnlyRenderer', () => {

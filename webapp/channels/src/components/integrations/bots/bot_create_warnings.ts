@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type BotCreateWarnings = {
+﻿export type BotCreateWarnings = {
     tokenFailed?: boolean;
     imageFailed?: boolean;
     rolesFailed?: boolean;

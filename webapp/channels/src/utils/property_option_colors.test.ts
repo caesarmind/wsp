@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {PROPERTY_OPTION_PALETTE_COLORS, PROPERTY_OPTION_PALETTE_TOKENS, resolveOptionChipColors} from './property_option_colors';
+﻿import {PROPERTY_OPTION_PALETTE_COLORS, PROPERTY_OPTION_PALETTE_TOKENS, resolveOptionChipColors} from './property_option_colors';
 
 const NEUTRAL = {
     backgroundColor: 'rgba(var(--center-channel-color-rgb), 0.12)',

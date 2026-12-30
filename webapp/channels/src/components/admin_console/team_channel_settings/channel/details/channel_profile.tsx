@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 import {FormattedMessage, defineMessage} from 'react-intl';
 
 import {ArchiveArrowUpOutlineIcon, ArchiveOutlineIcon} from '@workspace/compass-icons/components';

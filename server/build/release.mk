@@ -18,9 +18,9 @@ ifeq ($(FIPS_ENABLED),true)
 	$(GO) version -m $(GOBIN)/$(WS_BIN_NAME) | grep -q "microsoft_systemcrypto=1" || (echo "ERROR: FIPS workspace binary missing microsoft_systemcrypto=1" && exit 1)
 	$(GO) version -m $(GOBIN)/$(WS_BIN_NAME) | grep "\-tags" | grep -q "requirefips" || (echo "ERROR: FIPS workspace binary missing -tags=requirefips" && exit 1)
 	$(GO) tool nm $(GOBIN)/$(WS_BIN_NAME) | grep -qE "func_go_openssl_OpenSSL_version|_mkcgo_OpenSSL_version" || (echo "ERROR: FIPS workspace binary missing OpenSSL integration" && exit 1)
-	$(GO) version -m $(GOBIN)/$(MMCTL_BIN_NAME) | grep -q "microsoft_systemcrypto=1" || (echo "ERROR: FIPS wsctl binary missing microsoft_systemcrypto=1" && exit 1)
-	$(GO) version -m $(GOBIN)/$(MMCTL_BIN_NAME) | grep "\-tags" | grep -q "requirefips" || (echo "ERROR: FIPS wsctl binary missing -tags=requirefips" && exit 1)
-	$(GO) tool nm $(GOBIN)/$(MMCTL_BIN_NAME) | grep -qE "func_go_openssl_OpenSSL_version|_mkcgo_OpenSSL_version" || (echo "ERROR: FIPS wsctl binary missing OpenSSL integration" && exit 1)
+	$(GO) version -m $(GOBIN)/$(WSCTL_BIN_NAME) | grep -q "microsoft_systemcrypto=1" || (echo "ERROR: FIPS wsctl binary missing microsoft_systemcrypto=1" && exit 1)
+	$(GO) version -m $(GOBIN)/$(WSCTL_BIN_NAME) | grep "\-tags" | grep -q "requirefips" || (echo "ERROR: FIPS wsctl binary missing -tags=requirefips" && exit 1)
+	$(GO) tool nm $(GOBIN)/$(WSCTL_BIN_NAME) | grep -qE "func_go_openssl_OpenSSL_version|_mkcgo_OpenSSL_version" || (echo "ERROR: FIPS wsctl binary missing OpenSSL integration" && exit 1)
 endif
 
 .PHONY: build-linux-arm64
@@ -252,9 +252,9 @@ package-general:
 
 	@# Copy binaries
 ifeq ($(BUILDER_GOOS_GOARCH),"$(CURRENT_PACKAGE_ARCH)")
-	cp $(GOBIN)/$(WS_BIN_NAME) $(GOBIN)/$(MMCTL_BIN_NAME) $(DIST_PATH_GENERIC)/bin # from native bin dir, not cross-compiled
+	cp $(GOBIN)/$(WS_BIN_NAME) $(GOBIN)/$(WSCTL_BIN_NAME) $(DIST_PATH_GENERIC)/bin # from native bin dir, not cross-compiled
 else
-	cp $(GOBIN)/$(CURRENT_PACKAGE_ARCH)/$(WS_BIN_NAME) $(GOBIN)/$(CURRENT_PACKAGE_ARCH)/$(MMCTL_BIN_NAME) $(DIST_PATH_GENERIC)/bin # from cross-compiled bin dir
+	cp $(GOBIN)/$(CURRENT_PACKAGE_ARCH)/$(WS_BIN_NAME) $(GOBIN)/$(CURRENT_PACKAGE_ARCH)/$(WSCTL_BIN_NAME) $(DIST_PATH_GENERIC)/bin # from cross-compiled bin dir
 endif
 
 .PHONY: package-plugins
@@ -276,7 +276,7 @@ package-plugins: fetch-prepackaged-plugins
 
 .PHONY: package-osx-amd64
 package-osx-amd64: package-prep
-	DIST_PATH_GENERIC=$(DIST_PATH_OSX_AMD64) CURRENT_PACKAGE_ARCH=darwin_amd64 WS_BIN_NAME=workspace MMCTL_BIN_NAME=wsctl $(MAKE) package-general
+	DIST_PATH_GENERIC=$(DIST_PATH_OSX_AMD64) CURRENT_PACKAGE_ARCH=darwin_amd64 WS_BIN_NAME=workspace WSCTL_BIN_NAME=wsctl $(MAKE) package-general
 	@# Package
 	tar -C $(DIST_PATH_OSX_AMD64)/.. -czf $(DIST_PATH)-$(BUILD_TYPE_NAME)-darwin-amd64.tar.gz workspace ../workspace
 	@# Cleanup
@@ -284,7 +284,7 @@ package-osx-amd64: package-prep
 
 .PHONY: package-osx-arm64
 package-osx-arm64: package-prep
-	DIST_PATH_GENERIC=$(DIST_PATH_OSX_ARM64) CURRENT_PACKAGE_ARCH=darwin_arm64 WS_BIN_NAME=workspace MMCTL_BIN_NAME=wsctl $(MAKE) package-general
+	DIST_PATH_GENERIC=$(DIST_PATH_OSX_ARM64) CURRENT_PACKAGE_ARCH=darwin_arm64 WS_BIN_NAME=workspace WSCTL_BIN_NAME=wsctl $(MAKE) package-general
 	@# Package
 	tar -C $(DIST_PATH_OSX_ARM64)/.. -czf $(DIST_PATH)-$(BUILD_TYPE_NAME)-darwin-arm64.tar.gz workspace ../workspace
 	@# Cleanup
@@ -295,7 +295,7 @@ package-osx: package-osx-amd64 package-osx-arm64
 
 .PHONY: package-freebsd-amd64
 package-freebsd-amd64: package-prep
-	DIST_PATH_GENERIC=$(DIST_PATH_FREEBSD_AMD64) CURRENT_PACKAGE_ARCH=freebsd_amd64 WS_BIN_NAME=workspace MMCTL_BIN_NAME=wsctl $(MAKE) package-general
+	DIST_PATH_GENERIC=$(DIST_PATH_FREEBSD_AMD64) CURRENT_PACKAGE_ARCH=freebsd_amd64 WS_BIN_NAME=workspace WSCTL_BIN_NAME=wsctl $(MAKE) package-general
 	@# Package
 	tar -C $(DIST_PATH_FREEBSD_AMD64)/.. -czf $(DIST_PATH)-$(BUILD_TYPE_NAME)-freebsd-amd64.tar.gz workspace ../workspace
 	@# Cleanup
@@ -303,7 +303,7 @@ package-freebsd-amd64: package-prep
 
 .PHONY: package-freebsd-arm64
 package-freebsd-arm64: package-prep
-	DIST_PATH_GENERIC=$(DIST_PATH_FREEBSD_ARM64) CURRENT_PACKAGE_ARCH=freebsd_arm64 WS_BIN_NAME=workspace MMCTL_BIN_NAME=wsctl $(MAKE) package-general
+	DIST_PATH_GENERIC=$(DIST_PATH_FREEBSD_ARM64) CURRENT_PACKAGE_ARCH=freebsd_arm64 WS_BIN_NAME=workspace WSCTL_BIN_NAME=wsctl $(MAKE) package-general
 	@# Package
 	tar -C $(DIST_PATH_FREEBSD_ARM64)/.. -czf $(DIST_PATH)-$(BUILD_TYPE_NAME)-freebsd-arm64.tar.gz workspace ../workspace
 	@# Cleanup
@@ -315,7 +315,7 @@ package-freebsd: package-freebsd-amd64 package-freebsd-arm64
 .PHONY: package-linux-amd64
 package-linux-amd64: package-prep
 	DIST_PATH_GENERIC=$(DIST_PATH_LIN_AMD64) PLUGIN_ARCH=linux-amd64 $(MAKE) package-plugins
-	DIST_PATH_GENERIC=$(DIST_PATH_LIN_AMD64) CURRENT_PACKAGE_ARCH=linux_amd64 WS_BIN_NAME=workspace MMCTL_BIN_NAME=wsctl $(MAKE) package-general
+	DIST_PATH_GENERIC=$(DIST_PATH_LIN_AMD64) CURRENT_PACKAGE_ARCH=linux_amd64 WS_BIN_NAME=workspace WSCTL_BIN_NAME=wsctl $(MAKE) package-general
 	@# Package
 	tar -C $(DIST_PATH_LIN_AMD64)/.. -czf $(DIST_PATH)-$(BUILD_TYPE_NAME)-linux-amd64.tar.gz workspace ../workspace
 	@# Cleanup
@@ -326,7 +326,7 @@ package-linux-arm64: package-prep
 ifeq ($(FIPS_ENABLED),true)
 	@echo Skipping package linux arm64 for FIPS
 else
-	DIST_PATH_GENERIC=$(DIST_PATH_LIN_ARM64) CURRENT_PACKAGE_ARCH=linux_arm64 WS_BIN_NAME=workspace MMCTL_BIN_NAME=wsctl $(MAKE) package-general
+	DIST_PATH_GENERIC=$(DIST_PATH_LIN_ARM64) CURRENT_PACKAGE_ARCH=linux_arm64 WS_BIN_NAME=workspace WSCTL_BIN_NAME=wsctl $(MAKE) package-general
 	@# Package
 	tar -C $(DIST_PATH_LIN_ARM64)/.. -czf $(DIST_PATH)-$(BUILD_TYPE_NAME)-linux-arm64.tar.gz workspace ../workspace
 	@# Cleanup
@@ -338,7 +338,7 @@ package-linux: package-linux-amd64 package-linux-arm64
 
 .PHONY: package-windows
 package-windows: package-prep
-	DIST_PATH_GENERIC=$(DIST_PATH_WIN) CURRENT_PACKAGE_ARCH=windows_amd64 WS_BIN_NAME=workspace.exe MMCTL_BIN_NAME=wsctl.exe $(MAKE) package-general
+	DIST_PATH_GENERIC=$(DIST_PATH_WIN) CURRENT_PACKAGE_ARCH=windows_amd64 WS_BIN_NAME=workspace.exe WSCTL_BIN_NAME=wsctl.exe $(MAKE) package-general
 	@# Package
 	cd $(DIST_PATH_WIN)/.. && zip -9 -r -q -l ../workspace-$(BUILD_TYPE_NAME)-windows-amd64.zip workspace ../workspace && cd ../..
 	@# Cleanup

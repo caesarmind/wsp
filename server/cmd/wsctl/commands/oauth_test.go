@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +12,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestListOAuthAppsCmd() {
+func (s *WSCTLUnitTestSuite) TestListOAuthAppsCmd() {
 	oauthAppID := "oauthAppID"
 	oauthAppName := "oauthAppName"
 	userID := "userID"

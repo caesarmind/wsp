@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useRef, useState, useEffect, useCallback, useMemo} from 'react';
+﻿import React, {useRef, useState, useEffect, useCallback, useMemo} from 'react';
 import {Modal} from 'react-bootstrap';
 import {defineMessage, FormattedMessage} from 'react-intl';
 

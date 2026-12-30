@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useEffect, useState} from 'react';
+﻿import {useCallback, useEffect, useState} from 'react';
 
 import {General} from 'workspace-redux/constants';
 import type {ActionResult} from 'workspace-redux/types/actions';

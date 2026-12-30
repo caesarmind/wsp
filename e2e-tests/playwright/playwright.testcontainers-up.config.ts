@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineConfig} from '@playwright/test';
+﻿import {defineConfig} from '@playwright/test';
 
 // Standalone config for `npm run testcontainers:up`: brings up (or reuses) the Testcontainers
 // stack via its own global setup — deliberately not the real suite's global_setup.ts, so the

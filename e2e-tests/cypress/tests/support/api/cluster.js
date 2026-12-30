@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-Cypress.Commands.add('apiGetClusterStatus', () => {
+﻿Cypress.Commands.add('apiGetClusterStatus', () => {
     return cy.request({
         headers: {'X-Requested-With': 'XMLHttpRequest'},
         url: '/api/v4/cluster/status',

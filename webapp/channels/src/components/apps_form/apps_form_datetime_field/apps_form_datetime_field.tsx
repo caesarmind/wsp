@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type moment from 'moment-timezone';
+﻿import type moment from 'moment-timezone';
 import React, {useCallback, useMemo} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';

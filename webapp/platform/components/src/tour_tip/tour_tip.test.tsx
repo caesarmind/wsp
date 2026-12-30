@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {render, screen, waitFor} from '@testing-library/react';
+﻿import {render, screen, waitFor} from '@testing-library/react';
 import React, {type ComponentProps} from 'react';
 
 import {TourTip} from './tour_tip';

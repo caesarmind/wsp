@@ -1,4 +1,4 @@
-  /api/v4/elasticsearch/test:
+﻿/api/v4/elasticsearch/test:
     post:
       tags:
         - elasticsearch

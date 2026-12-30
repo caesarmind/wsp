@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import xor from 'lodash.xor';
+﻿import xor from 'lodash.xor';
 
 import {defaultRolesPermissions} from './default_roles_permissions';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — the required-channel-attribute compliance gate (WS-70717).
  *
  * Marking a channel attribute Required is blocked while any active channel on

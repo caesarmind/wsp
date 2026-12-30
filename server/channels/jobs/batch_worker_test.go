@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package jobs_test
+﻿package jobs_test
 
 import (
 	"strconv"

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// tsc keeps side-effect imports like `import './emoji.css';` in the declaration files it emits. Those files don't
+﻿// tsc keeps side-effect imports like `import './emoji.css';` in the declaration files it emits. Those files don't
 // exist next to the declarations, so consumers on TypeScript 6+ get TS2882 unless they enable skipLibCheck.
 
 import {readdirSync, readFileSync, writeFileSync} from 'node:fs';

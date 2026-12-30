@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useMemo} from 'react';
+﻿import React, {memo, useMemo} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
 import {ChevronDownIcon} from '@workspace/compass-icons/components';

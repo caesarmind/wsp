@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"fmt"
@@ -14,7 +12,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestChannelUsersAddCmdF() {
+func (s *WSCTLE2ETestSuite) TestChannelUsersAddCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})
@@ -147,7 +145,7 @@ func (s *MmctlE2ETestSuite) TestChannelUsersAddCmdF() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestChannelUsersListCmd() {
+func (s *WSCTLE2ETestSuite) TestChannelUsersListCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})
@@ -226,7 +224,7 @@ func (s *MmctlE2ETestSuite) TestChannelUsersListCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestChannelUsersRemoveCmd() {
+func (s *WSCTLE2ETestSuite) TestChannelUsersRemoveCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	user, appErr := s.th.App.CreateUser(s.th.Context, &model.User{Email: model.NewTestEmail(), Username: model.NewUsername(), Password: model.NewId()})

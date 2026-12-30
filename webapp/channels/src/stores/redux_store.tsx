@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// This is a temporary store while we are transitioning from Flux to Redux. This file exports
+﻿// This is a temporary store while we are transitioning from Flux to Redux. This file exports
 // the configured Redux store for use by actions and selectors.
 
 import configureStore from 'store';

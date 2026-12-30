@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {applyMarkdown} from 'utils/markdown/apply_markdown';
+﻿import {applyMarkdown} from 'utils/markdown/apply_markdown';
 import type {MarkdownMode} from 'utils/markdown/apply_markdown';
 
 import {replaceTextboxValue} from './exec_commands';

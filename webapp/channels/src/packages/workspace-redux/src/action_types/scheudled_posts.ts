@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import keyMirror from 'workspace-redux/utils/key_mirror';
+﻿import keyMirror from 'workspace-redux/utils/key_mirror';
 
 export default keyMirror({
     SCHEDULED_POSTS_RECEIVED: null,

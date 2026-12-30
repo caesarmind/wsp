@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Draggable, Droppable} from '@hello-pangea/dnd';
+﻿import {Draggable, Droppable} from '@hello-pangea/dnd';
 import classNames from 'classnames';
 import React from 'react';
 import type {JSX, KeyboardEvent, MouseEvent} from 'react';

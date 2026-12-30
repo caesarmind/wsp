@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Moment} from 'moment-timezone';
+﻿import type {Moment} from 'moment-timezone';
 import moment from 'moment-timezone';
 
 export function getBrowserTimezone() {

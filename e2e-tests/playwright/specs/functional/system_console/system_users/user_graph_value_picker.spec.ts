@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * E2E tests for the graph value picker on the System Console user detail page.
  *
  * A graph Custom Profile Attribute renders a chip field that opens a menu of its hierarchical

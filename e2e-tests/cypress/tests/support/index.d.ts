@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/// <reference types="cypress" />
+﻿/// <reference types="cypress" />
 
 declare namespace Cypress {
     type AdminConfig = import('@workspace/types/config').AdminConfig;

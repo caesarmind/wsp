@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -17,7 +15,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestAssignUsersCmd() {
+func (s *WSCTLUnitTestSuite) TestAssignUsersCmd() {
 	s.Run("Assigning a user to a role", func() {
 		mockRole := &model.Role{
 			Id:          "mock-id",
@@ -200,7 +198,7 @@ func (s *MmctlUnitTestSuite) TestAssignUsersCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUnassignUsersCmd() {
+func (s *WSCTLUnitTestSuite) TestUnassignUsersCmd() {
 	s.Run("Unassigning a user from a role", func() {
 		roleName := "mock-role"
 
@@ -318,7 +316,7 @@ func (s *MmctlUnitTestSuite) TestUnassignUsersCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestShowRoleCmd() {
+func (s *WSCTLUnitTestSuite) TestShowRoleCmd() {
 	s.Run("Show custom role", func() {
 		printer.Clean()
 		printer.SetFormat(printer.FormatPlain)

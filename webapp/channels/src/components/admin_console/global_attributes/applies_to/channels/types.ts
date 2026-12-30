@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyChangePolicy} from '@workspace/types/properties';
+﻿import type {PropertyChangePolicy} from '@workspace/types/properties';
 import {ORDERED_PROPERTY_CHANGE_POLICIES, PROPERTY_CHANGE_POLICIES, isOrderedChangePolicy} from '@workspace/types/properties';
 
 import {DISPLAY_BANNER_TOP, DISPLAY_LABEL_HEADER, DISPLAY_LABEL_INFO} from 'workspace-redux/constants/properties';

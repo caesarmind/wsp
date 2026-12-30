@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import path from 'node:path';
+﻿import path from 'node:path';
 
 // Resolved relative to this module's own location (not the caller's cwd or the monorepo), so it
 // keeps working once `@workspace/playwright-lib` is installed as an npm package with no access

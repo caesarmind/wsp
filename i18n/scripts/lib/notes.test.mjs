@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import assert from 'node:assert/strict';
+﻿import assert from 'node:assert/strict';
 import {test} from 'node:test';
 
 import {formatChoices, formatFollowUps, formatNotes} from './notes.mjs';

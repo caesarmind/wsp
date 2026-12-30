@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {ModalIdentifiers} from 'utils/constants';
+﻿import {ModalIdentifiers} from 'utils/constants';
 
 import type {GlobalState} from 'types/store';
 

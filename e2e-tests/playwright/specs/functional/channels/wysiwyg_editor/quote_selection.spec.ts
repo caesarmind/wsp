@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, setWysiwygUserPreference, test, WysiwygEditor} from '@workspace/playwright-lib';
+﻿import {expect, setWysiwygUserPreference, test, WysiwygEditor} from '@workspace/playwright-lib';
 
 import {selectTextWithMouse} from '../messaging/quote_selection_helpers';
 

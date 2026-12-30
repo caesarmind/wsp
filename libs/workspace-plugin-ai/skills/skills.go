@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package skills lists the skills an agent may load for a request and
 // provides the load_skill and refresh_skills tools that load them.

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {clearUserCookie} from './cookie';
+﻿import {clearUserCookie} from './cookie';
 
 describe('clearUserCookie', () => {
     const names = ['MMUSERID', 'MMCSRF', 'MMLOGINMETHOD'];

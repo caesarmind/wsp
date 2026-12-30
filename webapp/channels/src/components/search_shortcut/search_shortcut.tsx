@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React from 'react';
 
 import {ShortcutKey, ShortcutKeyVariant} from '@workspace/shared/components/shortcut_key';

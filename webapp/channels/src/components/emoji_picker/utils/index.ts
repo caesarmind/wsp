@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import isEmpty from 'lodash/isEmpty';
+﻿import isEmpty from 'lodash/isEmpty';
 
 import type {Emoji, EmojiCategory, SystemEmoji} from '@workspace/types/emojis';
 

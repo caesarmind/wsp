@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const adminConsoleNavigation = [
+﻿export const adminConsoleNavigation = [
     {
         type: ['team', 'e20'],
         header: 'Edition and License',

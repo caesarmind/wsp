@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import WebSocketClient from './websocket';
+﻿import WebSocketClient from './websocket';
 
 // Define some browser globals that aren't defined in node
 if (typeof WebSocket === 'undefined') {

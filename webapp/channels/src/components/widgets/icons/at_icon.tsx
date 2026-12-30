@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 export default function AtIcon(props: React.HTMLAttributes<HTMLSpanElement>) {
     return (

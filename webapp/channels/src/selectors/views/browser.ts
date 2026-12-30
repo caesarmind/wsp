@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {WindowSizes} from 'utils/constants';
+﻿import {WindowSizes} from 'utils/constants';
 
 import type {GlobalState} from 'types/store';
 

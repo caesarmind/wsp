@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Buffer} from 'buffer';
+﻿import {Buffer} from 'buffer';
 
 import {LicenseLinks} from './constants';
 

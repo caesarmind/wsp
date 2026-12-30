@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {removePost} from 'workspace-redux/actions/posts';
+﻿import {removePost} from 'workspace-redux/actions/posts';
 import type {ExtendedPost} from 'workspace-redux/actions/posts';
 import {getCurrentChannel} from 'workspace-redux/selectors/entities/channels';
 import {getCurrentTeam} from 'workspace-redux/selectors/entities/teams';

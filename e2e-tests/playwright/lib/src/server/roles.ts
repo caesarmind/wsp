@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 
 import {defaultRolesPermissions} from './default_roles_permissions';
 import {getAdminClientHealing} from './admin_lockout';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createIntl} from 'react-intl';
+﻿import {createIntl} from 'react-intl';
 
 import AdminDefinition from 'components/admin_console/admin_definition';
 

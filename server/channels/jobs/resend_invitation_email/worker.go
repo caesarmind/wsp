@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package resend_invitation_email drains resend_invitation_email jobs created by older servers.
+﻿// Package resend_invitation_email drains resend_invitation_email jobs created by older servers.
 // New invites schedule their reminder on the invite token instead; see App.SendDueInviteReminders.
 //
 // Remove this package, its worker registration in app/server.go and JobTypeResendInvitationEmail

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChainableT} from '../types';
+﻿import type {ChainableT} from '../types';
 
 const dbClient = Cypress.expose('dbClient');
 const dbConnection = Cypress.expose('dbConnection');

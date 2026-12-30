@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package bridgeclient provides a client library for Workspace plugins and the server
 // to interact with the AI plugin's LLM Bridge API to make requests to LLM providers.

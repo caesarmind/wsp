@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@workspace/types/channel_bookmarks';
+﻿import type {ChannelBookmark, ChannelBookmarkCreate, ChannelBookmarkPatch} from '@workspace/types/channel_bookmarks';
 
 import {ChannelBookmarkTypes} from 'workspace-redux/action_types';
 import {Client4} from 'workspace-redux/client';

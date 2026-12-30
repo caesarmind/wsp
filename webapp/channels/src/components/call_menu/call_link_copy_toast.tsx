@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {autoUpdate, flip, FloatingPortal, offset, shift, useFloating} from '@floating-ui/react';
+﻿import {autoUpdate, flip, FloatingPortal, offset, shift, useFloating} from '@floating-ui/react';
 import React, {useEffect} from 'react';
 import {defineMessages, useIntl} from 'react-intl';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package jobs
+﻿package jobs
 
 import (
 	"math/rand/v2"

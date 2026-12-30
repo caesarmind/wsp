@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {TeamsState} from '@workspace/types/teams';
+﻿import type {TeamsState} from '@workspace/types/teams';
 
 import {TestHelper} from 'utils/test_helper';
 

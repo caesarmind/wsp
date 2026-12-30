@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessage} from 'react-intl';
+﻿import {defineMessage} from 'react-intl';
 
 import type {Channel, ChannelMembership} from '@workspace/types/channels';
 import type {TeamMemberWithError, TeamInviteWithError, MemberInviteProfile} from '@workspace/types/teams';

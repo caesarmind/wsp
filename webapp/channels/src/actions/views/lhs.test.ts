@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MockStoreEnhanced} from 'redux-mock-store';
+﻿import type {MockStoreEnhanced} from 'redux-mock-store';
 
 import {close, open, toggle} from 'actions/views/lhs';
 import configureStore from 'store';

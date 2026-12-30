@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type MarkdownMode = 'bold' | 'italic' | 'link' | 'strike' | 'code' | 'heading' | 'quote' | 'ul' | 'ol';
+﻿export type MarkdownMode = 'bold' | 'italic' | 'link' | 'strike' | 'code' | 'heading' | 'quote' | 'ul' | 'ol';
 
 export type ApplyMarkdownOptions = {
     markdownMode: MarkdownMode;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {defineMessage} from 'react-intl';
 
 import type {UserAutocomplete} from '@workspace/types/autocomplete';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {clickCategoryMenuItem} from './helpers';
+﻿import {clickCategoryMenuItem} from './helpers';
 
 import * as TIMEOUTS from '@/fixtures/timeouts';
 

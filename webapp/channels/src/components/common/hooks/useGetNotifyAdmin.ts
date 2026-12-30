@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useState} from 'react';
+﻿import {useCallback, useState} from 'react';
 import {defineMessages} from 'react-intl';
 
 import type {NotifyAdminRequest} from '@workspace/types/cloud';

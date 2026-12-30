@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {execFile} from 'node:child_process';
+﻿import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 
 import {GenericContainer, Wait} from 'testcontainers';

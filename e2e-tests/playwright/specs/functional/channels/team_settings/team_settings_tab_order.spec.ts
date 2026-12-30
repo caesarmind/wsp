@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective E2E tests for Team Settings Modal - four-tab layout and Channel Membership label
  * @reference WS-69100
  */

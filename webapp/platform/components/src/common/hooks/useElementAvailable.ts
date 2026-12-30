@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect, useRef, useState, useMemo} from 'react';
+﻿import {useEffect, useRef, useState, useMemo} from 'react';
 
 export function useElementAvailable(
     elementIds: string[],

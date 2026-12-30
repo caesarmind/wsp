@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type Search = {
+﻿export type Search = {
     terms: string;
     isOrSearch: boolean;
 };

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import DraftsEmptyIllustration from '@workspace/compass-ui/illustrations/drafts-empty';
 import FileSearchEmptyIllustration from '@workspace/compass-ui/illustrations/file-search-empty';

@@ -19,7 +19,7 @@ Here are a few links to Workspace content that you might find helpful depending 
 10. [Webapp project](/developers/contribute/more-info/webapp)
 11. [Mobile apps](/developers/contribute/more-info/mobile)
 12. [Desktop app](/developers/contribute/more-info/desktop)
-13. [Focalboard](/developers/contribute/more-info/focalboard)
+13. [Boards](/developers/contribute/more-info/Boards)
 14. [Playbooks](https://github.com/workspace/workspace-plugin-playbooks)
 
 ## External resources

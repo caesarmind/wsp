@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective Add Members to Team modal (System Console) blocks non-qualifying candidates in strict mode
  * @reference WS-69100
  */

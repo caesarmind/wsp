@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useSelector} from 'react-redux';
+﻿import {useSelector} from 'react-redux';
 
 import type {FeatureFlags} from '@workspace/types/config';
 import type {GlobalState} from '@workspace/types/store';

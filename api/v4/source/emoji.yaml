@@ -1,4 +1,4 @@
-  /api/v4/emoji:
+﻿/api/v4/emoji:
     post:
       tags:
         - emoji

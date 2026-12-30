@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {lazy} from 'react';
+﻿import {lazy} from 'react';
 import type React from 'react';
 
 import {LogLevel} from '@workspace/types/client4';

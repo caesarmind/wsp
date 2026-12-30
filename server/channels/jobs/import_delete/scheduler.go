@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package import_delete
+﻿package import_delete
 
 import (
 	"time"

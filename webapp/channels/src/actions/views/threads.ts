@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {batchActions} from 'redux-batched-actions';
+﻿import {batchActions} from 'redux-batched-actions';
 
 import {updateThreadRead} from 'workspace-redux/actions/threads';
 import {getCurrentTeamId} from 'workspace-redux/selectors/entities/teams';

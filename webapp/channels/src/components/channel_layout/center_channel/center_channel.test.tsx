@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {render, screen} from '@testing-library/react';
+﻿import {render, screen} from '@testing-library/react';
 import {createMemoryHistory} from 'history';
 import nock from 'nock';
 import React from 'react';

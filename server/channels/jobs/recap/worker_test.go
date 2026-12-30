@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package recap
+﻿package recap
 
 import (
 	"testing"

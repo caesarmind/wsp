@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Global Attributes listing source filter.
  * Options: All, Managed here, AD/LDAP, SAML, OpenID Connect, Plugin. Managed here means no plugin, no sync
  * mapping and no owners; rows with only service/role/user owners ("Managed by X") match All only.

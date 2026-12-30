@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package docextractor
+﻿package docextractor
 
 import (
 	"archive/zip"

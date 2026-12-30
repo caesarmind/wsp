@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {LicenseSkus} from 'utils/constants';
+﻿import {LicenseSkus} from 'utils/constants';
 
 export const getSkuDisplayName = (skuShortName: string, isGovSku: boolean): string => {
     let skuName = '';

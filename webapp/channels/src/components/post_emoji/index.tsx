@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect} from 'react-redux';
+﻿import {connect} from 'react-redux';
 
 import {getEmojiImageUrl} from 'workspace-redux/utils/emoji_utils';
 

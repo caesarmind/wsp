@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {DraggableProvidedDragHandleProps} from '@hello-pangea/dnd';
+﻿import type {DraggableProvidedDragHandleProps} from '@hello-pangea/dnd';
 import classNames from 'classnames';
 import React from 'react';
 

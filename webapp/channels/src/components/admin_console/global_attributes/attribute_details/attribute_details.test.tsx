@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {fireEvent} from '@testing-library/react';
+﻿import {fireEvent} from '@testing-library/react';
 import {createMemoryHistory} from 'history';
 import React from 'react';
 import {Route} from 'react-router-dom';

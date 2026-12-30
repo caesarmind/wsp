@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {gfm} from '@guyplusplus/turndown-plugin-gfm';
+﻿import {gfm} from '@guyplusplus/turndown-plugin-gfm';
 import TurndownService from 'turndown';
 
 import {MARKDOWN_SOURCE_ATTRIBUTE} from 'utils/constants';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useContext} from 'react';
+﻿import React, {useContext} from 'react';
 
 import {MmBlocksChildLayoutContext} from './context';
 

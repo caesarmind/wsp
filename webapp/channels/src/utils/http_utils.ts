@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useMemo} from 'react';
+﻿import {useMemo} from 'react';
 import {useLocation} from 'react-router-dom';
 
 export function useQuery() {

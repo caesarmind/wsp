@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {EmojiTypes, PostTypes} from 'workspace-redux/action_types';
+﻿import {EmojiTypes, PostTypes} from 'workspace-redux/action_types';
 import {customEmoji as customEmojiReducer} from 'workspace-redux/reducers/entities/emojis';
 import deepFreeze from 'workspace-redux/utils/deep_freeze';
 

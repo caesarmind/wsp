@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package resend_invitation_email
+﻿package resend_invitation_email
 
 import (
 	"encoding/json"

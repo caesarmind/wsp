@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import type {MouseEvent, ReactNode, RefObject} from 'react';
 import {defineMessage, defineMessages, FormattedMessage} from 'react-intl';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserProfile} from '@workspace/types/users';
+﻿import type {UserProfile} from '@workspace/types/users';
 
 import type {SystemConsolePage} from '@workspace/playwright-lib';
 import {expect, test} from '@workspace/playwright-lib';

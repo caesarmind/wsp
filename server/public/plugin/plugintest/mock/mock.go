@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// This package provides aliases for the contents of "github.com/stretchr/testify/mock". Because
+﻿// This package provides aliases for the contents of "github.com/stretchr/testify/mock". Because
 // external packages can't import our vendored dependencies, this is necessary for them to be able
 // to fully utilize the plugintest package.
 package mock

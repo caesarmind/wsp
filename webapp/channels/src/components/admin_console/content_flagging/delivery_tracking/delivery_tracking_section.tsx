@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback} from 'react';
+﻿import React, {useCallback} from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 
 import {Radio} from '@workspace/compass-ui/components/radio';

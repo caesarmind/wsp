@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"fmt"
@@ -14,7 +12,7 @@ import (
 
 // Version defaults to model.CurrentVersion. buildDate, gitCommit,
 // gitTreeState, and commitDate are set via -X ldflags at build time.
-// See MMCTL_LDFLAGS in the Makefile.
+// See WSCTL_LDFLAGS in the Makefile.
 var (
 	Version      = model.CurrentVersion
 	buildDate    = "dev"

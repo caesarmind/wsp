@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Page, Route} from '@playwright/test';
+﻿import type {Page, Route} from '@playwright/test';
 
 interface MockTranslateRequest {
     q?: string;

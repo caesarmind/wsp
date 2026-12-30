@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import nock from 'nock';
+﻿import nock from 'nock';
 import {BATCH} from 'redux-batched-actions';
 
 import type {DeepPartial} from '@workspace/types/utilities';

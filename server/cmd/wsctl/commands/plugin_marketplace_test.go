@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -21,7 +19,7 @@ func createMarketplacePlugin(name string) *model.MarketplacePlugin {
 	}
 }
 
-func (s *MmctlUnitTestSuite) TestPluginMarketplaceInstallCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginMarketplaceInstallCmd() {
 	s.Run("Install a valid plugin", func() {
 		printer.Clean()
 
@@ -63,7 +61,7 @@ func (s *MmctlUnitTestSuite) TestPluginMarketplaceInstallCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPluginMarketplaceListCmd() {
+func (s *WSCTLUnitTestSuite) TestPluginMarketplaceListCmd() {
 	s.Run("List honoring pagination flags", func() {
 		printer.Clean()
 

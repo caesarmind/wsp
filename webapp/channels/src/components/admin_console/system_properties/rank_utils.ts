@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyFieldOption} from '@workspace/types/properties';
+﻿import type {PropertyFieldOption} from '@workspace/types/properties';
 
 // Helpers for working with ranked property-field options. A ranked field stores
 // the usual select options plus a unique integer `rank` per option.

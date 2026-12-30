@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback} from 'react';
+﻿import {useCallback} from 'react';
 import {useSelector} from 'react-redux';
 
 import type {PropertyField} from '@workspace/types/properties';

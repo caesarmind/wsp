@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {reArg} from './func';
+﻿import {reArg} from './func';
 
 describe('utils/func', () => {
     const a = 1;

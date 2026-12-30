@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {synchronizeChartLabels, formatUsersWithPostsPerDayData} from './format';
+﻿import {synchronizeChartLabels, formatUsersWithPostsPerDayData} from './format';
 
 describe('components/analytics/format.tsx', () => {
     test('should create union of all date ranges', () => {

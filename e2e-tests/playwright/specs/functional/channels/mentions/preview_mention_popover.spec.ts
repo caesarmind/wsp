@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, setWysiwygUserPreference, test} from '@workspace/playwright-lib';
+﻿import {expect, setWysiwygUserPreference, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Clicking a user at-mention in the composer preview opens the profile popover

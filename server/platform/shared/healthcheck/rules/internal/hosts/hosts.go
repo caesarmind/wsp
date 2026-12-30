@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package hosts classifies host names read from config.
+﻿// Package hosts classifies host names read from config.
 package hosts
 
 import (

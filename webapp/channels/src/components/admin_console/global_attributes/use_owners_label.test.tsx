@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyFieldOwner} from '@workspace/types/properties_user';
+﻿import type {PropertyFieldOwner} from '@workspace/types/properties_user';
 
 import {renderHookWithContext} from 'tests/react_testing_utils';
 

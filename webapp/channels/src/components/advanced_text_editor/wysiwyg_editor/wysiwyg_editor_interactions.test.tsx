@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act} from '@testing-library/react';
+﻿import {act} from '@testing-library/react';
 import type {JSONContent} from '@tiptap/core';
 import type {Editor} from '@tiptap/react';
 import React, {useState} from 'react';

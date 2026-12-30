@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField} from '@workspace/types/properties';
+﻿import type {PropertyField} from '@workspace/types/properties';
 
 /**
  * The `text` subtypes whose stored string is not the text to show, and which

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {UserTypes} from 'workspace-redux/action_types';
+﻿import {UserTypes} from 'workspace-redux/action_types';
 import {getCustomProfileAttributeValues} from 'workspace-redux/actions/users';
 
 import {handleCustomAttributeValuesUpdated} from 'actions/websocket_actions';

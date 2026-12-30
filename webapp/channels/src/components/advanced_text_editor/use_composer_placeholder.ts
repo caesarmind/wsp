@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useIntl} from 'react-intl';
+﻿import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';
 
 import type {GlobalState} from 'types/store';

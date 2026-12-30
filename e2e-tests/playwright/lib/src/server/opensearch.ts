@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@playwright/test';
+﻿import {test} from '@playwright/test';
 import type {AdminConfig} from '@workspace/types/config';
 
 import {OPENSEARCH_ADMIN_PASSWORD, OPENSEARCH_ALIAS, OPENSEARCH_PORT} from '../containers/constants';

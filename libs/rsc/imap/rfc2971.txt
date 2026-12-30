@@ -1,10 +1,4 @@
-
-
-
-
-
-
-Network Working Group                                        T. Showalter
+﻿Network Working Group                                        T. Showalter
 Request for Comments: 2971                                Mirapoint, Inc.
 Category: Standards Track                                    October 2000
 

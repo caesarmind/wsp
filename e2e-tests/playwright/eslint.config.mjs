@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import globals from 'globals';
+﻿import globals from 'globals';
 
 import eslintPlugin from '@workspace/eslint-plugin';
 
@@ -58,7 +56,6 @@ export default [
                     source: 'string',
                     style: 'line',
                     content:
-                        'Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.\nSee LICENSE.txt for license information.',
                     trailingNewlines: 2,
                 },
             ],

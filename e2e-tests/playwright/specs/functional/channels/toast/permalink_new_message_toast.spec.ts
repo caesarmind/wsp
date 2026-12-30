@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, testConfig} from '@workspace/playwright-lib';
+﻿import {expect, test, testConfig} from '@workspace/playwright-lib';
 
 import {scrollPostListAwayFromBottom, scrollPostListToBottom, seedPosts, setupToastChannel} from './toast_helpers';
 

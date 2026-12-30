@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Sourced from @workspace/compass-ui illustrations/oauth.svg with outgoing-webhook-style arrow
+﻿// Sourced from @workspace/compass-ui illustrations/oauth.svg with outgoing-webhook-style arrow
 
 import React from 'react';
 

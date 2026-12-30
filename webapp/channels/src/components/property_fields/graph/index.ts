@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField, PropertyFieldOption} from '@workspace/types/properties';
+﻿import type {PropertyField, PropertyFieldOption} from '@workspace/types/properties';
 
 import {GRAPH_MAX_DEPTH, GRAPH_MAX_SEARCH_ROWS} from './limits';
 import {expandOccurrences} from './occurrences';

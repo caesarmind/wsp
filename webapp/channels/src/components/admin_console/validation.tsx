@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IntlShape, MessageDescriptor} from 'react-intl';
+﻿import type {IntlShape, MessageDescriptor} from 'react-intl';
 
 export default class ValidationResult {
     result: boolean;

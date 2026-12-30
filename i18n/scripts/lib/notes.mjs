@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {NOTE_KINDS} from './validate.mjs';
+﻿import {NOTE_KINDS} from './validate.mjs';
 
 const NOTE_HEADINGS = {
     english: 'Defects in the English',

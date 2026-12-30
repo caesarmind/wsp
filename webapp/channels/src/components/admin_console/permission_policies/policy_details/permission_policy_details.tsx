@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {forwardRef, useState, useEffect, useCallback, useMemo, useRef, type JSX} from 'react';
+﻿import React, {forwardRef, useState, useEffect, useCallback, useMemo, useRef, type JSX} from 'react';
 import {FormattedMessage, defineMessages, useIntl} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';
 import {useSelector} from 'react-redux';

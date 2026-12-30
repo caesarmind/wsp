@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // This file hand-implements the OAuth refresh_token grant instead of using
 // golang.org/x/oauth2's built-in refresh (oauth2.Config.TokenSource) or the

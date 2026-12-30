@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {isMessageAttachmentArray} from '@workspace/types/message_attachments';
 import type {Post} from '@workspace/types/posts';

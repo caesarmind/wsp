@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessages} from 'react-intl';
+﻿import {defineMessages} from 'react-intl';
 
 import type {PropertyField} from '@workspace/types/properties';
 

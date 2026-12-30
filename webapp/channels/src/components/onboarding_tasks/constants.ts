@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const FINISHED = 999;
+﻿const FINISHED = 999;
 
 export const OnboardingTaskCategory = 'onboarding_task_list';
 

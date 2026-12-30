@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Sourced from @workspace/compass-ui illustrations/oauth.svg
+﻿// Sourced from @workspace/compass-ui illustrations/oauth.svg
 
 import React from 'react';
 

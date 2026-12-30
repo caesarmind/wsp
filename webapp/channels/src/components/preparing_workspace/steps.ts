@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import deepFreeze from 'workspace-redux/utils/deep_freeze';
+﻿import deepFreeze from 'workspace-redux/utils/deep_freeze';
 
 export const WizardSteps = {
     Organization: 'Organization',

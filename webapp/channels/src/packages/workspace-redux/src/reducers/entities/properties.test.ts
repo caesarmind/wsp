@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Post} from '@workspace/types/posts';
+﻿import type {Post} from '@workspace/types/posts';
 import type {PropertyField, PropertyValue} from '@workspace/types/properties';
 
 import {GeneralTypes, PostTypes, PropertyTypes, UserTypes} from 'workspace-redux/action_types';

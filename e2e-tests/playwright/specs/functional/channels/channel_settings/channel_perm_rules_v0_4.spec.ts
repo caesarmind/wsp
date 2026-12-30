@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective E2E coverage for the v0.4 Permissions Policy tab in Channel Settings:
  *   - Tab visibility is gated by ABAC + license + the PermissionPolicies
  *     umbrella + the ChannelPermissionPolicies sub-flag.

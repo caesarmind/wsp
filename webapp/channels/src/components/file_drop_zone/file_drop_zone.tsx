@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useId, useMemo, useState} from 'react';
+﻿import React, {useId, useMemo, useState} from 'react';
 import type {ReactNode} from 'react';
 import styled from 'styled-components';
 

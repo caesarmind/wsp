@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package s3_path_migration
+﻿package s3_path_migration
 
 import (
 	"errors"

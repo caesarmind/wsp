@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const MILLISECONDS_PER_SECOND = 1000;
+﻿const MILLISECONDS_PER_SECOND = 1000;
 const SECONDS_PER_MINUTE = 60;
 
 const SECOND = MILLISECONDS_PER_SECOND;

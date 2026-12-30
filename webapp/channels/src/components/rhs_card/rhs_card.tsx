@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import deepEqual from 'fast-deep-equal';
+﻿import deepEqual from 'fast-deep-equal';
 import React from 'react';
 import type {ReactNode} from 'react';
 import {FormattedMessage} from 'react-intl';

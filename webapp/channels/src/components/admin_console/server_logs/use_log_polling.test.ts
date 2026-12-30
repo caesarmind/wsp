@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, renderHook} from 'tests/react_testing_utils';
+﻿import {act, renderHook} from 'tests/react_testing_utils';
 
 import useLogPolling from './use_log_polling';
 

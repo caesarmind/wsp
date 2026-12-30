@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {GiphyFetch} from '@giphy/js-fetch-api';
+﻿import {GiphyFetch} from '@giphy/js-fetch-api';
 
 import {createSelector} from 'workspace-redux/selectors/create_selector';
 import {getConfig} from 'workspace-redux/selectors/entities/general';

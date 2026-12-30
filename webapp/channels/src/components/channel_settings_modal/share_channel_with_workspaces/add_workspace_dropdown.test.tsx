@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentProps} from 'react';
+﻿import type {ComponentProps} from 'react';
 import React from 'react';
 
 import type {RemoteCluster} from '@workspace/types/remote_clusters';

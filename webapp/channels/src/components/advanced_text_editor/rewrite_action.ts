@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export enum RewriteAction {
+﻿export enum RewriteAction {
     SHORTEN = 'shorten',
     ELABORATE = 'elaborate',
     IMPROVE_WRITING = 'improve_writing',

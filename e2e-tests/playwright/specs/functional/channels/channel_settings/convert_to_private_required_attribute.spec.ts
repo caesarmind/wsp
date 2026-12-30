@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField} from '@workspace/types/properties';
+﻿import type {PropertyField} from '@workspace/types/properties';
 
 import {components, expect, getAdminClient, test} from '@workspace/playwright-lib';
 

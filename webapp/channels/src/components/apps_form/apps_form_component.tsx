@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import moment from 'moment-timezone';
+﻿import moment from 'moment-timezone';
 import React from 'react';
 import {Modal, Fade} from 'react-bootstrap';
 import {defineMessage, FormattedMessage} from 'react-intl';

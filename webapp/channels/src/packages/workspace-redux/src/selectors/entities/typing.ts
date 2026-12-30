@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {GlobalState} from '@workspace/types/store';
+﻿import type {GlobalState} from '@workspace/types/store';
 import type {Typing} from '@workspace/types/typing';
 import type {UserProfile} from '@workspace/types/users';
 import type {IDMappedObjects} from '@workspace/types/utilities';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {createRef} from 'react';
+﻿import React, {createRef} from 'react';
 import type {JSX, RefObject} from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 import type {SelectInstance} from 'react-select';

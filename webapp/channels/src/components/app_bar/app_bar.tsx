@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import partition from 'lodash/partition';
+﻿import partition from 'lodash/partition';
 import React from 'react';
 import {useSelector} from 'react-redux';
 
@@ -41,7 +39,7 @@ export default function AppBar() {
         return null;
     }
 
-    const coreProductsPluginIds = [suitePluginIds.focalboard, suitePluginIds.playbooks];
+    const coreProductsPluginIds = [suitePluginIds.Boards, suitePluginIds.playbooks];
     const agentsPluginId = suitePluginIds.agents;
 
     // Partition app bar components: Playbooks/Boards vs other plugins

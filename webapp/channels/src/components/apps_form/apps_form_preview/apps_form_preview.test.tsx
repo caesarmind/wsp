@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs';
+﻿import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs';
 import React from 'react';
 
 import {Client4} from 'workspace-redux/client';

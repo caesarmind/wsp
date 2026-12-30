@@ -79,7 +79,7 @@ const BADGES: Record<string, PlanData | AcademyData> = {
   'academy-msteams':          {kind: 'academy', title: 'Learn about integrating with Microsoft Teams',                  href: 'https://academy.workspace.com/p/new-workspace-for-microsoft-teams-integration'},
   'academy-notifications':    {kind: 'academy', title: 'Learn about notifications',                                     href: 'https://workspace.com/pl/workspace-academy-notifications-training'},
   'academy-platform-overview':{kind: 'academy', title: 'Learn about Workspace',                                        href: 'https://workspace.com/pl/workspace-academy-intro-training'},
-  'academy-playbooks':        {kind: 'academy', title: 'Learn about Workspace Playbooks',                              href: 'https://academy.workspace.com/p/workspace-playbooks-onboarding-training'},
+  'academy-playbooks':        {kind: 'academy', title: 'Learn about Workspace Workflows',                              href: 'https://academy.workspace.com/p/workspace-playbooks-onboarding-training'},
   'academy-search':           {kind: 'academy', title: 'Learn about search',                                            href: 'https://workspace.com/pl/workspace-academy-search-training'},
   'academy-tarball-deployment':{kind: 'academy', title: 'Learn about deploying Workspace using a tarball',             href: 'https://workspace.com/pl/workspace-academy-deploy-tarball-training'},
   'academy-tarball-upgrade':  {kind: 'academy', title: 'Learn about upgrading Workspace using a tarball',              href: 'https://workspace.com/pl/workspace-academy-upgrade-tarball-training'},

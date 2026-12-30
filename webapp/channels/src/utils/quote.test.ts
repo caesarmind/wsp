@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {appendQuoteToMessage, formatQuote} from './quote';
+﻿import {appendQuoteToMessage, formatQuote} from './quote';
 
 describe('formatQuote', () => {
     test('should prefix a single line', () => {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {within} from '@testing-library/react';
+﻿import {within} from '@testing-library/react';
 import React from 'react';
 
 import type {UserPropertyField} from '@workspace/types/properties_user';

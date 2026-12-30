@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as TIMEOUTS from '@/fixtures/timeouts';
+﻿import * as TIMEOUTS from '@/fixtures/timeouts';
 
 export function createArchivedChannel(channelOptions: Record<string, unknown>, messages: string[], memberUsernames?: string[]) {
     return cy.uiCreateChannel(channelOptions).then((newChannel) => {

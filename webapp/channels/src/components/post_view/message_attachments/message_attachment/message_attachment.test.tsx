@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {PostAction} from '@workspace/types/integration_actions';
 import type {MessageAttachment as MessageAttachmentType} from '@workspace/types/message_attachments';

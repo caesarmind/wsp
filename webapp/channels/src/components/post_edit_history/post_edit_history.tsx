@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useEffect, useRef, useState, type JSX} from 'react';
+﻿import React, {memo, useEffect, useRef, useState, type JSX} from 'react';
 import {useIntl} from 'react-intl';
 import {useDispatch} from 'react-redux';
 

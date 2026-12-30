@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import MenuList from '@mui/material/MenuList';
+﻿import MenuList from '@mui/material/MenuList';
 import React from 'react';
 import styled from 'styled-components';
 

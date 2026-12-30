@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 type SwitchRequest struct {
 	CurrentService string `json:"current_service"`

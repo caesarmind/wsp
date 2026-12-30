@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {DropResult} from '@hello-pangea/dnd';
+﻿import type {DropResult} from '@hello-pangea/dnd';
 import {DragDropContext, Draggable, Droppable} from '@hello-pangea/dnd';
 import type {KeyboardEvent} from 'react';
 import React, {useCallback, useEffect, useRef, useState} from 'react';

@@ -1,5 +1,4 @@
 ﻿#!/usr/bin/env node
-// See LICENSE.txt for license information.
 
 // Resolves the rolling-upgrade matrix for CI: last 3 minor releases + any active Extended
 // Support release. Prints JSON objects with docker tags and ESR metadata, e.g.

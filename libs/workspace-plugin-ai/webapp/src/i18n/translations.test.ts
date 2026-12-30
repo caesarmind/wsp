@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 import {isPluralElement, isSelectElement, isTagElement, parse, MessageFormatElement} from '@formatjs/icu-messageformat-parser';
 import {createIntl} from 'react-intl';

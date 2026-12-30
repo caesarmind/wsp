@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import PostPreHeader from 'components/post_view/post_pre_header/post_pre_header';
 

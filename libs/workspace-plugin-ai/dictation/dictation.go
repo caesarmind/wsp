@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package dictation brokers live dictation calls. The browser's audio goes
 // straight to the provider over WebRTC; the server creates each call with

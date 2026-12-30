@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import VersionBar from 'components/announcement_bar/version_bar/version_bar';
 

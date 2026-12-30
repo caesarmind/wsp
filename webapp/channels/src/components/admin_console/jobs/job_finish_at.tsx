@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 import {FormattedTime, FormattedDate} from 'react-intl';
 
 import type {JobStatus} from '@workspace/types/jobs';

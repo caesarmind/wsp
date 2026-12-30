@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ActivityEntry, Post} from '@workspace/types/posts';
+﻿import type {ActivityEntry, Post} from '@workspace/types/posts';
 import type {GlobalState} from '@workspace/types/store';
 
 import deepFreeze from 'workspace-redux/utils/deep_freeze';

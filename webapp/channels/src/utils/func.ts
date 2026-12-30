@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import intersection from 'lodash/intersection';
+﻿import intersection from 'lodash/intersection';
 import isPlainObject from 'lodash/isPlainObject';
 import zipObject from 'lodash/zipObject';
 

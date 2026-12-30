@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// List every English string a run will translate, for the glossary pass that
+﻿// List every English string a run will translate, for the glossary pass that
 // comes before planning.
 //
 //   node i18n/scripts/find_new_strings.mjs <workdir>

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 import type {PostSearchResults} from '@workspace/types/posts';
 
 import {expect, getRandomId} from '@workspace/playwright-lib';

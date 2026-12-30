@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Integration Action Flow
+﻿// Integration Action Flow
 //
 // 1. An integration creates an interactive message button or menu.
 // 2. A user clicks on a button or selects an option from the menu.

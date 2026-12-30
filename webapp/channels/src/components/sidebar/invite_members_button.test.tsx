@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import * as teams from 'workspace-redux/selectors/entities/teams';
 

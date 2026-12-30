@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +12,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlUnitTestSuite) TestRolesListPlain() {
+func (s *WSCTLUnitTestSuite) TestRolesListPlain() {
 	s.Run("Prints all role names", func() {
 		printer.Clean()
 
@@ -37,7 +35,7 @@ func (s *MmctlUnitTestSuite) TestRolesListPlain() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestRolesListJSON() {
+func (s *WSCTLUnitTestSuite) TestRolesListJSON() {
 	s.Run("prints JSON list of all role objects", func() {
 		printer.Clean()
 
@@ -66,7 +64,7 @@ func (s *MmctlUnitTestSuite) TestRolesListJSON() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestRolesListPermissionError() {
+func (s *WSCTLUnitTestSuite) TestRolesListPermissionError() {
 	s.Run("Test permission denied message for getting roles", func() {
 		printer.Clean()
 

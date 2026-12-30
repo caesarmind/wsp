@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const axios = require('axios');
+﻿const axios = require('axios');
 
 module.exports = async ({sender, postId, reaction, baseUrl}) => {
     const loginResponse = await axios({

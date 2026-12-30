@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Agent chat bubbles in the Agents product view: short replies hug their
 // content, wide ones span the row, and a streamed reply grows without

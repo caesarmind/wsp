@@ -26,7 +26,7 @@ export const POSTGRES_IMAGE = "pgvector/pgvector:pg15";
 const NETWORK_DEADLINE_MS = 60000;
 const CONTAINER_DEADLINE_MS = 5 * 60000; // covers an image pull on top of the wait strategy
 const WAIT_STRATEGY_TIMEOUT_MS = 120000;
-const MMCTL_DEADLINE_MS = 60000;
+const WSCTL_DEADLINE_MS = 60000;
 const ADMIN_API_DEADLINE_MS = 60000;
 
 export function workspaceImage(): string {
@@ -136,7 +136,7 @@ export default class WorkspaceContainer {
     wsctl = async (...args: string[]): Promise<string> => {
         const {output, exitCode} = await withDeadline(
             `wsctl ${args.slice(0, 2).join(" ")}`,
-            MMCTL_DEADLINE_MS,
+            WSCTL_DEADLINE_MS,
             () => this.container.exec(["wsctl", "--local", ...args]),
         )
         if (exitCode !== 0) {
@@ -201,7 +201,7 @@ export default class WorkspaceContainer {
     }
 
     installPlugin = async (pluginPath: string, pluginID: string, pluginConfig?: PluginConfigInput) => {
-        await withDeadline("Copying the plugin bundle into Workspace", MMCTL_DEADLINE_MS, () =>
+        await withDeadline("Copying the plugin bundle into Workspace", WSCTL_DEADLINE_MS, () =>
             this.container.copyFilesToContainer([{source: pluginPath, target: `/tmp/plugin.tar.gz`}]))
 
         await this.wsctl("plugin", "add", "/tmp/plugin.tar.gz")
@@ -307,7 +307,7 @@ export default class WorkspaceContainer {
 
         // Enable pgvector extension in the database
         try {
-            await withDeadline("Enabling the pgvector extension", MMCTL_DEADLINE_MS, async () => {
+            await withDeadline("Enabling the pgvector extension", WSCTL_DEADLINE_MS, async () => {
                 const dbClient = await this.db()
                 await dbClient.query('CREATE EXTENSION IF NOT EXISTS vector;')
                 await dbClient.end()

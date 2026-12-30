@@ -1,4 +1,4 @@
-﻿  /api/v4/hooks/incoming:
+﻿/api/v4/hooks/incoming:
     post:
       tags:
         - webhooks

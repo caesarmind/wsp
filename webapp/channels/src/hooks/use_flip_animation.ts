@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useLayoutEffect, useRef} from 'react';
+﻿import {useLayoutEffect, useRef} from 'react';
 
 export type FLIPOptions = {
     items: string[];

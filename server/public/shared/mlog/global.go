@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package mlog
+﻿package mlog
 
 import (
 	"sync"

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective Team admin can manage team membership ABAC via the in-channel Team Settings modal
  * @reference WS-69100
  */

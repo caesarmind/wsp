@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Command plugin is an empty plugin that the testhelper package's own integration
+﻿// Command plugin is an empty plugin that the testhelper package's own integration
 // tests deploy.
 package main
 

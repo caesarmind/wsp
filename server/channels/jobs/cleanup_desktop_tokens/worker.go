@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package cleanup_desktop_tokens
+﻿package cleanup_desktop_tokens
 
 import (
 	"time"

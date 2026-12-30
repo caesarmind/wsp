@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type BillingDetails = {
+﻿export type BillingDetails = {
     address: string;
     address2: string;
     city: string;

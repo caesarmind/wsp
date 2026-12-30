@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package users
+﻿package users
 
 const (
 	TokenTypePasswordRecovery = "password_recovery"

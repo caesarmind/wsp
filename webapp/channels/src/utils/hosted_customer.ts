@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Product} from '@workspace/types/cloud';
+﻿import type {Product} from '@workspace/types/cloud';
 import type {UserProfile} from '@workspace/types/users';
 
 // find a self-hosted product based on its SKU

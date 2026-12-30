@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +12,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlUnitTestSuite) TestLdapSyncCmd() {
+func (s *WSCTLUnitTestSuite) TestLdapSyncCmd() {
 	s.Run("Sync without errors", func() {
 		printer.Clean()
 		outputMessage := map[string]any{"status": "ok"}
@@ -67,7 +65,7 @@ func (s *MmctlUnitTestSuite) TestLdapSyncCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestLdapMigrateID() {
+func (s *WSCTLUnitTestSuite) TestLdapMigrateID() {
 	s.Run("Run successfully without errors", func() {
 		printer.Clean()
 
@@ -99,7 +97,7 @@ func (s *MmctlUnitTestSuite) TestLdapMigrateID() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestLdapJobListCmdF() {
+func (s *WSCTLUnitTestSuite) TestLdapJobListCmdF() {
 	s.Run("no LDAP jobs", func() {
 		printer.Clean()
 		var mockJobs []*model.Job
@@ -159,7 +157,7 @@ func (s *MmctlUnitTestSuite) TestLdapJobListCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestLdapJobShowCmdF() {
+func (s *WSCTLUnitTestSuite) TestLdapJobShowCmdF() {
 	s.Run("not found", func() {
 		printer.Clean()
 

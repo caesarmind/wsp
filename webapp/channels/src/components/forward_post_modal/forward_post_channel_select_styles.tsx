@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {StylesConfig} from 'react-select';
+﻿import type {StylesConfig} from 'react-select';
 
 import type {ChannelOption} from './forward_post_channel_select';
 

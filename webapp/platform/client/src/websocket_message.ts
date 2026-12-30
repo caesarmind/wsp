@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {WebSocketEvents} from './websocket_events';
+﻿import type {WebSocketEvents} from './websocket_events';
 import type * as Messages from './websocket_messages';
 
 export type WebSocketMessage = (

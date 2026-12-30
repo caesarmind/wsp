@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as TIMEOUTS from '@/fixtures/timeouts';
+﻿import * as TIMEOUTS from '@/fixtures/timeouts';
 
 export function downloadAttachmentAndVerifyItsProperties(fileURL, filename, httpContext) {
     // * Verify it has not empty download link

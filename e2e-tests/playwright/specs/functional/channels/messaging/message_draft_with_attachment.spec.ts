@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import path from 'node:path';
+﻿import path from 'node:path';
 
 import {assetPath, expect, test} from '@workspace/playwright-lib';
 

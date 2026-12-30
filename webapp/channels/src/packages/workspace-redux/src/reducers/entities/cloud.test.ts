@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {CloudTypes} from 'workspace-redux/action_types';
+﻿import {CloudTypes} from 'workspace-redux/action_types';
 
 import {limits} from './cloud';
 

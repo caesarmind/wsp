@@ -1,3 +1,1 @@
-﻿// See LICENSE.txt for license information.
-
-import '@testing-library/jest-dom';
+﻿import '@testing-library/jest-dom';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {FormattedMessage, defineMessage, defineMessages} from 'react-intl';
 
 import {SectionNotice} from '@workspace/compass-ui/components/section-notice';

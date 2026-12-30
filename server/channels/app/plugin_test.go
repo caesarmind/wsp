@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package app
+﻿package app
 
 import (
 	"archive/tar"
@@ -1354,7 +1352,7 @@ func TestGetPluginStateOverride(t *testing.T) {
 	addOnManifest := &model.Manifest{Id: testAddOnPluginID, RequiredAddOn: testAddOn}
 
 	t.Run("no override", func(t *testing.T) {
-		overrides, value := th.App.ch.getPluginStateOverride(manifestFor("focalboard"))
+		overrides, value := th.App.ch.getPluginStateOverride(manifestFor("Boards"))
 		require.False(t, overrides)
 		require.False(t, value)
 	})

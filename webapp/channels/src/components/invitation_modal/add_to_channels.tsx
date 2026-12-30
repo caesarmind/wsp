@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect} from 'react';
+﻿import React, {useEffect} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
 import type {Channel} from '@workspace/types/channels';

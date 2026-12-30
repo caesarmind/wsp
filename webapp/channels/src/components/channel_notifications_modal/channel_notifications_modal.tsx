@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useState} from 'react';
+﻿import React, {useCallback, useState} from 'react';
 import {FormattedMessage, defineMessage, useIntl} from 'react-intl';
 import type {OnChangeValue} from 'react-select';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChannelCategory} from '@workspace/types/channel_categories';
+﻿import type {ChannelCategory} from '@workspace/types/channel_categories';
 import {CategorySorting} from '@workspace/types/channel_categories';
 import type {Channel} from '@workspace/types/channels';
 import type {RelationOneToOne} from '@workspace/types/utilities';

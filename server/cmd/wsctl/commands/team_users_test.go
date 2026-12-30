@@ -1,5 +1,4 @@
-﻿// See LICENSE.txt for license information.
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -12,7 +11,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlUnitTestSuite) TestTeamUsersArchiveCmd() {
+func (s *WSCTLUnitTestSuite) TestTeamUsersArchiveCmd() {
 	teamArg := "example-team-id"
 	userArg := "example-user-id"
 
@@ -225,7 +224,7 @@ func (s *MmctlUnitTestSuite) TestTeamUsersArchiveCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestAddUsersCmd() {
+func (s *WSCTLUnitTestSuite) TestAddUsersCmd() {
 	mockTeam := model.Team{
 		Id:          "TeamId",
 		Name:        "team1",

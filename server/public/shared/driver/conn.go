@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package driver
+﻿package driver
 
 import (
 	"context"

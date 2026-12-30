@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 import type {Post, PostMetadata} from '@workspace/types/posts';
 
 import {logError} from 'workspace-redux/actions/errors';

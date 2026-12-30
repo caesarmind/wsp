@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test} from '@playwright/test';
+﻿import {test} from '@playwright/test';
 
 // No-op: playwright.testcontainers-up.config.ts's globalSetup (the same global_setup.ts the real
 // suite uses) already brought the stack up, or reused one already running. This test exists only

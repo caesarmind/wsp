@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {strFromU8, strToU8, unzipSync} from 'fflate';
+﻿import {strFromU8, strToU8, unzipSync} from 'fflate';
 
 import type {FileInfo} from '@workspace/types/files';
 

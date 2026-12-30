@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {demoPluginId, duration, test, expect} from '@workspace/playwright-lib';
+﻿import {demoPluginId, duration, test, expect} from '@workspace/playwright-lib';
 
 test('should crash plugin via /crash command and verify recovery', async ({pw}) => {
     // # Setup

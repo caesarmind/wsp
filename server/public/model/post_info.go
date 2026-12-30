@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 type PostInfo struct {
 	ChannelId          string      `json:"channel_id"`

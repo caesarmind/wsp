@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isSetByEnv, parseIntNonNegative, parseIntNonZero, parseIntZeroOrMin} from './utils';
+﻿import {isSetByEnv, parseIntNonNegative, parseIntNonZero, parseIntZeroOrMin} from './utils';
 
 describe('isSetByEnv', () => {
     it('properly returns true when the environment set the path', () => {

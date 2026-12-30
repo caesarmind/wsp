@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ChannelCategoryType} from '@workspace/types/channel_categories';
+﻿import type {ChannelCategoryType} from '@workspace/types/channel_categories';
 import {CategorySorting} from '@workspace/types/channel_categories';
 import type {GlobalState} from '@workspace/types/store';
 

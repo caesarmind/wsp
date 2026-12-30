@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {forwardRef, useCallback, useEffect, useRef} from 'react';
+﻿import React, {forwardRef, useCallback, useEffect, useRef} from 'react';
 
 import {CreationOutlineIcon} from '@workspace/compass-icons/components';
 

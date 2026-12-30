@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package notify_admin
+﻿package notify_admin
 
 import (
 	"github.com/workspace/workspace/server/public/model"

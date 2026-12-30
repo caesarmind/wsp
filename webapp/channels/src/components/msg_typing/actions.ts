@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {GlobalState} from '@workspace/types/store';
+﻿import type {GlobalState} from '@workspace/types/store';
 
 import {WebSocketTypes} from 'workspace-redux/action_types';
 import {getMissingProfilesByIds, getStatusesByIds} from 'workspace-redux/actions/users';

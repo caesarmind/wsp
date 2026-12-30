@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {ChannelWithTeamData} from '@workspace/types/channels';
 import type {Group, GroupChannel, GroupTeam} from '@workspace/types/groups';

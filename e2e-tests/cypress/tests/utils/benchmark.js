@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export function reportBenchmarkResults(cy, win) {
+﻿export function reportBenchmarkResults(cy, win) {
     const testName = getTestName();
     const selectors = win.getSortedTrackedSelectors();
     win.dumpTrackedSelectorsStatistics();

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package api4
+﻿package api4
 
 // gzip-6 (production default) vs go-brrr-2 (brotliCompressionLevel, brotli.go):
 //

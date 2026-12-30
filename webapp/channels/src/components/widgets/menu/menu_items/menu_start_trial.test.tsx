@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import * as reactRedux from 'react-redux';
 
 import {renderWithContext} from 'tests/react_testing_utils';

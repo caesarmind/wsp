@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import timezones from 'timezones.json';
+﻿import timezones from 'timezones.json';
 
 export function getTimezoneLabel(timezone = '') {
     for (let i = 0; i < timezones.length; i++) {

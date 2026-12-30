@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export function changeDesktopNotificationAs(category) {
+﻿export function changeDesktopNotificationAs(category) {
     // # Open settings modal
     cy.uiOpenSettingsModal().within(() => {
         // # Click "Desktop and mobile notifications"

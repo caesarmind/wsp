@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import store from 'stores/redux_store';
+﻿import store from 'stores/redux_store';
 
 import {makeInitialState} from 'packages/workspace-redux/test/test_store';
 import EmojiMap from 'utils/emoji_map';

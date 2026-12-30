@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useMemo, useCallback} from 'react';
+﻿import {useMemo, useCallback} from 'react';
 import {useSelector, shallowEqual} from 'react-redux';
 import {useParams, useHistory} from 'react-router-dom';
 

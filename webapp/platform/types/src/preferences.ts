@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type PreferenceType = {
+﻿export type PreferenceType = {
     category: string;
     name: string;
     user_id: string;

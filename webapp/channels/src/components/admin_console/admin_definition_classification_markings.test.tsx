@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {CloudState} from '@workspace/types/cloud';
+﻿import type {CloudState} from '@workspace/types/cloud';
 import type {AdminConfig, ClientLicense} from '@workspace/types/config';
 
 import {RESOURCE_KEYS} from 'workspace-redux/constants/permissions_sysconsole';

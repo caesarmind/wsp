@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import * as ReactRedux from 'react-redux';
 import {MemoryRouter, Route, useHistory} from 'react-router-dom';
 

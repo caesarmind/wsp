@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package scripts_test
+﻿package scripts_test
 
 import (
 	"bytes"

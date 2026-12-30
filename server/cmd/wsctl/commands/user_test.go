@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -21,7 +19,7 @@ import (
 	"github.com/spf13/viper"
 )
 
-func (s *MmctlUnitTestSuite) TestUserActivateCmd() {
+func (s *WSCTLUnitTestSuite) TestUserActivateCmd() {
 	s.Run("Activate user", func() {
 		printer.Clean()
 		emailArg := "example@example.com"
@@ -207,7 +205,7 @@ func (s *MmctlUnitTestSuite) TestUserActivateCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestDeactivateUserCmd() {
+func (s *WSCTLUnitTestSuite) TestDeactivateUserCmd() {
 	s.Run("Deactivate user", func() {
 		printer.Clean()
 		emailArg := "example@example.com"
@@ -386,7 +384,7 @@ func (s *MmctlUnitTestSuite) TestDeactivateUserCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestDeleteUsersCmd() {
+func (s *WSCTLUnitTestSuite) TestDeleteUsersCmd() {
 	email1 := "user1@example.com"
 	email2 := "user2@example.com"
 	userID1 := model.NewId()
@@ -562,7 +560,7 @@ func (s *MmctlUnitTestSuite) TestDeleteUsersCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestSearchUserCmd() {
+func (s *WSCTLUnitTestSuite) TestSearchUserCmd() {
 	s.Run("Search for an existing user", func() {
 		emailArg := "example@example.com"
 		mockUser := &model.User{Username: "ExampleUser", Email: emailArg}
@@ -731,7 +729,7 @@ func (s *MmctlUnitTestSuite) TestSearchUserCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestChangePasswordUserCmdF() {
+func (s *WSCTLUnitTestSuite) TestChangePasswordUserCmdF() {
 	s.Run("Change password for oneself", func() {
 		printer.Clean()
 		emailArg := "example@example.com"
@@ -942,7 +940,7 @@ func (s *MmctlUnitTestSuite) TestChangePasswordUserCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestSendPasswordResetEmailCmd() {
+func (s *WSCTLUnitTestSuite) TestSendPasswordResetEmailCmd() {
 	s.Run("Send one reset email", func() {
 		printer.Clean()
 		emailArg := "example@example.com"
@@ -1039,7 +1037,7 @@ func (s *MmctlUnitTestSuite) TestSendPasswordResetEmailCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserInviteCmd() {
+func (s *WSCTLUnitTestSuite) TestUserInviteCmd() {
 	s.Run("Invite user to an existing team by Id", func() {
 		printer.Clean()
 		argUser := "example@example.com"
@@ -1325,7 +1323,7 @@ func (s *MmctlUnitTestSuite) TestUserInviteCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserCreateCmd() {
+func (s *WSCTLUnitTestSuite) TestUserCreateCmd() {
 	mockUser := model.User{
 		Username: "username",
 		Password: "password",
@@ -1521,7 +1519,7 @@ func (s *MmctlUnitTestSuite) TestUserCreateCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestRevokePasskeySessionsCmd() {
+func (s *WSCTLUnitTestSuite) TestRevokePasskeySessionsCmd() {
 	s.Run("revokes with --confirm", func() {
 		printer.Clean()
 		cmd := newTestCmd(s.T(), RevokePasskeySessionsCmd)
@@ -1558,7 +1556,7 @@ func (s *MmctlUnitTestSuite) TestRevokePasskeySessionsCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestResetUserMfaCmd() {
+func (s *WSCTLUnitTestSuite) TestResetUserMfaCmd() {
 	s.Run("One user without problems", func() {
 		printer.Clean()
 
@@ -1700,7 +1698,7 @@ func (s *MmctlUnitTestSuite) TestResetUserMfaCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestListUserCmdF() {
+func (s *WSCTLUnitTestSuite) TestListUserCmdF() {
 	s.Run("Listing users with paging", func() {
 		printer.Clean()
 
@@ -2154,7 +2152,7 @@ func (s *MmctlUnitTestSuite) TestListUserCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserDeactivateCmd() {
+func (s *WSCTLUnitTestSuite) TestUserDeactivateCmd() {
 	s.Run("Deactivate an existing user using email", func() {
 		printer.Clean()
 		emailArg := "example@example.com"
@@ -2408,7 +2406,7 @@ func (s *MmctlUnitTestSuite) TestUserDeactivateCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestVerifyUserEmailWithoutTokenCmd() {
+func (s *WSCTLUnitTestSuite) TestVerifyUserEmailWithoutTokenCmd() {
 	s.Run("Verify user", func() {
 		printer.Clean()
 		emailArg := "example@example.com"
@@ -2494,7 +2492,7 @@ func (s *MmctlUnitTestSuite) TestVerifyUserEmailWithoutTokenCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserConvertCmd() {
+func (s *WSCTLUnitTestSuite) TestUserConvertCmd() {
 	s.Run("convert user to a bot", func() {
 		printer.Clean()
 		emailArg := "example@example.com"
@@ -2635,7 +2633,7 @@ func (s *MmctlUnitTestSuite) TestUserConvertCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestMigrateAuthCmd() {
+func (s *WSCTLUnitTestSuite) TestMigrateAuthCmd() {
 	s.Run("Successfully convert auth to LDAP", func() {
 		printer.Clean()
 
@@ -2808,7 +2806,7 @@ func (s *MmctlUnitTestSuite) TestMigrateAuthCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPromoteGuestToUserCmd() {
+func (s *WSCTLUnitTestSuite) TestPromoteGuestToUserCmd() {
 	s.Run("promote a guest to a user", func() {
 		printer.Clean()
 		emailArg := "example@example.com"
@@ -2858,7 +2856,7 @@ func (s *MmctlUnitTestSuite) TestPromoteGuestToUserCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestDemoteUserToGuestCmd() {
+func (s *WSCTLUnitTestSuite) TestDemoteUserToGuestCmd() {
 	s.Run("demote a user to a guest", func() {
 		printer.Clean()
 		emailArg := "example@example.com"
@@ -2908,7 +2906,7 @@ func (s *MmctlUnitTestSuite) TestDemoteUserToGuestCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserEditUsernameCmd() {
+func (s *WSCTLUnitTestSuite) TestUserEditUsernameCmd() {
 	s.Run("User not found", func() {
 		printer.Clean()
 
@@ -3008,7 +3006,7 @@ func (s *MmctlUnitTestSuite) TestUserEditUsernameCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserEditEmailCmd() {
+func (s *WSCTLUnitTestSuite) TestUserEditEmailCmd() {
 	s.Run("User not found", func() {
 		printer.Clean()
 
@@ -3108,7 +3106,7 @@ func (s *MmctlUnitTestSuite) TestUserEditEmailCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserEditAuthdataCmd() {
+func (s *WSCTLUnitTestSuite) TestUserEditAuthdataCmd() {
 	s.Run("User not found", func() {
 		printer.Clean()
 
@@ -3242,7 +3240,7 @@ func newUserStatusSetCmd() *cobra.Command {
 	return cmd
 }
 
-func (s *MmctlUnitTestSuite) TestUserStatusCmdWiring() {
+func (s *WSCTLUnitTestSuite) TestUserStatusCmdWiring() {
 	s.Run("status command is registered under user with a set subcommand", func() {
 		s.Require().True(UserCmd.HasSubCommands())
 		s.Require().Contains(UserCmd.Commands(), UserStatusCmd)
@@ -3263,7 +3261,7 @@ func (s *MmctlUnitTestSuite) TestUserStatusCmdWiring() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserStatusGetCmd() {
+func (s *WSCTLUnitTestSuite) TestUserStatusGetCmd() {
 	s.Run("Get status of the current user when --user is omitted", func() {
 		printer.Clean()
 
@@ -3376,7 +3374,7 @@ func (s *MmctlUnitTestSuite) TestUserStatusGetCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUserStatusSetCmd() {
+func (s *WSCTLUnitTestSuite) TestUserStatusSetCmd() {
 	s.Run("Set status of the current user when --user is omitted", func() {
 		printer.Clean()
 

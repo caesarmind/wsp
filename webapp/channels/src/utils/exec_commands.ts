@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * This is a wrapper around document.execCommand('insertText', false, text) to insert test into the focused element.
  * @param text The text to insert.
  */

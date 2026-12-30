@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ServerError} from '@workspace/types/errors';
+﻿import type {ServerError} from '@workspace/types/errors';
 import type {Team, TeamMemberWithError} from '@workspace/types/teams';
 import type {UserProfile} from '@workspace/types/users';
 

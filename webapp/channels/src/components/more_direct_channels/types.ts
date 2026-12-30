@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from '@workspace/types/channels';
+﻿import type {Channel} from '@workspace/types/channels';
 import type {UserProfile} from '@workspace/types/users';
 
 import type {Value} from 'components/multiselect/multiselect';

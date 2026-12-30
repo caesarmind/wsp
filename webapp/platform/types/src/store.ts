@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AdminState} from './admin';
+﻿import type {AdminState} from './admin';
 import type {LLMService} from './agents';
 import type {AppsState} from './apps';
 import type {Bot} from './bots';

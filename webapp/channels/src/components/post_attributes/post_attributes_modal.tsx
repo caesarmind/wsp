@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {Fragment, useCallback, useMemo, useState} from 'react';
+﻿import React, {Fragment, useCallback, useMemo, useState} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
 

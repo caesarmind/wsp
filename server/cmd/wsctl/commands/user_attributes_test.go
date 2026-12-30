@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"encoding/json"
@@ -10,7 +8,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestHasAttrsChanges() {
+func (s *WSCTLUnitTestSuite) TestHasAttrsChanges() {
 	testCases := []struct {
 		Name        string
 		FlagChanges map[string]string // map of flag name -> value to set
@@ -98,7 +96,7 @@ func (s *MmctlUnitTestSuite) TestHasAttrsChanges() {
 	}
 }
 
-func (s *MmctlUnitTestSuite) TestBuildFieldAttrs() {
+func (s *WSCTLUnitTestSuite) TestBuildFieldAttrs() {
 	testCases := []struct {
 		Name        string
 		FlagChanges map[string]any // map of flag name -> value or []string for options
@@ -469,7 +467,7 @@ func (s *MmctlUnitTestSuite) TestBuildFieldAttrs() {
 // TestResolveDisplayValue covers the human-readable rendering of a stored
 // attribute value. A rank field stores a single option ID (same wire shape as
 // select), which must be resolved back to the option name for display.
-func (s *MmctlUnitTestSuite) TestResolveDisplayValue() {
+func (s *WSCTLUnitTestSuite) TestResolveDisplayValue() {
 	secretID := model.NewId()
 	rankField := &model.PropertyField{
 		ID:   model.NewId(),

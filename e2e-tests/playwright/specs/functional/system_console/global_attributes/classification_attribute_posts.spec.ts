@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — applying the Classification attribute to Posts.
  *
  * Posts is applied by hand from the Classification attribute page, never by turning

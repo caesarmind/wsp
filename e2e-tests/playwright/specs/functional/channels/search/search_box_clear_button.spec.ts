@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('WS-64155 search box clear button should not leave type badge after closing the search box', async ({pw}) => {
     // # Set up test with a user

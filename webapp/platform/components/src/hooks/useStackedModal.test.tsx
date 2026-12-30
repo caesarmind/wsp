@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, render, screen} from '@testing-library/react';
+﻿import {act, render, screen} from '@testing-library/react';
 import React, {useState} from 'react';
 
 import {useStackedModal} from './useStackedModal';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {waitFor} from 'tests/react_testing_utils';
+﻿import {waitFor} from 'tests/react_testing_utils';
 
 describe('PerformanceObserver', () => {
     test('should be able to observe a mark', async () => {

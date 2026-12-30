@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {screen, waitFor, within} from '@testing-library/react';
+﻿import {screen, waitFor, within} from '@testing-library/react';
 import React from 'react';
 
 import {SESSION_ATTRIBUTES_GROUP_ID, SESSION_ATTRIBUTES_OBJECT_TYPE} from '@workspace/types/properties_user';

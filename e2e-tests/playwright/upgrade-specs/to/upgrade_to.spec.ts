@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, getPluginStatus, saveUpgradePhaseLogs, test} from '@workspace/playwright-lib';
+﻿import {expect, getPluginStatus, saveUpgradePhaseLogs, test} from '@workspace/playwright-lib';
 
 import {ensureAbacSuiteBaseline} from '../../specs/functional/system_console/abac/support';
 import {
@@ -129,7 +127,7 @@ test.describe.serial('upgrade-to baseline', {tag: ['@upgrade-to']}, () => {
 
     test('wsctl talks to the upgraded server', async ({pw}) => {
         // * Verify wsctl still works against the upgraded server, including unlicensed team runs
-        const wsctlResult = await pw.runMmctl(['version']);
+        const wsctlResult = await pw.runWSCTL(['version']);
         expect(wsctlResult.exitCode).toBe(0);
     });
 

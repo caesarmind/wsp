@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback} from 'react';
+﻿import React, {useCallback} from 'react';
 import {useDispatch, useSelector, useStore} from 'react-redux';
 
 import {createDirectChannel, getMyChannelMember} from 'workspace-redux/actions/channels';

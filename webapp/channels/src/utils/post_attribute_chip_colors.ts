@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type React from 'react';
+﻿import type React from 'react';
 
 import {getContrastingSimpleColor} from 'workspace-redux/utils/theme_utils';
 

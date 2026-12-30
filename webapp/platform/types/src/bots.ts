@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type Bot = {
+﻿export type Bot = {
     user_id: string;
     username: string;
     display_name?: string;

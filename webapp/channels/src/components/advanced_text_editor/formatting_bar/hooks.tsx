@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import debounce from 'lodash/debounce';
+﻿import debounce from 'lodash/debounce';
 import {useLayoutEffect, useMemo, useState} from 'react';
 
 import type {MarkdownMode} from 'utils/markdown/apply_markdown';

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 const typescriptParser = require('@typescript-eslint/parser');
 const {RuleTester} = require('eslint');

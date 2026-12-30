@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isBackstagePath} from './path';
+﻿import {isBackstagePath} from './path';
 
 describe('isBackstagePath', () => {
     test.each([

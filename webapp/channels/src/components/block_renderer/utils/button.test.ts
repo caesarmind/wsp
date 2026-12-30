@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Theme} from 'workspace-redux/selectors/entities/preferences';
+﻿import type {Theme} from 'workspace-redux/selectors/entities/preferences';
 
 import {
     isMmButtonHexColor,

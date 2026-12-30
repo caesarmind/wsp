@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import omit from 'lodash/omit';
+﻿import omit from 'lodash/omit';
 import React from 'react';
 
 import PhoneIcon from '@workspace/compass-icons/components/phone';

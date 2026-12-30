@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AxiosError} from 'axios';
+﻿import type {AxiosError} from 'axios';
 import axios from 'axios';
 
 import * as timeouts from '../fixtures/timeouts';

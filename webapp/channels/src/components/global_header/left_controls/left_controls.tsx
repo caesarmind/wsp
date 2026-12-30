@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 
 import {isDesktopApp} from '@workspace/shared/utils/user_agent';
 import type {ProductIdentifier} from '@workspace/types/products';

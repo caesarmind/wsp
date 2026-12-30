@@ -1,4 +1,4 @@
-  /api/v4/client_perf:
+﻿/api/v4/client_perf:
     post:
       tags:
         - metrics

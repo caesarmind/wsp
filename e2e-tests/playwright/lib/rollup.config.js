@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import typescript from '@rollup/plugin-typescript';
+﻿import typescript from '@rollup/plugin-typescript';
 import copy from 'rollup-plugin-copy';
 
 export default {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {logError, LogErrorBarMode} from 'workspace-redux/actions/errors';
+﻿import {logError, LogErrorBarMode} from 'workspace-redux/actions/errors';
 
 import store from 'stores/redux_store';
 

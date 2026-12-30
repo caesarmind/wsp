@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Editor as CoreEditor, Extensions, JSONContent} from '@tiptap/core';
+﻿import type {Editor as CoreEditor, Extensions, JSONContent} from '@tiptap/core';
 import {Extension} from '@tiptap/core';
 import {CodeBlockLowlight} from '@tiptap/extension-code-block-lowlight';
 import Link from '@tiptap/extension-link';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect} from '@workspace/playwright-lib';
+﻿import {expect} from '@workspace/playwright-lib';
 
 export async function setupContentFlagging(
     adminClient: any,

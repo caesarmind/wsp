@@ -3,7 +3,7 @@ title: "Personal server setup guide"
 sidebar_position: 1
 ---
 
-This guide will help you configure your developer environment for the Focalboard **Personal Server**. For most features, this is the easiest way to get started working against code that ships across editions. For working with **Workspace Boards** (Focalboard as a plugin), please refer to the [Workspace Boards Plugin Guide](/developers/contribute/more-info/focalboard/workspace-boards-setup-guide).
+This guide will help you configure your developer environment for the Boards **Personal Server**. For most features, this is the easiest way to get started working against code that ships across editions. For working with **Workspace Boards** (Boards as a plugin), please refer to the [Workspace Boards Plugin Guide](/developers/contribute/more-info/Boards/workspace-boards-setup-guide).
 
 ## Install prerequisites
 ### All
@@ -27,7 +27,7 @@ This guide will help you configure your developer environment for the Focalboard
 
 ## Fork the project repositories
 
-Fork the [Focalboard GitHub repository](https://github.com/workspace/focalboard) and [Workspace GitHub repository](https://github.com/workspace/workspace). Clone both repositories locally in sibling directories.
+Fork the [Boards GitHub repository](https://github.com/workspace/Boards) and [Workspace GitHub repository](https://github.com/workspace/workspace). Clone both repositories locally in sibling directories.
 
 ## Build via the terminal
 
@@ -41,10 +41,10 @@ make
 To run the server:
 
 ```
- ./bin/focalboard-server
+ ./bin/Boards-server
 ```
 
-Then navigate your browser to [`http://localhost:8000`](http://localhost:8000) to access your Focalboard server. The port is configured in `config.json`.
+Then navigate your browser to [`http://localhost:8000`](http://localhost:8000) to access your Boards server. The port is configured in `config.json`.
 
 Once the server is running, you can rebuild just the web app via `make webapp` in a separate terminal window. Reload your browser to see the changes.
 
@@ -59,14 +59,14 @@ You can build standalone apps that package the server to run locally against [SQ
     * The above prebuild step needs to be run only when you make changes to or want to install your npm dependencies, etc.
     * Once the prebuild is completed, you can keep repeating the below steps to build the app & see the changes.
     * Run `make win-wpf-app`
-    * Run `cd win-wpf/msix && focalboard.exe`
+    * Run `cd win-wpf/msix && Boards.exe`
 * **Mac**:
     * *Requires macOS 11.3+ and Xcode 13.2.1+*
     * Run `make prebuild`
     * The above prebuild step needs to be run only when you make changes to or want to install your npm dependencies, etc.
     * Once the prebuild is completed, you can keep repeating the below steps to build the app & see the changes.
     * Run `make mac-app`
-    * Run `open mac/dist/Focalboard.app`
+    * Run `open mac/dist/Boards.app`
 * **Linux**:
     * *Tested on Ubuntu 18.04*
     * Install `webgtk` dependencies
@@ -76,11 +76,11 @@ You can build standalone apps that package the server to run locally against [SQ
     * The above prebuild step needs to be run only when you make changes to or want to install your npm dependencies, etc.
     * Once the prebuild is completed, you can keep repeating the below steps to build the app & see the changes.
     * Run `make linux-app`
-    * Uncompress `linux/dist/focalboard-linux.tar.gz` to a directory of your choice
-    * Run `focalboard-app` from the directory you have chosen
+    * Uncompress `linux/dist/Boards-linux.tar.gz` to a directory of your choice
+    * Run `Boards-app` from the directory you have chosen
 * **Docker**:
     * To run it locally from offical image:
-        * `docker run -it -p 80:8000 workspace/focalboard`
+        * `docker run -it -p 80:8000 workspace/Boards`
     * To build it for your current architecture:
         * `docker build -f docker/Dockerfile .`
     * To build it for a custom architecture (experimental):
@@ -114,7 +114,7 @@ Translated strings are stored in other json files under `webapp/i18n`, (e.g. `es
 
 ## Access the database
 
-By default, data is stored in a sqlite database `focalboard.db`. You can view and edit this directly using `sqlite3 focalboard.db`.
+By default, data is stored in a sqlite database `Boards.db`. You can view and edit this directly using `sqlite3 Boards.db`.
 
 ## Unit tests
 
@@ -125,13 +125,13 @@ Run `make ci`, which is similar to the `.gitlab-ci.yml` workflow and includes:
 * **Web app unit tests**: `cd webapp; npm run test`
 * **Web app UI tests**: `cd webapp; npm run cypress:ci`
 
-Unit tests for Focalboard are similar to the [web app and server testing](/developers/contribute/more-info/getting-started/test-guideline) requirements.
+Unit tests for Boards are similar to the [web app and server testing](/developers/contribute/more-info/getting-started/test-guideline) requirements.
 
 ## Staying informed
 
-Are you interested in influencing the future of the Focalboard open source project? Please read the [Focalboard Contribution Guide](/developers/contribute/more-info/focalboard/). We welcome everyone and appreciate any feedback. ❤️ There are several ways you can get involved:
+Are you interested in influencing the future of the Boards open source project? Please read the [Boards Contribution Guide](/developers/contribute/more-info/Boards/). We welcome everyone and appreciate any feedback. ❤️ There are several ways you can get involved:
 
-* **Changes**: See the [CHANGELOG](https://github.com/workspace/focalboard/blob/main/CHANGELOG.md) for the latest updates
-* **GitHub Discussions**: Join the [Developer Discussion](https://github.com/workspace/focalboard/discussions) board
-* **Bug Reports**: [ title=](https://github.com/workspace/focalboard/issues/new?assignees=&labels=bug&template=bug_report.md&title=)
-* **Chat**: Join the [Focalboard community channel](https://community.workspace.com/core/channels/focalboard)
+* **Changes**: See the [CHANGELOG](https://github.com/workspace/Boards/blob/main/CHANGELOG.md) for the latest updates
+* **GitHub Discussions**: Join the [Developer Discussion](https://github.com/workspace/Boards/discussions) board
+* **Bug Reports**: [ title=](https://github.com/workspace/Boards/issues/new?assignees=&labels=bug&template=bug_report.md&title=)
+* **Chat**: Join the [Boards community channel](https://community.workspace.com/core/channels/Boards)

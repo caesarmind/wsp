@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createSelector} from 'workspace-redux/selectors/create_selector';
+﻿import {createSelector} from 'workspace-redux/selectors/create_selector';
 import {get as getString, getBool, makeGetCategory} from 'workspace-redux/selectors/entities/preferences';
 import {getCurrentUser, isFirstAdmin} from 'workspace-redux/selectors/entities/users';
 

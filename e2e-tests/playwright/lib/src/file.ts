@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import path from 'node:path';
+﻿import path from 'node:path';
 import fs from 'node:fs';
 
 import mime from 'mime-types';

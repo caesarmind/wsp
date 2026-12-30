@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {defineMessage, defineMessages, useIntl} from 'react-intl';
 
 import {AlertOutlineIcon, InformationOutlineIcon} from '@workspace/compass-icons/components';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"github.com/spf13/cobra"
@@ -10,7 +8,7 @@ import (
 	"github.com/workspace/workspace/server/public/model"
 )
 
-func (s *MmctlE2ETestSuite) TestCreateIncomingWebhookCmd() {
+func (s *WSCTLE2ETestSuite) TestCreateIncomingWebhookCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("provided values should be consistent with the created webhook", func() {

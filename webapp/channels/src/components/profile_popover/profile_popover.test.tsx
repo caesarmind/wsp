@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {screen} from '@testing-library/react';
+﻿import {screen} from '@testing-library/react';
 // eslint-disable-next-line @typescript-eslint/consistent-type-imports
 import React from 'react';
 import type {ComponentProps} from 'react';

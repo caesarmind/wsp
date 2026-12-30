@@ -1,4 +1,4 @@
-  "/api/v4/sharedchannels/{team_id}":
+﻿"/api/v4/sharedchannels/{team_id}":
     get:
       tags:
         - shared channels

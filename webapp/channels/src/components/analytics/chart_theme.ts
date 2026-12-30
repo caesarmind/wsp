@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Chart.js draws on a canvas and cannot resolve CSS variables, so read the
+﻿// Chart.js draws on a canvas and cannot resolve CSS variables, so read the
 // current theme from :root when a chart is created.
 export function getChartThemeColors() {
     const style = getComputedStyle(document.documentElement);

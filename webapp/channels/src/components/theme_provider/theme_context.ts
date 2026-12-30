@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useContext, useEffect, useLayoutEffect} from 'react';
+﻿import React, {useContext, useEffect, useLayoutEffect} from 'react';
 
 export const ThemeContext = React.createContext({
     startUsingUserTheme: () => {},

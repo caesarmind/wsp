@@ -1,4 +1,2 @@
-﻿// See LICENSE.txt for license information.
-
-export {default} from './pagination_dots';
+﻿export {default} from './pagination_dots';
 

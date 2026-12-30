@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type Compliance = {
+﻿export type Compliance = {
     id: string;
     create_at: number;
     user_id: string;

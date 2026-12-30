@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Post} from '@workspace/types/posts';
+﻿import type {Post} from '@workspace/types/posts';
 import type {ThreadsState, UserThread} from '@workspace/types/threads';
 import type {UserProfile} from '@workspace/types/users';
 import type {IDMappedObjects} from '@workspace/types/utilities';

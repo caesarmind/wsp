@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {fireEvent} from '@testing-library/react';
+﻿import {fireEvent} from '@testing-library/react';
 import React, {useContext} from 'react';
 
 import {FileUpload} from 'components/file_upload/file_upload';

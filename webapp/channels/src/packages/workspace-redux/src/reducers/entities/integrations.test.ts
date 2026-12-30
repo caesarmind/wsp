@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {IntegrationTypes, UserTypes} from 'workspace-redux/action_types';
+﻿import {IntegrationTypes, UserTypes} from 'workspace-redux/action_types';
 
 import reducer from './integrations';
 

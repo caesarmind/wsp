@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import EmojiPickerHeader from 'components/emoji_picker/components/emoji_picker_header';
 

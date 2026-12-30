@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {
+﻿import {
     AppFieldTypes,
 } from './app_command_parser_test_dependencies';
 import type {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Hand-written timer-layer wrappers for the three hooks excluded from the code generator.
+﻿// Hand-written timer-layer wrappers for the three hooks excluded from the code generator.
 // The auto-generated hooks_timer_layer_generated.go ranges over HooksMethodsRPCErr which
 // omits excluded hooks; these three fill that gap so hooksTimerLayer satisfies HooksWithRPCErr.
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import memoizeOne from 'memoize-one';
+﻿import memoizeOne from 'memoize-one';
 import React from 'react';
 import {shallowEqual} from 'react-redux';
 import AutoSizer from 'react-virtualized-auto-sizer';

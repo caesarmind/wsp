@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {CollapsedThreads} from '@workspace/types/config';
+﻿import {CollapsedThreads} from '@workspace/types/config';
 
 import {expect, SystemConsolePage, test, type ChannelsPage} from '@workspace/playwright-lib';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {IntegrationTypes} from 'workspace-redux/action_types';
+﻿import {IntegrationTypes} from 'workspace-redux/action_types';
 
 import {openModal} from 'actions/views/modals';
 import store from 'stores/redux_store';

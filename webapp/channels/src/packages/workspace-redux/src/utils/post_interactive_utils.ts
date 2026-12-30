@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-function appendHumanReadableStringsFromMmBlockMap(m: Record<string, unknown>, out: string[]) {
+﻿function appendHumanReadableStringsFromMmBlockMap(m: Record<string, unknown>, out: string[]) {
     const typ = m.type;
     if (typeof typ !== 'string') {
         return;

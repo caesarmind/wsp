@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // ChannelAttributeAdmin is the subset of a channel admin's profile surfaced by
 // the required-channel-attribute compliance endpoints. It deliberately omits

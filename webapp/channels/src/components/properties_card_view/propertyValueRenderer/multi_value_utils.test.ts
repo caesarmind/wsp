@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {toValueList} from './multi_value_utils';
+﻿import {toValueList} from './multi_value_utils';
 
 describe('toValueList', () => {
     it.each([

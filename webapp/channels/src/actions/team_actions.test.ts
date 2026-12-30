@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as channelActions from 'workspace-redux/actions/channels';
+﻿import * as channelActions from 'workspace-redux/actions/channels';
 import * as TeamActions from 'workspace-redux/actions/teams';
 import * as userActions from 'workspace-redux/actions/users';
 

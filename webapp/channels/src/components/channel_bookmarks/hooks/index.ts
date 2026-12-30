@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export {useBookmarkDragDrop} from './use_bookmark_drag_drop';
+﻿export {useBookmarkDragDrop} from './use_bookmark_drag_drop';
 export {useBookmarksDnd} from './use_bookmarks_dnd';
 export {useBookmarksOverflow} from './use_bookmarks_overflow';
 export {useKeyboardReorder} from './use_keyboard_reorder';

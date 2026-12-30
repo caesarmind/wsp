@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package config
+﻿package config
 
 import (
 	"github.com/pkg/errors"

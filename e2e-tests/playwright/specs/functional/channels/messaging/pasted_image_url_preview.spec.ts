@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, setupFileServer, test, testConfig} from '@workspace/playwright-lib';
+﻿import {expect, setupFileServer, test, testConfig} from '@workspace/playwright-lib';
 import type {PlaywrightExtended} from '@workspace/playwright-lib';
 
 let fileServerUrl: string;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console - Channel Configuration page for a channel that lacks a value
  * for a required attribute. The page refuses Save until the value is filled.
  */

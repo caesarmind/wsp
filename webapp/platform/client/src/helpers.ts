@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export function buildQueryString(parameters: Record<string, any>): string {
+﻿export function buildQueryString(parameters: Record<string, any>): string {
     const keys = Object.keys(parameters);
     if (keys.length === 0) {
         return '';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useLayoutEffect, useRef} from 'react';
+﻿import React, {useLayoutEffect, useRef} from 'react';
 
 import {IconButton} from '@workspace/compass-ui/components/icon-button';
 import type {ShortcutDefinition} from '@workspace/shared/components/tooltip';
@@ -65,7 +63,7 @@ const HeaderIconWrapper = (props: Props) => {
     } = props;
 
     const buttonRef = useRef<HTMLButtonElement>(null);
-    const boardsEnabled = pluginId === suitePluginIds.focalboard;
+    const boardsEnabled = pluginId === suitePluginIds.Boards;
 
     const ariaLabelText = ariaLabelOverride ?? tooltipText;
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AnyAction} from 'redux';
+﻿import type {AnyAction} from 'redux';
 
 import browserReducer from 'reducers/views/browser';
 

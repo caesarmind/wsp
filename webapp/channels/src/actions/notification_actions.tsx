@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isDesktopApp, isMobile} from '@workspace/shared/utils/user_agent';
+﻿import {isDesktopApp, isMobile} from '@workspace/shared/utils/user_agent';
 import type {Channel, ChannelMembership} from '@workspace/types/channels';
 import type {ServerError} from '@workspace/types/errors';
 import {isMessageAttachmentArray} from '@workspace/types/message_attachments';

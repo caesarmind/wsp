@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {flip, offset, shift} from '@floating-ui/react';
+﻿import {flip, offset, shift} from '@floating-ui/react';
 import React, {useCallback, useState} from 'react';
 import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';

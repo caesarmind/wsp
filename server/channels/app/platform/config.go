@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package platform
+﻿package platform
 
 import (
 	"crypto/ecdsa"

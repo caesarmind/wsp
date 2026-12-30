@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {UserProfile, UsersState} from '@workspace/types/users';
+﻿import type {UserProfile, UsersState} from '@workspace/types/users';
 import type {IDMappedObjects} from '@workspace/types/utilities';
 
 import {UserTypes, ChannelTypes} from 'workspace-redux/action_types';

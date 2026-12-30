@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel, ChannelMembership} from '@workspace/types/channels';
+﻿import type {Channel, ChannelMembership} from '@workspace/types/channels';
 import type {RelationOneToOne} from '@workspace/types/utilities';
 
 import {TestHelper} from 'utils/test_helper';

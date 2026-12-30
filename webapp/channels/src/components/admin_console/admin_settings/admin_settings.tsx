@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable react/require-optimization */
+﻿/* eslint-disable react/require-optimization */
 
 import React, {useCallback, type JSX} from 'react';
 import {FormattedMessage} from 'react-intl';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {parseImageDimensions} from './helpers';
+﻿import {parseImageDimensions} from './helpers';
 
 describe('parseImageDimensions', () => {
     test('should return the original href when no dimensions are provided', () => {

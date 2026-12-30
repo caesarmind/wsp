@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable react/no-multi-comp */
+﻿/* eslint-disable react/no-multi-comp */
 
 import {useMergeRefs} from '@floating-ui/react';
 import React, {useCallback, useRef} from 'react';

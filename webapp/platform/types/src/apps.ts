@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isProductScope, type ProductScope} from './products';
+﻿import {isProductScope, type ProductScope} from './products';
 import {isArrayOf, isStringArray} from './utilities';
 
 export enum Permission {

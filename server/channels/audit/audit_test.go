@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package audit
+﻿package audit
 
 import (
 	"encoding/json"

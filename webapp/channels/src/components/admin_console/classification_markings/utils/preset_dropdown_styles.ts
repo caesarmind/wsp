@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {StylesConfig} from 'react-select';
+﻿import type {StylesConfig} from 'react-select';
 
 import type {ValueType} from 'components/dropdown_input';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserPropertyField} from '@workspace/types/properties_user';
+﻿import type {UserPropertyField} from '@workspace/types/properties_user';
 
 import {dsnField, phoneField} from './call_menu_test_helpers';
 import {getDialablePhones} from './use_phone_call';

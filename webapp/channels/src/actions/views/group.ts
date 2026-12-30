@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {GroupSearchParams} from '@workspace/types/groups';
+﻿import type {GroupSearchParams} from '@workspace/types/groups';
 
 import {searchGroups} from 'workspace-redux/actions/groups';
 import Permissions from 'workspace-redux/constants/permissions';

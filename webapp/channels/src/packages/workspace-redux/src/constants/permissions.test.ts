@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import Permissions, {CHANNEL_MANAGEMENT_PERMISSIONS, CHANNEL_WRITE_PERMISSIONS} from 'workspace-redux/constants/permissions';
+﻿import Permissions, {CHANNEL_MANAGEMENT_PERMISSIONS, CHANNEL_WRITE_PERMISSIONS} from 'workspace-redux/constants/permissions';
 
 const known = new Set(Object.values(Permissions).filter((value): value is string => typeof value === 'string'));
 

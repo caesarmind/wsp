@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {ClientError} from '@workspace/client';
+﻿import {ClientError} from '@workspace/client';
 
 import {UserTypes} from 'workspace-redux/action_types';
 import {forceLogoutIfNecessary} from 'workspace-redux/actions/helpers';

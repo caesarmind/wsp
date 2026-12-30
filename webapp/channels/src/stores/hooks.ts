@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback} from 'react';
+﻿import {useCallback} from 'react';
 import {useSelector, useDispatch, shallowEqual} from 'react-redux';
 
 import {createSelector} from 'workspace-redux/selectors/create_selector';

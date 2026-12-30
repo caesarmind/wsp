@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect} from '@playwright/test';
+﻿import {expect} from '@playwright/test';
 import type {TeamType} from '@workspace/types/teams';
 
 import {makeClient} from './client';

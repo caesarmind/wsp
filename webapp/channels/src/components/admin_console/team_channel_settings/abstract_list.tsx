@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React from 'react';
 import type {JSX, MouseEvent} from 'react';
 import {FormattedMessage, type MessageDescriptor} from 'react-intl';

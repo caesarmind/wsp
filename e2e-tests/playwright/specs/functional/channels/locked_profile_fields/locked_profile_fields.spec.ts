@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 import type {Team} from '@workspace/types/teams';
 
 import {ChannelsPage, expect, extractEmailLink, getRecentEmail, test} from '@workspace/playwright-lib';

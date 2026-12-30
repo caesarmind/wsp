@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel} from './channels';
+﻿import type {Channel} from './channels';
 import type {Team} from './teams';
 import type {UserProfile} from './users';
 import type {IDMappedObjects, RelationOneToOne} from './utilities';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as React from 'react';
+﻿import * as React from 'react';
 
 type SvgProps = {
     width?: number;

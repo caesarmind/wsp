@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {
+﻿import {
     useFloating,
     autoUpdate,
     safePolygon,

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // UnlimitedValue is the sentinel value indicating a limit is disabled/unlimited
 const UnlimitedValue = -1

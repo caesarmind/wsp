@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Placement} from '@floating-ui/react';
+﻿import type {Placement} from '@floating-ui/react';
 import React, {useCallback, useState, type JSX} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useDispatch, useSelector} from 'react-redux';
@@ -58,7 +56,7 @@ const NewChannelWithBoardTourTip = ({
         }
     }, []);
 
-    const overlayPunchOut = useMeasurePunchouts(['app-bar-icon-focalboard'], [], {y: -2, height: 4, x: 0, width: 0});
+    const overlayPunchOut = useMeasurePunchouts(['app-bar-icon-Boards'], [], {y: -2, height: 4, x: 0, width: 0});
 
     if (!showTip) {
         return null;

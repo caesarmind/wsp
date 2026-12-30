@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createMemoryHistory} from 'history';
+﻿import {createMemoryHistory} from 'history';
 import nock from 'nock';
 import React from 'react';
 

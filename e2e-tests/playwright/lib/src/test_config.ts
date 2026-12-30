@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as dotenv from 'dotenv';
+﻿import * as dotenv from 'dotenv';
 
 import {
     WORKSPACE_ALIAS,

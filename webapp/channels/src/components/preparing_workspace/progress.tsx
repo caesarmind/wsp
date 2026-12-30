@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useRef} from 'react';
+﻿import React, {useRef} from 'react';
 import {CSSTransition} from 'react-transition-group';
 
 import {WizardSteps} from './steps';

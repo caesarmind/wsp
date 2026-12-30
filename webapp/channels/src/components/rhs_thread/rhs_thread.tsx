@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useEffect} from 'react';
+﻿import React, {memo, useEffect} from 'react';
 import {useDispatch} from 'react-redux';
 
 import type {Channel} from '@workspace/types/channels';

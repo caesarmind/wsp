@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ChannelMembership} from '@workspace/types/channels';
+﻿import type {ChannelMembership} from '@workspace/types/channels';
 import type {TeamMembership} from '@workspace/types/teams';
 import type {UserProfile} from '@workspace/types/users';
 import type {IDMappedObjects} from '@workspace/types/utilities';

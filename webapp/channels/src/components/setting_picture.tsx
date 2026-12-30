@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {Component, createRef} from 'react';
+﻿import React, {Component, createRef} from 'react';
 import type {ChangeEvent, CSSProperties, MouseEvent, ReactNode, RefObject} from 'react';
 import {FormattedMessage} from 'react-intl';
 

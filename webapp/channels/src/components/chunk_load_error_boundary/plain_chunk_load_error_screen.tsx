@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable formatjs/no-literal-string-in-jsx -- shown before translations load */
+﻿/* eslint-disable formatjs/no-literal-string-in-jsx -- shown before translations load */
 
 import React from 'react';
 

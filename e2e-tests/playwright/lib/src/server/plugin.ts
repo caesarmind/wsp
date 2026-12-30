@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {ClientError} from '@workspace/client';
+﻿import {ClientError} from '@workspace/client';
 import type {Client4} from '@workspace/client';
 import type {PluginManifest} from '@workspace/types/plugins';
 import {expect} from '@playwright/test';

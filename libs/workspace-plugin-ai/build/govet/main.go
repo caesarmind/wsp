@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // agents-govet is the repo's go vet tool: go vet -vettool=bin/agents-govet ./...
 package main

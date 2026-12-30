@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, render, screen, waitFor} from '@testing-library/react';
+﻿import {act, render, screen, waitFor} from '@testing-library/react';
 import React from 'react';
 
 import {GenericModal} from './generic_modal';

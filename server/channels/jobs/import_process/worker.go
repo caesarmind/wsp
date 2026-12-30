@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package import_process
+﻿package import_process
 
 import (
 	"archive/zip"

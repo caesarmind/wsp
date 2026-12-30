@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as i18nSelectors from 'selectors/i18n';
+﻿import * as i18nSelectors from 'selectors/i18n';
 
 import {getIntl} from './i18n';
 

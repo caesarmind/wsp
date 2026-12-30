@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Configuration for merging sharded blob reports via:
+﻿// Configuration for merging sharded blob reports via:
 //   npx playwright merge-reports --config merge.config.mjs ./all-blob-reports/
 
 export default {

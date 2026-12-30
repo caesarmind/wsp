@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {FieldValueType, FieldVisibility, PropertyField, PropertyFieldOption} from './properties';
+﻿import type {FieldValueType, FieldVisibility, PropertyField, PropertyFieldOption} from './properties';
 
 export type UserPropertyFieldType = 'text' | 'select' | 'multiselect';
 

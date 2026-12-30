@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AdminConfig} from '@workspace/types/config';
+﻿import type {AdminConfig} from '@workspace/types/config';
 import type {DeepPartial} from '@workspace/types/utilities';
 
 import type {TextInputSetting} from '@workspace/playwright-lib';

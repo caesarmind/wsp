@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package configservice
+﻿package configservice
 
 import (
 	"github.com/workspace/workspace/server/public/model"

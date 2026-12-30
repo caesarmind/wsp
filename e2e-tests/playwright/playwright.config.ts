@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineConfig, devices} from '@playwright/test';
+﻿import {defineConfig, devices} from '@playwright/test';
 
 import {
     assertUpgradeFromFreshStart,

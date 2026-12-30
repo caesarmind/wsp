@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect, useState} from 'react';
+﻿import {useEffect, useState} from 'react';
 
 // Every value seen so far, sorted, kept after later updates leave it out.
 // The array keeps its identity until a new value arrives

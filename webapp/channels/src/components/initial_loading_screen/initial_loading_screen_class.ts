@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isDesktopApp} from '@workspace/shared/utils/user_agent';
+﻿import {isDesktopApp} from '@workspace/shared/utils/user_agent';
 
 import {Measure, measureAndReport} from 'utils/performance_telemetry';
 

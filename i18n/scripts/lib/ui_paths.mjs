@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Paths through the UI, such as "Settings > Display > Rich text editing", and
+﻿// Paths through the UI, such as "Settings > Display > Rich text editing", and
 // the webapp labels their steps name. A path only works if each step reads as
 // the label the product shows in that locale, so a translator is given the
 // locale's labels, and a translated path that uses none of them is reported.

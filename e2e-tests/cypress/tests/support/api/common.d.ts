@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/// <reference types="cypress" />
+﻿/// <reference types="cypress" />
 
 // ***************************************************************
 // Each command should be properly documented using JSDoc.

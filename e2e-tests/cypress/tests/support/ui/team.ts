@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Invites a member to the current team
  * @param {string} username - the username
  */

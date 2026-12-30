@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from './ai_bridge_fixture';
+﻿import {expect, test} from './ai_bridge_fixture';
 import {
     createChannelWithManyPosts,
     createRecapAndWaitForStatus,

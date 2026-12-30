@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {waitFor} from '@testing-library/react';
+﻿import {waitFor} from '@testing-library/react';
 import {createMemoryHistory} from 'history';
 import React from 'react';
 import {Route} from 'react-router-dom';

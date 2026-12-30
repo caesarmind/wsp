@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import GroupRow from 'components/admin_console/group_settings/group_row';
 

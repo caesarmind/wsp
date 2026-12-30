@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {DraftInfo} from 'types/store/draft';
+﻿import type {DraftInfo} from 'types/store/draft';
 
 import {StoragePrefixes} from './constants';
 

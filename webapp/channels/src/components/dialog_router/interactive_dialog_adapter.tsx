@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {AppForm, AppCallRequest} from '@workspace/types/apps';
 import type {DialogElement, DialogSubmission, SubmitDialogResponse} from '@workspace/types/integrations';

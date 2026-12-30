@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Shared step map for composer tour tips (plus → rich-text → burn-on-read).
  * TourTip's series dots use `Object.values(tourSteps).length - 1`, so FINISHED
  * is included as a sentinel the same way Channels onboarding does.

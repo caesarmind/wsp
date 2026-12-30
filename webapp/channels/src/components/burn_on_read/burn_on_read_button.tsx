@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo} from 'react';
+﻿import React, {memo} from 'react';
 import {useIntl} from 'react-intl';
 
 import {FireIcon} from '@workspace/compass-icons/components';

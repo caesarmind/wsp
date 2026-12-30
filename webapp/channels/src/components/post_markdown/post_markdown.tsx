@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import memoize from 'memoize-one';
+﻿import memoize from 'memoize-one';
 import React from 'react';
 
 import type {Post, PostMetadata} from '@workspace/types/posts';

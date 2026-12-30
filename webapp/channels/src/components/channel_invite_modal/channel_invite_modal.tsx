@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import './channel_invite_modal.scss';
+﻿import './channel_invite_modal.scss';
 
 import isEqual from 'lodash/isEqual';
 import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MovementMode, DropResult} from '@hello-pangea/dnd';
+﻿import type {MovementMode, DropResult} from '@hello-pangea/dnd';
 import React from 'react';
 
 import {CategorySorting} from '@workspace/types/channel_categories';

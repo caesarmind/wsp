@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export function verifyPluginMarketplaceVisibility(shouldBeVisible) {
+﻿export function verifyPluginMarketplaceVisibility(shouldBeVisible) {
     cy.uiOpenSwitchProductMenu().within(() => {
         if (shouldBeVisible) {
             // * Verify Marketplace button should exist

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Agents product view: the product-switcher entry lands in a new chat with the
 // workspace default agent, a left sidebar lists agents/threads/Skills,

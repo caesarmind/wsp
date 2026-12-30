@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/*
+﻿/*
 Package store provides the data persistence layer for Workspace channels.
 
 The store package implements a layered architecture that abstracts database operations

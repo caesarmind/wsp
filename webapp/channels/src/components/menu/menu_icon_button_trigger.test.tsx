@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {createRef} from 'react';
+﻿import React, {createRef} from 'react';
 
 import {DotsVerticalIcon} from '@workspace/compass-icons/components';
 import {Icon} from '@workspace/compass-ui/components/icon';

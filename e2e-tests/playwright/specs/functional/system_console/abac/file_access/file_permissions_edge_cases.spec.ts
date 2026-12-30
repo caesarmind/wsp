@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, enableABAC, expectFilesRedacted, getRandomId, testConfig} from '@workspace/playwright-lib';
+﻿import {expect, test, enableABAC, expectFilesRedacted, getRandomId, testConfig} from '@workspace/playwright-lib';
 
 import {createPermissionPolicy, deletePermissionPolicyByName, navigateToPermissionPoliciesPage} from '../support';
 

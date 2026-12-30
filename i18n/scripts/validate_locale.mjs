@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Check translators' payloads against their worklists, without applying them.
+﻿// Check translators' payloads against their worklists, without applying them.
 //
 //   node i18n/scripts/validate_locale.mjs <workdir> [<locale> | <payload.json>]...
 //

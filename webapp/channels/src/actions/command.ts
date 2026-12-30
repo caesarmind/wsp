@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as UserAgent from '@workspace/shared/utils/user_agent';
+﻿import * as UserAgent from '@workspace/shared/utils/user_agent';
 import type {AppCallResponse} from '@workspace/types/apps';
 import type {CommandArgs, CommandResponse} from '@workspace/types/integrations';
 

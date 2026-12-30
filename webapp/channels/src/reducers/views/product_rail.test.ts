@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {UserTypes} from 'workspace-redux/action_types';
+﻿import {UserTypes} from 'workspace-redux/action_types';
 
 import {productRailPathsLoaded, productRailPathViewed, setProductRailSection} from 'actions/views/product_rail';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import type {PrimitiveType, FormatXMLElementFn} from 'intl-messageformat';
 import React, {type JSX} from 'react';
 import type {MessageDescriptor} from 'react-intl';

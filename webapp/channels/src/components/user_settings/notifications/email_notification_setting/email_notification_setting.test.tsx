@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import type {ComponentProps} from 'react';
 
 import EmailNotificationSetting from 'components/user_settings/notifications/email_notification_setting/email_notification_setting';

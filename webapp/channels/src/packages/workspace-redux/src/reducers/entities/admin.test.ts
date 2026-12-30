@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {LogLevelEnum} from '@workspace/types/admin';
+﻿import {LogLevelEnum} from '@workspace/types/admin';
 import type {LogObject} from '@workspace/types/admin';
 
 import {AdminTypes, UserTypes} from 'workspace-redux/action_types';

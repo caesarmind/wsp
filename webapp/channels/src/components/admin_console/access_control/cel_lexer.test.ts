@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {fixture} from './cel_expression_test_fixtures';
+﻿import {fixture} from './cel_expression_test_fixtures';
 import {everyPathRequires, isWrappedInParens, referencedSessionAttributeNames, referencedUserAttributeNames, splitOutsideLiterals} from './cel_lexer';
 
 describe('referencedUserAttributeNames', () => {

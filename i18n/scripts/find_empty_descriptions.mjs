@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// The first step of every translation run: list the keys in either en.json
+﻿// The first step of every translation run: list the keys in either en.json
 // whose description is empty, for an agent to describe before planning.
 //
 //   node i18n/scripts/find_empty_descriptions.mjs <workdir> [--suggest <file>]

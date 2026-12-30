@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import isNil from 'lodash/isNil';
+﻿import isNil from 'lodash/isNil';
 
 import type {TextboxElement} from 'components/textbox';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // SendToastMessageOptions contains options for sending a toast message to a user.
 type SendToastMessageOptions struct {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useCallback} from 'react';
+﻿import React, {memo, useCallback} from 'react';
 import type {ChangeEventHandler} from 'react';
 
 import {Checkbox} from '@workspace/compass-ui/components/checkbox';

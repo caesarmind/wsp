@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export interface StateCode {
+﻿export interface StateCode {
     code: string;
     name: string;
 }

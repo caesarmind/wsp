@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import semver from 'semver';
+﻿import semver from 'semver';
 
 import type {CallsConfig, UserSessionState} from '@workspace/calls-common/lib/types';
 import type {Channel} from '@workspace/types/channels';

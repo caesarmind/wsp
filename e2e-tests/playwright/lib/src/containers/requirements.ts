@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {StartedNetwork, StartedTestContainer} from 'testcontainers';
+﻿import type {StartedNetwork, StartedTestContainer} from 'testcontainers';
 
 import {startAzuriteContainer} from './azurite_container';
 import {startElasticsearchContainer} from './elasticsearch_container';

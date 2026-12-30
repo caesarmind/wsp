@@ -1,4 +1,4 @@
-  /api/v4/logs/download:
+﻿/api/v4/logs/download:
     get:
       tags:
         - logs

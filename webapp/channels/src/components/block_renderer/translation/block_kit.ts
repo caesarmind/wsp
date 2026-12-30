@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Block Kit (`props.blocks`) → mm_blocks
+﻿// Block Kit (`props.blocks`) → mm_blocks
 
 import type {
     MmBlock,

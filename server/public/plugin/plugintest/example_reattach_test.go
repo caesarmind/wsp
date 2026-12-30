@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package plugintest_test
+﻿package plugintest_test
 
 import (
 	"cmp"

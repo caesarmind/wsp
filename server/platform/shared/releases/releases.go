@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package releases looks up Workspace server releases.
+﻿// Package releases looks up Workspace server releases.
 package releases
 
 import (

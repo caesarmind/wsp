@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useRef} from 'react';
+﻿import React, {useEffect, useRef} from 'react';
 import {useDispatch, useStore} from 'react-redux';
 import {batchActions} from 'redux-batched-actions';
 

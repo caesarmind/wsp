@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getAttributeFieldValueCount} from './utils';
+﻿import {getAttributeFieldValueCount} from './utils';
 
 export type AttributeFieldValueCountTarget = {
     objectType: string;

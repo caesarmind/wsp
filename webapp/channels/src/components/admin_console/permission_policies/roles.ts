@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessages} from 'react-intl';
+﻿import {defineMessages} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';
 
 import {SYSTEM_BOT_ROLE} from '../access_control/bot_scope';

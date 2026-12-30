@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Classification with Posts applied, then PostAttributes turned off.
  *
  * Its own file because it restarts the server, and the restart only happens under

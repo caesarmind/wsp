@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Plugin-facing contract for `window.WebappUtils.isolatedFrames`.
+﻿// Plugin-facing contract for `window.WebappUtils.isolatedFrames`.
 //
 // Any frame on the page can post a message to the Workspace window, and every
 // `message` listener on that window receives it. A plugin that frames untrusted

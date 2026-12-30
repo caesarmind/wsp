@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Bot, BotPatch} from '@workspace/types/bots';
+﻿import type {Bot, BotPatch} from '@workspace/types/bots';
 
 import {BotTypes} from 'workspace-redux/action_types';
 import {Client4} from 'workspace-redux/client';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect} from 'react';
+﻿import {useEffect} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import {countPendingChannelJoinRequests} from 'workspace-redux/actions/channels';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useEffect, useRef, useState, type JSX} from 'react';
+﻿import React, {useCallback, useEffect, useRef, useState, type JSX} from 'react';
 import type {IntlShape} from 'react-intl';
 import {useIntl} from 'react-intl';
 import {useSelector} from 'react-redux';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * The per-message rules for the webapp locale catalogs.
  *
  * check_icu.mjs runs them over every catalog in CI, and the translation pipeline

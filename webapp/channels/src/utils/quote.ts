@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Turns Markdown into a blockquote by prefixing every line with "> " (">" for blank lines, so the
  * quote isn't split into several blockquotes). Leading and trailing blank lines are dropped.
  */

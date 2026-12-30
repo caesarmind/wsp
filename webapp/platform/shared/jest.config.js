@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/** @type {import('jest').Config} */
+﻿/** @type {import('jest').Config} */
 
 export default {
     moduleDirectories: ['node_modules'],

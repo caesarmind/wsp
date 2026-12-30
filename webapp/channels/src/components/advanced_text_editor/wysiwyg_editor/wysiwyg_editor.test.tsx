@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Node} from '@tiptap/core';
+﻿import {Node} from '@tiptap/core';
 import React from 'react';
 
 import {renderWithContext} from 'tests/react_testing_utils';

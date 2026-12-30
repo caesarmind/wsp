@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {GeneralTypes} from 'workspace-redux/action_types';
+﻿import {GeneralTypes} from 'workspace-redux/action_types';
 
 export function getSystemColorSchemeQuery() {
     return window.matchMedia?.('(prefers-color-scheme: dark)');

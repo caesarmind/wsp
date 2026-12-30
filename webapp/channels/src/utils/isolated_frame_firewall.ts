@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IsolatedFrameMessageHandler} from '@workspace/shared/types/global';
+﻿import type {IsolatedFrameMessageHandler} from '@workspace/shared/types/global';
 
 // Any frame on the page, however sandboxed, can post a message to this window,
 // and every `message` listener on the window receives it. Most listeners check

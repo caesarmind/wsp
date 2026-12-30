@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * masking_db_setup.ts — direct DB helpers for the masking E2E suite.
  *
  * Why direct DB access:

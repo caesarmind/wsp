@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState} from 'react';
+﻿import React, {useState} from 'react';
 
 import {DotsVerticalIcon} from '@workspace/compass-icons/components';
 import {GenericModal} from '@workspace/components';

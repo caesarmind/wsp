@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Permissions, Posts} from 'workspace-redux/constants';
+﻿import {Permissions, Posts} from 'workspace-redux/constants';
 import {createSelector} from 'workspace-redux/selectors/create_selector';
 import {getChannel, getMyActiveChannelIds, isDeactivatedDirectChannel} from 'workspace-redux/selectors/entities/channels';
 import {getPost} from 'workspace-redux/selectors/entities/posts';

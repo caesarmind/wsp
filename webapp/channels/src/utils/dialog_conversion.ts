@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isAppSelectOption, type AppForm, type AppField, type AppFormValue, type AppSelectOption, type AppFormValues, type DateTimeConfig} from '@workspace/types/apps';
+﻿import {isAppSelectOption, type AppForm, type AppField, type AppFormValue, type AppSelectOption, type AppFormValues, type DateTimeConfig} from '@workspace/types/apps';
 import type {DialogElement} from '@workspace/types/integrations';
 
 import {AppFieldLayouts, AppFieldTypes} from 'workspace-redux/constants/apps';

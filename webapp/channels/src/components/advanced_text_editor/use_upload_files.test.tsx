@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type React from 'react';
+﻿import type React from 'react';
 
 import {renderHookWithContext} from 'tests/react_testing_utils';
 import {TestHelper} from 'utils/test_helper';

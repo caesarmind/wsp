@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useContext, useEffect} from 'react';
+﻿import {useContext, useEffect} from 'react';
 
 import type {WebSocketClient, WebSocketMessage} from '@workspace/client';
 

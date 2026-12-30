@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // ValueType indicates whether a value is a literal or another attribute.
 type ValueType int

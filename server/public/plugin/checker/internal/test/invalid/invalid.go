@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package invalid
+﻿package invalid
 
 type API interface {
 	// ValidMethod is a fake method for testing the

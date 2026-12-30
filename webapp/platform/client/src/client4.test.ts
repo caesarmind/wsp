@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import nock from 'nock';
+﻿import nock from 'nock';
 
 import Client4, {ClientError, HEADER_X_VERSION_ID, parseAndMergeNestedHeaders} from './client4';
 import {buildQueryString} from './helpers';

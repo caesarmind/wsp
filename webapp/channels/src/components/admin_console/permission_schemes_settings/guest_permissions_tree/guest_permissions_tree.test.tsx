@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {Permission} from 'components/admin_console/permission_schemes_settings/permissions_tree/types';
 

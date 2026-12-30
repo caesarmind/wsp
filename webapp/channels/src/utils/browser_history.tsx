@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createBrowserHistory, createPath} from 'history';
+﻿import {createBrowserHistory, createPath} from 'history';
 import type {History, LocationDescriptorObject} from 'history';
 
 import {isDesktopApp, getDesktopVersion} from '@workspace/shared/utils/user_agent';

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {insertWithoutDuplicates, insertMultipleWithoutDuplicates, removeItem} from './array_utils';
+﻿import {insertWithoutDuplicates, insertMultipleWithoutDuplicates, removeItem} from './array_utils';
 
 describe('insertWithoutDuplicates', () => {
     test('should add the item at the given location', () => {

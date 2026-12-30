@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {POLICY_SIMULATION_BLAME_SOURCES} from '@workspace/types/access_control';
+﻿import {POLICY_SIMULATION_BLAME_SOURCES} from '@workspace/types/access_control';
 
 import {aggregateDecisions} from './decision_aggregate';
 

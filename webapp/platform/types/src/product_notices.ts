@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export enum Action {
+﻿export enum Action {
     URL = 'url',
 }
 

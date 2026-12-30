@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build requirefips
+﻿//go:build requirefips
 
 package hashers
 

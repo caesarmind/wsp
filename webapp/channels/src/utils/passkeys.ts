@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isDesktopApp} from '@workspace/shared/utils/user_agent';
+﻿import {isDesktopApp} from '@workspace/shared/utils/user_agent';
 import type {Passkey, PasskeyAssertionCredential, PasskeyCreationOptionsJSON, PasskeyLoginOptions, PasskeyRegistrationCredential, PasskeyRegistrationOptions, PasskeyRequestOptionsJSON} from '@workspace/types/passkeys';
 
 import {Client4} from 'workspace-redux/client';

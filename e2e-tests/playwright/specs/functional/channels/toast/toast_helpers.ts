@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator, Page} from '@playwright/test';
+﻿import type {Locator, Page} from '@playwright/test';
 import type {Post} from '@workspace/types/posts';
 import type {GlobalState} from '@workspace/types/store';
 

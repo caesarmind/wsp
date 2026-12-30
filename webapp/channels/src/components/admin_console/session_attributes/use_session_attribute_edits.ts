@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useMemo, useState} from 'react';
+﻿import {useCallback, useMemo, useState} from 'react';
 import {useDispatch} from 'react-redux';
 
 import {SESSION_ATTRIBUTES_GROUP_ID, SESSION_ATTRIBUTES_OBJECT_TYPE} from '@workspace/types/properties_user';

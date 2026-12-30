@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {Agent} from '@workspace/types/agents';
 import type {DeepPartial} from '@workspace/types/utilities';

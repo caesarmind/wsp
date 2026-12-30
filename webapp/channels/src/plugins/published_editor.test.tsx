@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, render} from '@testing-library/react';
+﻿import {act, render} from '@testing-library/react';
 import React from 'react';
 
 import type {

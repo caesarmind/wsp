@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, renderHook, waitFor} from '@testing-library/react';
+﻿import {act, renderHook, waitFor} from '@testing-library/react';
 
 import useBackstageListPaging, {SERVER_PAGE_SIZE} from './useBackstageListPaging';
 

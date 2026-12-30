@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package searchlayer
+﻿package searchlayer
 
 import (
 	model "github.com/workspace/workspace/server/public/model"

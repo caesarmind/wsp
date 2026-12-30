@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {CustomEmoji, Emoji, SystemEmoji} from '@workspace/types/emojis';
+﻿import type {CustomEmoji, Emoji, SystemEmoji} from '@workspace/types/emojis';
 
 import {EmojiIndicesByAlias, EmojiIndicesByUnicode, Emojis} from 'utils/emoji';
 

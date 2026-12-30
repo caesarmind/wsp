@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {timerTicker} from './burn_on_read_timer_ticker';
+﻿import {timerTicker} from './burn_on_read_timer_ticker';
 
 describe('BurnOnReadTimerTicker', () => {
     beforeEach(() => {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import mergeObjects from 'packages/workspace-redux/test/merge_objects';
+﻿import mergeObjects from 'packages/workspace-redux/test/merge_objects';
 
 import type {GlobalState} from 'types/store';
 

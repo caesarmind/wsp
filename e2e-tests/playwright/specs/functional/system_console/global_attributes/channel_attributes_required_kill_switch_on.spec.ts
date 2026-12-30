@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * ChannelAttributesRequired ON. See the companion "off" spec,
  * channel_attributes_required_kill_switch_off.spec.ts.
  */

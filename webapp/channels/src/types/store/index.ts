@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {GlobalState as BaseGlobalState} from '@workspace/types/store';
+﻿import type {GlobalState as BaseGlobalState} from '@workspace/types/store';
 
 import type {MMReduxAction} from 'workspace-redux/action_types';
 // eslint-disable-next-line @typescript-eslint/no-restricted-imports

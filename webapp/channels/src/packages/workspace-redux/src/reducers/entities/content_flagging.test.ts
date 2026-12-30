@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {PropertyValue} from '@workspace/types/properties';
+﻿import type {PropertyValue} from '@workspace/types/properties';
 
 import {ContentFlaggingTypes} from 'workspace-redux/action_types';
 

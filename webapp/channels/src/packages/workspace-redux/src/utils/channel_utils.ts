@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Channel, ChannelType, ChannelMembership, ChannelNotifyProps, ChannelMessageCount} from '@workspace/types/channels';
+﻿import type {Channel, ChannelType, ChannelMembership, ChannelNotifyProps, ChannelMessageCount} from '@workspace/types/channels';
 import type {Post} from '@workspace/types/posts';
 import type {GlobalState} from '@workspace/types/store';
 import type {UsersState, UserProfile, UserNotifyProps} from '@workspace/types/users';

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Validation for window.workspace.download(). Everything in the request comes
 // from the artifact and is untrusted: the host rebuilds the file with an

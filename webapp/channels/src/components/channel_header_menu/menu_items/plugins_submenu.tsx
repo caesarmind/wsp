@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ReactNode} from 'react';
+﻿import type {ReactNode} from 'react';
 import React, {memo} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 

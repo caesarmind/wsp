@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('should open and close profile popover from channel members RHS', async ({pw}) => {
     // # Initialize setup with two users in the same team and channel

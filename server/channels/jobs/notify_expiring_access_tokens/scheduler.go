@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package notify_expiring_access_tokens
+﻿package notify_expiring_access_tokens
 
 import (
 	"time"

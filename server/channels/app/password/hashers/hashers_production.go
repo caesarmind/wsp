@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build production
+﻿//go:build production
 
 package hashers
 

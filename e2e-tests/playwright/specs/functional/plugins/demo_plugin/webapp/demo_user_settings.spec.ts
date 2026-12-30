@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('should show demo plugin settings sections and save changes with alert confirmation', async ({pw}) => {
     // # Setup

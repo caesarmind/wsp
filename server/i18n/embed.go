@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package i18n embeds the server's English translations for tools that run without a server.
+﻿// Package i18n embeds the server's English translations for tools that run without a server.
 package i18n
 
 import _ "embed"

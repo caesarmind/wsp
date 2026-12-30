@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {DeepPartial} from '@workspace/types/utilities';
+﻿import type {DeepPartial} from '@workspace/types/utilities';
 
 import localStorageStore from 'stores/local_storage_store';
 

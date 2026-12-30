@@ -88,4 +88,4 @@ Common commands (`make help` lists all targets):
 
 ## License
 
-This repository is licensed under [Apache-2](./LICENSE.txt), except for the [enterprise](enterprise) directory which is licensed under the [Workspace Source Available License](enterprise/LICENSE). See [Workspace Source Available License](https://docs.workspace.com/overview/faq.html#workspace-source-available-license) to learn more.
+This repository is licensed under [Apache-2](./LICENSE.txt), except for the [enterprise](enterprise) directory which is licensed under the [Workspace open source license](enterprise/LICENSE). See [Workspace open source license](https://docs.workspace.com/overview/faq.html#workspace-source-available-license) to learn more.

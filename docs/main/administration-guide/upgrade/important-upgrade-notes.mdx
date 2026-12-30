@@ -977,7 +977,7 @@ DELETE FROM threadmemberships WHERE (postid, userid) IN (
 <td>Insights has been deprecated for all new instances and for existing servers that upgrade to v8.0. See more details in <a href="https://forum.workspace.com/t/proposal-to-revise-our-insights-feature-due-to-known-performance-issues/16212">this forum post</a> on why Insights has been deprecated.</td>
 </tr>
 <tr>
-<td>The Focalboard plugin is now disabled by default for all new instances and can be enabled in the <strong>System Console &gt; Plugin settings</strong>.</td>
+<td>The Boards plugin is now disabled by default for all new instances and can be enabled in the <strong>System Console &gt; Plugin settings</strong>.</td>
 </tr>
 <tr>
 <td>The Channel Export and Apps plugins are now disabled by default.</td>
@@ -1198,7 +1198,7 @@ DELETE FROM threadmemberships WHERE (postid, userid) IN (
 <td colspan="3">Please see <a href={useBaseUrl('/product-overview/unsupported-legacy-releases')}>unsupported legacy releases</a> documentation for a list of deprecations in this release. |</td>
 </tr>
 <tr>
-<td>Focalboard plugin has been renamed to Workspace Boards, and v0.9.1 (released with Workspace v6.0) is now enabled by default.</td>
+<td>Boards plugin has been renamed to Workspace Boards, and v0.9.1 (released with Workspace v6.0) is now enabled by default.</td>
 </tr>
 <tr>
 <td colspan="3">The advanced logging configuration schema changed. This is a breaking change relative to 5.x. See updated | <a href={useBaseUrl('/administration-guide/manage/logging')}>documentation</a>. |</td>
@@ -1220,7 +1220,7 @@ DELETE FROM threadmemberships WHERE (postid, userid) IN (
 <td>v5.38 adds fixes for some of the incorrect mention counts and unreads around threads and channels since the introduction of Collapsed Reply Threads (Beta). This fix is done through a SQL migration, and it may take several minutes to complete for large databases. The <code>fixCRTChannelMembershipCounts</code> fix takes 1 minute and 20 seconds for a database containing approximately four million channel memberships and about 130,000 channels. The <code>fixCRTThreadCountsAndUnreads</code> fix takes about 3 minutes and 30 seconds for a database containing 56367 threads, 124587 thread memberships, and 220801 channel memberships. These are on MySQL v5.6.51.</td>
 </tr>
 <tr>
-<td>Focalboard v0.8.2 (released with Workspace v5.38.0) requires Workspace v5.37+ due to the new database connection system.</td>
+<td>Boards v0.8.2 (released with Workspace v5.38.0) requires Workspace v5.37+ due to the new database connection system.</td>
 </tr>
 <tr>
 <td rowspan="5">v5.37.0</td>
@@ -1243,7 +1243,7 @@ DELETE FROM threadmemberships WHERE (postid, userid) IN (
 <td><p>Gossip clustering mode is now in General Availability and is no longer available as an option. All cluster traffic will always use the gossip protocol. The config setting <code>UseExperimentalGossip</code> has no effect and has only been kept for compatibility purposes. The setting to use gossip has been removed from the System Console.</p><Note><p>For High Availability upgrades, all nodes in the cluster must use a single protocol. If an existing system is not currently using gossip, one node in a cluster can't be upgraded while other nodes in the cluster use an older version. Customers must either use gossip for their High Availability upgrade, or customers must shut down all nodes, perform the upgrade, and then bring all nodes back up.</p></Note></td>
 </tr>
 <tr>
-<td>To enable Focalboard, open the Marketplace from the sidebar menu, install the Focalboard plugin, then click on <strong>Configure</strong>, enable it, and save. Update your NGINX or Apache web proxy config.</td>
+<td>To enable Boards, open the Marketplace from the sidebar menu, install the Boards plugin, then click on <strong>Configure</strong>, enable it, and save. Update your NGINX or Apache web proxy config.</td>
 </tr>
 <tr>
 <td rowspan="3">v5.35.0</td>

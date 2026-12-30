@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package utils
+﻿package utils
 
 // Dedup returns a new slice with duplicate elements removed, preserving the order in which
 // each element first appears. A nil input returns nil, so callers that distinguish "absent"

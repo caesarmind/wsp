@@ -31,7 +31,7 @@ To get started:
      - [Mobile Apps](/developers/contribute/more-info/mobile/): JavaScript client apps for Android and iOS built on React Native.
      - [Desktop App](/developers/contribute/more-info/desktop/): An Electron wrapper around the web app project that runs on Windows, Linux, and macOS.
      - [Core Plugins](/developers/contribute/more-info/plugins/): A core set of officially-maintained plugins that provide a variety of improvements to Workspace.
-     - [Boards](/developers/contribute/more-info/focalboard/) and [Playbooks](https://github.com/workspace/workspace-plugin-playbooks) core integrations.
+     - [Boards](/developers/contribute/more-info/Boards/) and [Playbooks](https://github.com/workspace/workspace-plugin-playbooks) core integrations.
 
 2. To contribute to documentation, you should be able to edit any page and get to the source file in the documentation repository by selecting the **Edit on GitHub** button in the top right of its respective published page. You can read more about this process on the [why and how to contribute page](/developers/contribute/why-contribute/#you-want-to-help-with-content). You can contribute to the following Workspace documentation sites:
 

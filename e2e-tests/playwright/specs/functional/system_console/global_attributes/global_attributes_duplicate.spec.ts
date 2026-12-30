@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Global Attributes Duplicate (`?from=` unsaved-create prefill).
  *
  * Local runs: upload or use a license with SkuShortName `enterprise`, `entry`, or `advanced`.

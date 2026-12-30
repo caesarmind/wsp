@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Prop contracts for the access-control editors the host webapp exports on
 // window.Components, narrowed to exactly the props this plugin passes (see

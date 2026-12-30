@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {forwardRef, useState} from 'react';
+﻿import React, {forwardRef, useState} from 'react';
 import {defineMessages, FormattedMessage, useIntl} from 'react-intl';
 
 import {ChevronDownIcon, DownloadOutlineIcon, FilePdfOutlineIcon} from '@workspace/compass-icons/components';

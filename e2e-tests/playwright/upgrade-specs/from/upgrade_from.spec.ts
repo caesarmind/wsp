@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {saveUpgradePhaseLogs, test} from '@workspace/playwright-lib';
+﻿import {saveUpgradePhaseLogs, test} from '@workspace/playwright-lib';
 
 import {
     assertProfileImageFetchable,

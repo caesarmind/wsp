@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-Cypress.Commands.add('uiGetFileThumbnail', (filename) => {
+﻿Cypress.Commands.add('uiGetFileThumbnail', (filename) => {
     // Gallery tiles preserve original filename casing on data-file-name,
     // while the legacy thumbnail aria-label is always lowercased
     // (see file_preview.tsx). Match each accordingly.

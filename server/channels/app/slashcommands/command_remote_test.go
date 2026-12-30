@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package slashcommands
+﻿package slashcommands
 
 import (
 	"encoding/base64"

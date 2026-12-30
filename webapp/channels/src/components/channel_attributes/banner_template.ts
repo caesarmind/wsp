@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ResolvedChannelAttribute} from 'workspace-redux/selectors/entities/properties';
+﻿import type {ResolvedChannelAttribute} from 'workspace-redux/selectors/entities/properties';
 import {getPropertyFieldLabel} from 'workspace-redux/utils/property_utils';
 
 // Keyed on the machine name, not the display name: display names are renameable

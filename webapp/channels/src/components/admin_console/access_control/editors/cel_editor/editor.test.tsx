@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as monaco from 'monaco-editor';
+﻿import * as monaco from 'monaco-editor';
 import React from 'react';
 
 import {searchUsersForExpression} from 'workspace-redux/actions/access_control';

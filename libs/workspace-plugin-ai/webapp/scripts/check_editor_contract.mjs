@@ -1,6 +1,5 @@
 ﻿#!/usr/bin/env node
 // Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Drift tripwire for the window.Components editor contract, in two layers:
 // 1. ALWAYS (CI): type-checks probe_snapshot.ts, asserting assignability

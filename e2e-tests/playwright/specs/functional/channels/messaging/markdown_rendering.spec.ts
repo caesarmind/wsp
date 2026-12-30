@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, type PlaywrightExtended} from '@workspace/playwright-lib';
+﻿import {expect, test, type PlaywrightExtended} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify a TypeScript fence is syntax highlighted.

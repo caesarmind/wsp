@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {DateTime} from 'luxon';
+﻿import {DateTime} from 'luxon';
 import type {ComponentProps} from 'react';
 import React from 'react';
 

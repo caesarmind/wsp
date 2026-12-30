@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package plugin_test
+﻿package plugin_test
 
 import (
 	"strings"

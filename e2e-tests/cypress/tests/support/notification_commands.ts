@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as TIMEOUTS from '../fixtures/timeouts';
+﻿import * as TIMEOUTS from '../fixtures/timeouts';
 
 /**
  * permission can be 'granted', 'denied', or 'default'

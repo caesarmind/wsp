@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useEffect, useRef, useState} from 'react';
+﻿import {useCallback, useEffect, useRef, useState} from 'react';
 
 import {fetchChannelsMissingValueSummary} from '../../utils';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as UserAgent from '@workspace/shared/utils/user_agent';
+﻿import * as UserAgent from '@workspace/shared/utils/user_agent';
 import type {Channel} from '@workspace/types/channels';
 import type {CommandArgs} from '@workspace/types/integrations';
 

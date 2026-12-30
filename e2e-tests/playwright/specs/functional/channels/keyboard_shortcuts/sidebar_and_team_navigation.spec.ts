@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {CollapsedThreads} from '@workspace/types/config';
+﻿import {CollapsedThreads} from '@workspace/types/config';
 import type {Channel} from '@workspace/types/channels';
 import type {Team} from '@workspace/types/teams';
 import type {Page} from '@playwright/test';

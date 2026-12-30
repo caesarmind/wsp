@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package accesscontrol is the plugin-side PEP for ABAC over agents, LLM
 // services, and external MCP servers.

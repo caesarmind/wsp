@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, type ChannelsPage, type PlaywrightExtended} from '@workspace/playwright-lib';
+﻿import {expect, test, type ChannelsPage, type PlaywrightExtended} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify the right arrow selects the first emoji when nothing in the picker is selected yet.

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {TeamTypes, AdminTypes} from 'workspace-redux/action_types';
+﻿import {TeamTypes, AdminTypes} from 'workspace-redux/action_types';
 import teamsReducer from 'workspace-redux/reducers/entities/teams';
 import deepFreeze from 'workspace-redux/utils/deep_freeze';
 

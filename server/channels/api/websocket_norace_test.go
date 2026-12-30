@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build !race
+﻿//go:build !race
 
 package api4
 

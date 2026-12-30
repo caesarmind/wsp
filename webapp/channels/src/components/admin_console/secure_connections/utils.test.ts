@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {RemoteCluster} from '@workspace/types/remote_clusters';
+﻿import type {RemoteCluster} from '@workspace/types/remote_clusters';
 
 import {
     getCreateLocation,

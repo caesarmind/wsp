@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 
 import {isAppBinding, type AppBinding} from '@workspace/types/apps';
 import {isMessageAttachmentArray} from '@workspace/types/message_attachments';

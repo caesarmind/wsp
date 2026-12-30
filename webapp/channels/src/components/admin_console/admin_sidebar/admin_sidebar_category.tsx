@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {isValidElement, type JSX} from 'react';
+﻿import React, {isValidElement, type JSX} from 'react';
 import {NavLink} from 'react-router-dom';
 
 type Props = {

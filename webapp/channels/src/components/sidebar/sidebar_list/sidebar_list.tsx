@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {DragDropContext, Droppable} from '@hello-pangea/dnd';
+﻿import {DragDropContext, Droppable} from '@hello-pangea/dnd';
 import type {DropResult, DragStart, BeforeCapture} from '@hello-pangea/dnd';
 import classNames from 'classnames';
 import debounce from 'lodash/debounce';

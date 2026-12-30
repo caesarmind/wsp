@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChangeEvent, FormEvent, HTMLProps} from 'react';
+﻿import type {ChangeEvent, FormEvent, HTMLProps} from 'react';
 import React, {useRef, useEffect, useCallback, useState} from 'react';
 
 import type {Intersection} from '@workspace/types/utilities';

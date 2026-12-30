@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {takePendingBotToken} from 'components/integrations/bots/bot_pending_token';
+﻿import {takePendingBotToken} from 'components/integrations/bots/bot_pending_token';
 
 import {TestHelper} from 'utils/test_helper';
 

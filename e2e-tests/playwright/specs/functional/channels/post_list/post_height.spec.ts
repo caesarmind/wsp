@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 import type {ServerChannel} from '@workspace/types/channels';
 import type {Team} from '@workspace/types/teams';
 import type {UserProfile} from '@workspace/types/users';

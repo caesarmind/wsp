@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/** Deep, broad interactive payloads for translation benchmarks and complex snapshot tests. */
+﻿/** Deep, broad interactive payloads for translation benchmarks and complex snapshot tests. */
 
 export const WS_BLOCKS_COMPLEX = [
     {

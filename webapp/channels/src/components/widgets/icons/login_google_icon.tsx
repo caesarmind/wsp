@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useIntl} from 'react-intl';
 
 export default function LoginGoggleIcon(props: React.HTMLAttributes<HTMLSpanElement>) {

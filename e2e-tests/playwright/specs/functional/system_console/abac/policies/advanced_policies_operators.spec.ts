@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, navigateToABACPage, runSyncJob, verifyUserInChannel} from '@workspace/playwright-lib';
+﻿import {expect, test, navigateToABACPage, runSyncJob, verifyUserInChannel} from '@workspace/playwright-lib';
 
 import type {CustomProfileAttribute} from '../../../channels/custom_profile_attributes/helpers';
 import {setupCustomProfileAttributeFields} from '../../../channels/custom_profile_attributes/helpers';

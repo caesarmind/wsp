@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import astUtils from 'jsx-ast-utils';
+﻿import astUtils from 'jsx-ast-utils';
 
 export default {
     meta: {

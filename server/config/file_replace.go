@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build !windows
+﻿//go:build !windows
 
 package config
 

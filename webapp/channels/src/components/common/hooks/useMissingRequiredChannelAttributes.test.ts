@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, waitFor} from '@testing-library/react';
+﻿import {act, waitFor} from '@testing-library/react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import type {PropertyField, PropertyValue} from '@workspace/types/properties';

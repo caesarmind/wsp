@@ -1,4 +1,4 @@
-  /api/v4/delivery_tracking/config:
+﻿/api/v4/delivery_tracking/config:
     get:
       summary: Get the post delivery audit logging configuration
       description: |

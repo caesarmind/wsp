@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {BlobServiceClient, StorageSharedKeyCredential} from '@azure/storage-blob';
+﻿import {BlobServiceClient, StorageSharedKeyCredential} from '@azure/storage-blob';
 import {test} from '@playwright/test';
 
 import {

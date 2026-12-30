@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getAccessControlSettings} from 'workspace-redux/selectors/entities/access_control';
+﻿import {getAccessControlSettings} from 'workspace-redux/selectors/entities/access_control';
 import {getConfig} from 'workspace-redux/selectors/entities/general';
 
 import type {GlobalState} from 'types/store';

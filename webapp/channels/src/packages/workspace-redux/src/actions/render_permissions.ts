@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ActionSearchResponse, RenderDecisionIdentifier} from '@workspace/types/render_permissions';
+﻿import type {ActionSearchResponse, RenderDecisionIdentifier} from '@workspace/types/render_permissions';
 
 import {RenderPermissionTypes} from 'workspace-redux/action_types';
 import {forceLogoutIfNecessary} from 'workspace-redux/actions/helpers';

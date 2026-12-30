@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {Children, isValidElement, cloneElement} from 'react';
 
 import CardBody from './card_body';

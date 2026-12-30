@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// The files a run keeps in its working directory, outside the repository.
+﻿// The files a run keeps in its working directory, outside the repository.
 //
 //   plan.json               what plan_translations.mjs decided, read back by finalize.mjs
 //   worklists/<locale>/NN.json  one locale's work, with hints, in slices a

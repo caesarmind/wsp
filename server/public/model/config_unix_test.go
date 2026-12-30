@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build unix
+﻿//go:build unix
 
 package model
 

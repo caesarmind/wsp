@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {memo, useMemo} from 'react';
 import type {MouseEventHandler} from 'react';
 import styled, {css} from 'styled-components';

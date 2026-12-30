@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {SortingState} from '@tanstack/react-table';
+﻿import type {SortingState} from '@tanstack/react-table';
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 

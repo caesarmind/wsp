@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
+﻿import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import {useIntl} from 'react-intl';
 
 import {AlertOutlineIcon, CheckIcon, LightbulbOutlineIcon, OpenInNewIcon} from '@workspace/compass-icons/components';

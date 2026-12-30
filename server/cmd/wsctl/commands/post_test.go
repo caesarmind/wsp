@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -18,7 +16,7 @@ import (
 	"github.com/spf13/viper"
 )
 
-func (s *MmctlUnitTestSuite) TestPostCreateCmdF() {
+func (s *WSCTLUnitTestSuite) TestPostCreateCmdF() {
 	s.Run("create a post with empty text and no files", func() {
 		cmd := &cobra.Command{}
 
@@ -692,7 +690,7 @@ func (s *MmctlUnitTestSuite) TestPostCreateCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestPostListCmdF() {
+func (s *WSCTLUnitTestSuite) TestPostListCmdF() {
 	s.Run("no channel specified", func() {
 		sinceArg := "invalid-date"
 
@@ -806,7 +804,7 @@ func (s *MmctlUnitTestSuite) TestPostListCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestDeletePostsCmdF() {
+func (s *WSCTLUnitTestSuite) TestDeletePostsCmdF() {
 	postID1 := "ux9bxc1b8bf1zdoj1tfu14836e"
 	postID2 := "ux9bxc1b8bf1zdoj1tfu14836f"
 

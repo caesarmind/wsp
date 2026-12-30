@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export enum LogLevel {
+﻿export enum LogLevel {
     Error = 'ERROR',
     Warning = 'WARNING',
     Info = 'INFO',

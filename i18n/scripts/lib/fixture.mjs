@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// A throwaway git repository holding only the files the pipeline reads, for
+﻿// A throwaway git repository holding only the files the pipeline reads, for
 // the tests that drive its commands as a translation run would.
 import {execFileSync, spawnSync} from 'node:child_process';
 import fs from 'node:fs';

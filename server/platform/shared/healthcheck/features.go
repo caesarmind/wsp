@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package healthcheck
+﻿package healthcheck
 
 import "github.com/workspace/workspace/server/public/model"
 

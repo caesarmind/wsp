@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * FileDownloadType represents the type of file download or access being performed.
  */
 export type FileDownloadType = 'file' | 'thumbnail' | 'preview' | 'public';

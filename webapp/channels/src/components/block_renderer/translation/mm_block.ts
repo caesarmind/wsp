@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Native `props.mm_blocks` entries → validated `MmBlock` (same schema; rejects invalid payloads).
+﻿// Native `props.mm_blocks` entries → validated `MmBlock` (same schema; rejects invalid payloads).
 // Future: expand with composite block types (e.g. `actions`) that desugar into base blocks.
 
 import type {

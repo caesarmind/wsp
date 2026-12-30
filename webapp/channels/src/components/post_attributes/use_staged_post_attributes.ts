@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useMemo, useState} from 'react';
+﻿import {useCallback, useMemo, useState} from 'react';
 
 import {isPropertyValueSet} from 'workspace-redux/utils/property_utils';
 

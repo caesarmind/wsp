@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect} from 'react';
+﻿import {useEffect} from 'react';
 import {useSelector, useDispatch} from 'react-redux';
 
 import {savePreferences} from 'workspace-redux/actions/preferences';

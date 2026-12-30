@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import './brand';
+﻿import './brand';
 import './bots';
 import './channel';
 import './cloud';

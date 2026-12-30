@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {TeamMembership} from './teams';
+﻿import type {TeamMembership} from './teams';
 
 export type Session = {
     id: string;

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console autotranslation settings (Site Configuration -> Localization).
  * AT-SC-01: Without EA license, feature discovery is shown.
  * AT-SC-02: With EA license, Auto-translation toggle is visible and off by default.

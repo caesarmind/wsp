@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"github.com/workspace/workspace/server/public/model"
@@ -11,7 +9,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlE2ETestSuite) TestChannelGroupEnableCmd() {
+func (s *WSCTLE2ETestSuite) TestChannelGroupEnableCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	channelName := api4.GenerateTestChannelName()
@@ -82,7 +80,7 @@ func (s *MmctlE2ETestSuite) TestChannelGroupEnableCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestChannelGroupDisableCmd() {
+func (s *WSCTLE2ETestSuite) TestChannelGroupDisableCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	channelName := api4.GenerateTestChannelName()
@@ -159,7 +157,7 @@ func (s *MmctlE2ETestSuite) TestChannelGroupDisableCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestListLdapGroupsCmd() {
+func (s *WSCTLE2ETestSuite) TestListLdapGroupsCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	configForLdap(s.th)
 
@@ -184,7 +182,7 @@ func (s *MmctlE2ETestSuite) TestListLdapGroupsCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestChannelGroupStatusCmd() {
+func (s *WSCTLE2ETestSuite) TestChannelGroupStatusCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	channelName := api4.GenerateTestChannelName()
@@ -237,7 +235,7 @@ func (s *MmctlE2ETestSuite) TestChannelGroupStatusCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestChannelGroupListCmd() {
+func (s *WSCTLE2ETestSuite) TestChannelGroupListCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	channelName := api4.GenerateTestChannelName()
@@ -301,7 +299,7 @@ func (s *MmctlE2ETestSuite) TestChannelGroupListCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestTeamGroupDisableCmd() {
+func (s *WSCTLE2ETestSuite) TestTeamGroupDisableCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	team, _, cleanUpFn := createTestGroupTeam(s)
@@ -341,7 +339,7 @@ func (s *MmctlE2ETestSuite) TestTeamGroupDisableCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestTeamGroupEnableCmd() {
+func (s *WSCTLE2ETestSuite) TestTeamGroupEnableCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	team, _, cleanUpFn := createTestGroupTeam(s)
@@ -377,7 +375,7 @@ func (s *MmctlE2ETestSuite) TestTeamGroupEnableCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestTeamGroupStatusCmd() {
+func (s *WSCTLE2ETestSuite) TestTeamGroupStatusCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	team, _, cleanUpFn := createTestGroupTeam(s)
@@ -435,7 +433,7 @@ func (s *MmctlE2ETestSuite) TestTeamGroupStatusCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestTeamGroupListCmd() {
+func (s *WSCTLE2ETestSuite) TestTeamGroupListCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	team, group, cleanUpFn := createTestGroupTeam(s)
@@ -466,7 +464,7 @@ func (s *MmctlE2ETestSuite) TestTeamGroupListCmd() {
 	})
 }
 
-func createTestGroupTeam(s *MmctlE2ETestSuite) (*model.Team, *model.Group, func()) {
+func createTestGroupTeam(s *WSCTLE2ETestSuite) (*model.Team, *model.Group, func()) {
 	teamName := api4.GenerateTestTeamName()
 	team, appErr := s.th.App.CreateTeam(s.th.Context, &model.Team{
 		Name:             teamName,
@@ -507,7 +505,7 @@ func createTestGroupTeam(s *MmctlE2ETestSuite) (*model.Team, *model.Group, func(
 	return team, group, cleanUpFn
 }
 
-func (s *MmctlE2ETestSuite) TestUserGroupRestoreCmd() {
+func (s *WSCTLE2ETestSuite) TestUserGroupRestoreCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	// create group

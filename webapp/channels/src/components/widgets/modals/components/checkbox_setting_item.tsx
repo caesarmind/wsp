@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ReactNode} from 'react';
+﻿import type {ReactNode} from 'react';
 import React from 'react';
 
 import {Checkbox} from '@workspace/compass-ui/components/checkbox';

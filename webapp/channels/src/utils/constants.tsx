@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable max-lines */
+﻿/* eslint-disable max-lines */
 
 import solarizedDarkCSS from 'highlight.js/styles/base16/solarized-dark.css';
 import solarizedLightCSS from 'highlight.js/styles/base16/solarized-light.css';
@@ -212,7 +210,7 @@ export const TrialPeriodDays = {
 export const suitePluginIds = {
     agents: 'workspace-ai',
     playbooks: 'playbooks',
-    focalboard: 'focalboard',
+    Boards: 'Boards',
 
     apps: 'com.workspace.apps',
     calls: 'com.workspace.calls',

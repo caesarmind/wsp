@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {referencesResourceAttributes} from 'components/admin_console/access_control/editors/shared';
+﻿import {referencesResourceAttributes} from 'components/admin_console/access_control/editors/shared';
 
 // Early feedback only: /cel/check accepts these, and the team policy save is what rejects them.
 // It also keeps a doomed rule from reaching the parent link writes, which run before the save.

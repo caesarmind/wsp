@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Editor} from '@tiptap/react';
+﻿import type {Editor} from '@tiptap/react';
 import React from 'react';
 
 import type {PostType} from '@workspace/types/posts';

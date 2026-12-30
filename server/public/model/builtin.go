@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // NewPointer returns a pointer to the object passed.
 func NewPointer[T any](t T) *T { return new(t) }

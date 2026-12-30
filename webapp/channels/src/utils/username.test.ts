@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isValidBotUsername} from 'utils/utils';
+﻿import {isValidBotUsername} from 'utils/utils';
 
 import {usernameFromDisplayName} from './username';
 

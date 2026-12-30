@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/* eslint-disable formatjs/enforce-placeholders -- Admin request button uses runtime injection for error placeholder */
+﻿/* eslint-disable formatjs/enforce-placeholders -- Admin request button uses runtime injection for error placeholder */
 
 import React from 'react';
 import type {MessageDescriptor} from 'react-intl';

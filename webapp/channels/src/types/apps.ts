@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IntlShape} from 'react-intl';
+﻿import type {IntlShape} from 'react-intl';
 
 import type {AppBinding, AppCallRequest, AppCallResponse, AppContext, AppForm} from '@workspace/types/apps';
 import type {Post} from '@workspace/types/posts';

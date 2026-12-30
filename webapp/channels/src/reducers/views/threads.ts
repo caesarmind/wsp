@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import findKey from 'lodash/findKey';
+﻿import findKey from 'lodash/findKey';
 import {combineReducers} from 'redux';
 
 import {PostTypes, UserTypes} from 'workspace-redux/action_types';

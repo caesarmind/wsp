@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentProps, JSX} from 'react';
+﻿import type {ComponentProps, JSX} from 'react';
 import React, {useCallback} from 'react';
 import {useIntl} from 'react-intl';
 

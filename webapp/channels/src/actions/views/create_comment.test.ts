@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {CommandArgs} from '@workspace/types/integrations';
+﻿import type {CommandArgs} from '@workspace/types/integrations';
 import type {DeepPartial} from '@workspace/types/utilities';
 
 import {

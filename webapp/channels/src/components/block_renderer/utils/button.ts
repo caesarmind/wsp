@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {CSSProperties} from 'react';
+﻿import type {CSSProperties} from 'react';
 
 import type {MmButtonStyle} from '@workspace/types/mm_blocks';
 

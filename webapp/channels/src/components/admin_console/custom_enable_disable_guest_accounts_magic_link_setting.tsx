@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useMemo} from 'react';
+﻿import React, {useCallback, useMemo} from 'react';
 import {defineMessages, FormattedMessage} from 'react-intl';
 
 import type {AdminConfig} from '@workspace/types/config';

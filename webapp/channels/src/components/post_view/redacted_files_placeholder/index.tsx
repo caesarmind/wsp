@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo} from 'react';
+﻿import React, {memo} from 'react';
 import {useIntl} from 'react-intl';
 
 import './redacted_files_placeholder.scss';

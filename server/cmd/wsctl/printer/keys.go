@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package printer
+﻿package printer
 
 // These are the key that aliases
 const (

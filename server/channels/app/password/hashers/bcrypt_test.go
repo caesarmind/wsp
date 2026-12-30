@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package hashers
+﻿package hashers
 
 import (
 	"crypto/rand"

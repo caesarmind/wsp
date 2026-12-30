@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {WebSocketTypes} from 'workspace-redux/action_types';
+﻿import {WebSocketTypes} from 'workspace-redux/action_types';
 import typingReducer from 'workspace-redux/reducers/entities/typing';
 
 import TestHelper from '../../../test/test_helper';

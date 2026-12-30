@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import SystemAnalytics from 'components/analytics/system_analytics';

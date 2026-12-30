@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package i18n
+﻿package i18n
 
 import (
 	"fmt"

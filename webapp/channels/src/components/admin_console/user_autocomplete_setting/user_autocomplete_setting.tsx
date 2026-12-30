@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useRef} from 'react';
+﻿import React, {useCallback, useRef} from 'react';
 
 import type {UserAutocomplete} from '@workspace/types/autocomplete';
 import type {UserProfile} from '@workspace/types/users';

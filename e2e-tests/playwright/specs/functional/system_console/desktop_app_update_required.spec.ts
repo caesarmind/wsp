@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 const MINIMUM_VERSION = '6.0.0';
 const OLD_DESKTOP_VERSION = '5.0.0';

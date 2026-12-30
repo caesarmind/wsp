@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, setWysiwygUserPreference, test, WysiwygEditor} from '@workspace/playwright-lib';
+﻿import {expect, setWysiwygUserPreference, test, WysiwygEditor} from '@workspace/playwright-lib';
 
 const TAGS = {tag: ['@channels', '@wysiwyg_editor']};
 

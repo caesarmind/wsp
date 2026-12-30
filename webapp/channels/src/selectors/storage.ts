@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {GlobalState} from 'types/store';
+﻿import type {GlobalState} from 'types/store';
 
 export const getGlobalItem = <T = any>(state: GlobalState, name: string, defaultValue: T) => {
     const storage = state && state.storage && state.storage.storage;

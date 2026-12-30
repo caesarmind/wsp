@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {z} from 'zod';
+﻿import {z} from 'zod';
 
 const FileInfoSchema = z.object({
     id: z.string(),

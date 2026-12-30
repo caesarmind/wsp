@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useMemo} from 'react';
+﻿import React, {useCallback, useMemo} from 'react';
 import type {KeyboardEventHandler} from 'react';
 import type {StylesConfig} from 'react-select';
 import CreatableSelect from 'react-select/creatable';

@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {TeamTypes, ThreadTypes, PostTypes, ChannelTypes} from 'workspace-redux/action_types';
+﻿import {TeamTypes, ThreadTypes, PostTypes, ChannelTypes} from 'workspace-redux/action_types';
 import deepFreeze from 'workspace-redux/utils/deep_freeze';
 
 import threadsReducer from './index';

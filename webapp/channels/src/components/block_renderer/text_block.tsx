@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {useContext} from 'react';
 
 import type {MmTextBlock} from '@workspace/types/mm_blocks';

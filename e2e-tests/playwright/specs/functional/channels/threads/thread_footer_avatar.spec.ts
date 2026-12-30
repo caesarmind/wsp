@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test, PlaywrightClient4, testConfig} from '@workspace/playwright-lib';
+﻿import {expect, test, PlaywrightClient4, testConfig} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify that thread footer avatars with a broken image URL still render at correct

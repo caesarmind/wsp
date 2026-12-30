@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {JSONContent} from '@tiptap/core';
+﻿import type {JSONContent} from '@tiptap/core';
 import {Editor} from '@tiptap/core';
 import Link from '@tiptap/extension-link';
 import {Markdown} from '@tiptap/markdown';

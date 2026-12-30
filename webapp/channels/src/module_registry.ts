@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const modules: Record<string, unknown> = {};
+﻿const modules: Record<string, unknown> = {};
 
 export const getModule = <T>(name: string) => {
     return modules[name] as T;

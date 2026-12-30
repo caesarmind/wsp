@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package cache_test
+﻿package cache_test
 
 import (
 	"fmt"

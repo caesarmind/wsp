@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PostMetadata, PostPriorityMetadata, PostType} from './posts';
+﻿import type {PostMetadata, PostPriorityMetadata, PostType} from './posts';
 
 export type Draft = {
     create_at: number;

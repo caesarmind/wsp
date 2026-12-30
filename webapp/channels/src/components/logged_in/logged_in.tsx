@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {Redirect} from 'react-router-dom';
 
 import {isAndroid, isIos} from '@workspace/shared/utils/user_agent';

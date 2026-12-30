@@ -8,9 +8,9 @@ We are automatically generating Notice.txt by using first-level dependencies of 
 Sample:
 
 ```
-title: "Workspace Playbooks"
+title: "Workspace Workflows"
 copyright: "©2015-present Workspace, Inc.  All Rights Reserved.  See LICENSE for license information."
-description: "This document includes a list of open source components used in Workspace Playbooks, including those that have been modified."
+description: "This document includes a list of open source components used in Workspace Workflows, including those that have been modified."
 search:
   - "go.mod"
   - "client/go.mod"

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type DeliveryTrackingConfig = {
+﻿export type DeliveryTrackingConfig = {
     Enable: boolean;
     EnableForAllChannels: boolean;
 

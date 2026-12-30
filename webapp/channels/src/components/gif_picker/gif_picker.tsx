@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IGif} from '@giphy/js-types';
+﻿import type {IGif} from '@giphy/js-types';
 import type {SyntheticEvent} from 'react';
 import React, {useCallback, useMemo} from 'react';
 

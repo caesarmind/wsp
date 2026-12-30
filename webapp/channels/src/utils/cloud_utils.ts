@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const FREEMIUM_TO_ENTERPRISE_TRIAL_LENGTH_DAYS = 30;
+﻿export const FREEMIUM_TO_ENTERPRISE_TRIAL_LENGTH_DAYS = 30;
 
 export function daysUntil(end?: number, simulatedCurrentTimeMs?: number) {
     let now = new Date();

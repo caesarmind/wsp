@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Post} from '@workspace/types/posts';
+﻿import type {Post} from '@workspace/types/posts';
 import type {GlobalState} from '@workspace/types/store';
 
 import {getAllChannelStats} from 'workspace-redux/selectors/entities/channels';

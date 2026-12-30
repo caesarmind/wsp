@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {type ConnectedProps, connect} from 'react-redux';
+﻿import {type ConnectedProps, connect} from 'react-redux';
 
 import type {Channel} from '@workspace/types/channels';
 import type {Post} from '@workspace/types/posts';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import EmojiMap from 'utils/emoji_map';
+﻿import EmojiMap from 'utils/emoji_map';
 import * as TextFormatting from 'utils/text_formatting';
 
 const emojiMap = new EmojiMap(new Map());

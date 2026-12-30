@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import IntlProvider from 'components/intl_provider';
 import ThemeProvider from 'components/theme_provider';

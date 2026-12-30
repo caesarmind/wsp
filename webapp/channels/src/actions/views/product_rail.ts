@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PreferenceType} from '@workspace/types/preferences';
+﻿import type {PreferenceType} from '@workspace/types/preferences';
 
 import {PreferenceTypes} from 'workspace-redux/action_types';
 import {savePreferences} from 'workspace-redux/actions/preferences';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// How computePlan decides that one key starts from another key's translation:
+﻿// How computePlan decides that one key starts from another key's translation:
 // a rename, or identical English. Each test plans one webapp locale, de, over
 // trees held in memory: en.json at the baseline commit and now, and de.json.
 import assert from 'node:assert/strict';

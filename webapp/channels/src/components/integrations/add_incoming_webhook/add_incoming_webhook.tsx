@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useCallback, useState} from 'react';
+﻿import React, {memo, useCallback, useState} from 'react';
 import {defineMessages} from 'react-intl';
 
 import type {IncomingWebhook} from '@workspace/types/integrations';

@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Ambient module shims for the probe program: the host editor files import
 // stylesheets as side effects, which webpack handles in the host build. The

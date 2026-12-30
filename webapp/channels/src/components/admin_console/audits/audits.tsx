@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useEffect, useState, memo, useCallback} from 'react';
+﻿import React, {useEffect, useState, memo, useCallback} from 'react';
 import {FormattedMessage, defineMessages} from 'react-intl';
 
 import {RefreshIcon} from '@workspace/compass-icons/components';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Reaction} from '@workspace/types/reactions';
+﻿import type {Reaction} from '@workspace/types/reactions';
 import type {GlobalState} from '@workspace/types/store';
 
 import {TestHelper} from 'utils/test_helper';

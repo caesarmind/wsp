@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {formatAttributeName} from './format_attribute_name';
+﻿import {formatAttributeName} from './format_attribute_name';
 
 describe('formatAttributeName', () => {
     test('snake_case to title case', () => {

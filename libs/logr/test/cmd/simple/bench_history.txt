@@ -1,5 +1,4 @@
-
-Storing Level in sync.Map
+﻿Storing Level in sync.Map
 
 File: simple
 Type: cpu

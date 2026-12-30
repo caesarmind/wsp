@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getCallsMenuItemOtherPlugins} from './call_menu_item_other_plugins';
+﻿import {getCallsMenuItemOtherPlugins} from './call_menu_item_other_plugins';
 
 // host is a detached element holding the markup, as the row renders a plugin's element into one.
 const host = (html = '') => {

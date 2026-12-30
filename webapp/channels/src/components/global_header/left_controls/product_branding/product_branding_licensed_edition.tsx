@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 
 import glyphMap, {ProductChannelsIcon} from '@workspace/compass-icons/components';
 import type {IconGlyphTypes} from '@workspace/compass-icons/IconGlyphs';

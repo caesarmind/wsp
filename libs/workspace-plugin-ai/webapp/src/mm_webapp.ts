@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Host components are read with optional chaining so importing this module
 // never throws where the host does not publish them (older servers, unit tests).

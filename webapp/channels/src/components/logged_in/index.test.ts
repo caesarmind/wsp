@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ClientLicense} from '@workspace/types/config';
+﻿import type {ClientLicense} from '@workspace/types/config';
 
 import mergeObjects from 'packages/workspace-redux/test/merge_objects';
 import TestHelper from 'packages/workspace-redux/test/test_helper';

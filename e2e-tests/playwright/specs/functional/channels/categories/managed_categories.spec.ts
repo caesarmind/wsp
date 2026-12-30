@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, getRandomId, test} from '@workspace/playwright-lib';
+﻿import {expect, getRandomId, test} from '@workspace/playwright-lib';
 
 async function enableManagedCategories(adminClient: any) {
     await adminClient.patchConfig({

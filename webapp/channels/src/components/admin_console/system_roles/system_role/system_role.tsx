@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import difference from 'lodash/difference';
+﻿import difference from 'lodash/difference';
 import uniq from 'lodash/uniq';
 import React, {type JSX} from 'react';
 import {FormattedMessage} from 'react-intl';

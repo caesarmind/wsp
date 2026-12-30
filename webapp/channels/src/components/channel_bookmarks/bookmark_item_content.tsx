@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AnchorHTMLAttributes} from 'react';
+﻿import type {AnchorHTMLAttributes} from 'react';
 import React, {forwardRef, useCallback, useRef} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 import {Link, useHistory} from 'react-router-dom';

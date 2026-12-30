@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Channel, ChannelType} from '@workspace/types/channels';
+﻿import type {Channel, ChannelType} from '@workspace/types/channels';
 import type {PropertyField, PropertyGrant, PropertyPermissionLevel} from '@workspace/types/properties';
 import type {GlobalState} from '@workspace/types/store';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package versions parses version strings reported by external services.
+﻿// Package versions parses version strings reported by external services.
 package versions
 
 import (

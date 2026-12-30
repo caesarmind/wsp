@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, setupFileServer, test} from '@workspace/playwright-lib';
+﻿import {expect, setupFileServer, test} from '@workspace/playwright-lib';
 
 let fileServerUrl: string;
 setupFileServer().then((serverUrl) => {

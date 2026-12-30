@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"os"
@@ -15,7 +13,7 @@ import (
 	"github.com/workspace/workspace/server/public/model"
 )
 
-func (s *MmctlE2ETestSuite) TestPostListCmd() {
+func (s *WSCTLE2ETestSuite) TestPostListCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	var createNewChannelAndPosts = func() (string, *model.Post, *model.Post) {
@@ -111,7 +109,7 @@ func (s *MmctlE2ETestSuite) TestPostListCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestPostCreateCmd() {
+func (s *WSCTLE2ETestSuite) TestPostCreateCmd() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	s.Run("Create a post for System Admin Client", func() {

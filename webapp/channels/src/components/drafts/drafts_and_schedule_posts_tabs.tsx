@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Badge} from '@mui/base';
+﻿import {Badge} from '@mui/base';
 import React, {useCallback, useMemo} from 'react';
 import {FormattedMessage} from 'react-intl';
 import {useSelector} from 'react-redux';

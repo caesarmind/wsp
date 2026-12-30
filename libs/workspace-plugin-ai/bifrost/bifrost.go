@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package bifrost provides a unified LLM interface using the Bifrost gateway library.
 // This package wraps Bifrost to implement the llm.LanguageModel interface, allowing

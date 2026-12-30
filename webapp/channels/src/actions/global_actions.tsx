@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {batchActions} from 'redux-batched-actions';
+﻿import {batchActions} from 'redux-batched-actions';
 
 import type {Channel, ChannelMembership} from '@workspace/types/channels';
 import type {Post, PostType} from '@workspace/types/posts';

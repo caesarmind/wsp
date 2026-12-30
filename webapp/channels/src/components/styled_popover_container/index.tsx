@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import styled from 'styled-components';
+﻿import styled from 'styled-components';
 
 /**
  * This is a styled div that should be used as a container for popovers.

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator} from '@playwright/test';
+﻿import type {Locator} from '@playwright/test';
 import {expect} from '@playwright/test';
 
 import BurnOnReadBadge from './burn_on_read_badge';

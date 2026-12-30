@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import GetPublicLinkModal from 'components/get_public_link_modal/get_public_link_modal';
 

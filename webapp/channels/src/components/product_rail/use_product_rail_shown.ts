@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useSelector} from 'react-redux';
+﻿import {useSelector} from 'react-redux';
 import {useLocation} from 'react-router-dom';
 
 import {isProductRailShown} from 'selectors/views/product_rail';

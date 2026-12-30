@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {GlobalState} from '@workspace/types/store';
+﻿import type {GlobalState} from '@workspace/types/store';
 
 import {getConfig, getLicense} from 'workspace-redux/selectors/entities/general';
 

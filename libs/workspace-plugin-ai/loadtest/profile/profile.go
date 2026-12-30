@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Package profile defines the load-test mock LLM profile: its defaults,
 // operator-JSON overlay parsing, and validation. It is a leaf package so that

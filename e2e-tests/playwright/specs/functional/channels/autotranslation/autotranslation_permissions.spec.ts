@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {SystemConsolePage} from '@workspace/playwright-lib';
+﻿import type {SystemConsolePage} from '@workspace/playwright-lib';
 import {
     enableAutotranslationConfig,
     disableAutotranslationConfig,

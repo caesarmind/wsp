@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MmImageBlock} from '@workspace/types/mm_blocks';
+﻿import type {MmImageBlock} from '@workspace/types/mm_blocks';
 
 import {WS_IMAGE_ALIGN_JUSTIFY, WS_IMAGE_SIZE_CAPS, resolveMmImageCaps} from './image';
 

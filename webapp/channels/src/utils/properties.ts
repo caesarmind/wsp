@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField} from '@workspace/types/properties';
+﻿import type {PropertyField} from '@workspace/types/properties';
 import type {PropertyFieldOwner, UserPropertyField} from '@workspace/types/properties_user';
 
 /**

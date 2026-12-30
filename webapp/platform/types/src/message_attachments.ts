@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isPostAction, type PostAction} from './integration_actions';
+﻿import {isPostAction, type PostAction} from './integration_actions';
 import {isArrayOf} from './utilities';
 
 export type MessageAttachment = {

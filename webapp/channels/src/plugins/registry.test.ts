@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createStore} from 'redux';
+﻿import {createStore} from 'redux';
 
 import reducerRegistry from 'workspace-redux/store/reducer_registry';
 

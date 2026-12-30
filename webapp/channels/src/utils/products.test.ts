@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ProductComponent} from 'types/store/plugins';
+﻿import type {ProductComponent} from 'types/store/plugins';
 
 import {
     isTeamScopedProduct,

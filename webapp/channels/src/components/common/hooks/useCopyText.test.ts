@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, renderHook} from '@testing-library/react';
+﻿import {act, renderHook} from '@testing-library/react';
 
 import useCopyText from './useCopyText';
 

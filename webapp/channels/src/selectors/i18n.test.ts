@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {DeepPartial} from '@workspace/types/utilities';
+﻿import type {DeepPartial} from '@workspace/types/utilities';
 
 import {General} from 'workspace-redux/constants';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — Global Attributes listing resource type filter.
  * Options: All, then Users, Channels and Posts as far as the server offers them. A template matches a
  * resource type when it has a live linked field of that type; an unlinked field matches its own type.

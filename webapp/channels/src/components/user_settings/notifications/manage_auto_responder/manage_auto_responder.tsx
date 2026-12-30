@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import type {ChangeEvent} from 'react';
 import {defineMessage, FormattedMessage} from 'react-intl';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package plugin
+﻿package plugin
 
 // Context passes through metadata about the request or hook event.
 // For requests this is built in app/plugin_requests.go

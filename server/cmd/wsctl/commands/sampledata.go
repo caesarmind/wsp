@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//nolint:gosec
+﻿//nolint:gosec
 package commands
 
 import (

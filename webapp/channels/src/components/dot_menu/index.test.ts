@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {TeamTypes, WebSocketTypes} from 'workspace-redux/action_types';
+﻿import {TeamTypes, WebSocketTypes} from 'workspace-redux/action_types';
 
 import configureStore from 'store';
 

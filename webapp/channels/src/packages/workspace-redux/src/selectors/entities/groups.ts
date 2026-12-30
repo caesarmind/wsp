@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {Group} from '@workspace/types/groups';
+﻿import type {Group} from '@workspace/types/groups';
 import {GroupSource} from '@workspace/types/groups';
 import type {GlobalState} from '@workspace/types/store';
 

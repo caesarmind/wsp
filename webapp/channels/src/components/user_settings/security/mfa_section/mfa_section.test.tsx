@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-jest.mock('utils/browser_history');
+﻿jest.mock('utils/browser_history');
 
 import React from 'react';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {within} from '@testing-library/react';
+﻿import {within} from '@testing-library/react';
 import merge from 'lodash/merge';
 import React from 'react';
 

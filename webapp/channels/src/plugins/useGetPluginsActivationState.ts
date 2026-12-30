@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useSelector} from 'react-redux';
+﻿import {useSelector} from 'react-redux';
 
 import {suitePluginIds} from 'utils/constants';
 import {useProducts} from 'utils/products';
@@ -15,7 +13,7 @@ export const useGetPluginsActivationState = () => {
     if (pluginProducts) {
         playbooksProductEnabled = pluginProducts.some((product) => product.pluginId === suitePluginIds.playbooks);
     }
-    const boardsPlugin = pluginsList.focalboard;
+    const boardsPlugin = pluginsList.Boards;
     const playbooksPlugin = pluginsList.playbooks;
 
     return {boardsPlugin: Boolean(boardsPlugin), playbooksPlugin: Boolean(playbooksPlugin), playbooksProductEnabled};

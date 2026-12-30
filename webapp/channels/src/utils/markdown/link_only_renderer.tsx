@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getScheme} from 'utils/url';
+﻿import {getScheme} from 'utils/url';
 
 import RemoveMarkdown from './remove_markdown';
 

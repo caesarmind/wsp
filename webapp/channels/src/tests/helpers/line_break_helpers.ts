@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @module lineBreakHelpers
  * consolidate testing of similar behavior across components
  */

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createPluginErrorLog} from './plugin_error_log';
+﻿import {createPluginErrorLog} from './plugin_error_log';
 
 describe('utils/createPluginErrorLog', () => {
     let consoleSpy: jest.SpyInstance;

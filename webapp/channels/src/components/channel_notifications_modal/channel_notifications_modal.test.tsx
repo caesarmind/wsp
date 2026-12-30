@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {ChannelMembership} from '@workspace/types/channels';
 import type {UserNotifyProps} from '@workspace/types/users';

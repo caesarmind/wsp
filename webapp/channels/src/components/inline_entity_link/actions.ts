@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getChannelByNameAndTeamName} from 'workspace-redux/actions/channels';
+﻿import {getChannelByNameAndTeamName} from 'workspace-redux/actions/channels';
 import {getTeamByName} from 'workspace-redux/selectors/entities/teams';
 import {getCurrentUserId} from 'workspace-redux/selectors/entities/users';
 

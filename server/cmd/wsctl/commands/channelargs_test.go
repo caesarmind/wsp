@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -12,7 +10,7 @@ import (
 	"github.com/workspace/workspace/server/public/model"
 )
 
-func (s *MmctlUnitTestSuite) TestGetChannelArgs() {
+func (s *WSCTLUnitTestSuite) TestGetChannelArgs() {
 	s.Run("channel not found", func() {
 		notFoundChannel := "notfoundchannel"
 		notFoundErr := errors.New("channel not found")
@@ -113,7 +111,7 @@ func (s *MmctlUnitTestSuite) TestGetChannelArgs() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestGetChannelFromArg_PrefersIdWhenChannelPartLooksLikeId() {
+func (s *WSCTLUnitTestSuite) TestGetChannelFromArg_PrefersIdWhenChannelPartLooksLikeId() {
 	resolvers := []struct {
 		name string
 		call func(arg string) (*model.Channel, error)

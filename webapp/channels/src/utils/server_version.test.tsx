@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isServerVersionGreaterThanOrEqualTo} from 'utils/server_version';
+﻿import {isServerVersionGreaterThanOrEqualTo} from 'utils/server_version';
 
 describe('utils/server_version/isServerVersionGreaterThanOrEqualTo', () => {
     test('should consider two empty versions as equal', () => {

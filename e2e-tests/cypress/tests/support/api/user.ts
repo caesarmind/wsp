@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserAccessToken, UserProfile} from '@workspace/types/users';
+﻿import type {UserAccessToken, UserProfile} from '@workspace/types/users';
 import authenticator from 'authenticator';
 
 import {getRandomId, newTestPassword} from '../../utils';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import marked from 'marked';
+﻿import marked from 'marked';
 
 import {createSelector} from 'workspace-redux/selectors/create_selector';
 import {getAutolinkedUrlSchemes, getConfig} from 'workspace-redux/selectors/entities/general';

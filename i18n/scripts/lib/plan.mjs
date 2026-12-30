@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Work out, per locale, what a translation run has to do. It reads through a
+﻿// Work out, per locale, what a translation run has to do. It reads through a
 // tree, so it can run over the working tree, as plan_translations.mjs does, or over the
 // commit a run started from, to re-derive what that run was allowed to change.
 //

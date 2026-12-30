@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {History} from 'history';
+﻿import type {History} from 'history';
 
 import type {Channel} from '@workspace/types/channels';
 import type {GlobalState} from '@workspace/types/store';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import classNames from 'classnames';
+﻿import classNames from 'classnames';
 import React, {useContext, useMemo} from 'react';
 
 import type {MmField, MmFieldsBlock} from '@workspace/types/mm_blocks';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, useCallback} from 'react';
+﻿import React, {memo, useCallback} from 'react';
 
 import type {Channel} from '@workspace/types/channels';
 import type {PreferenceType} from '@workspace/types/preferences';

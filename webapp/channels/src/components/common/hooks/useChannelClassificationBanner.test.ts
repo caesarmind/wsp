@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as ReactRedux from 'react-redux';
+﻿import * as ReactRedux from 'react-redux';
 
 import type {PropertyField, PropertyValue} from '@workspace/types/properties';
 

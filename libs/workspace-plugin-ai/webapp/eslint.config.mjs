@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 import js from '@eslint/js';
 import typescriptPlugin from '@typescript-eslint/eslint-plugin';
@@ -68,7 +67,6 @@ export default defineConfig([
                 {
                     source: 'string',
                     style: 'line',
-                    content: 'Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.\nSee LICENSE.txt for license information.',
                     trailingNewlines: 2,
                 },
             ],

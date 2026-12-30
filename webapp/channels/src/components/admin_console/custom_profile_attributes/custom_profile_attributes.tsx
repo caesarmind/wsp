@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// This component implements the "User Attributes" admin UI, formerly known as
+﻿// This component implements the "User Attributes" admin UI, formerly known as
 // "Custom Profile Attributes" (CPA). Internal identifiers retain the old
 // naming for backward compatibility. See WS-68235.
 

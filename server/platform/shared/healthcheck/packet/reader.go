@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package packet builds a healthcheck.Snapshot from a Support Packet. It depends only on
+﻿// Package packet builds a healthcheck.Snapshot from a Support Packet. It depends only on
 // public/model and the healthcheck package, so wsctl can evaluate a packet with no server.
 package packet
 

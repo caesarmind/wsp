@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {fireEvent} from '@testing-library/react';
+﻿import {fireEvent} from '@testing-library/react';
 import React, {useRef} from 'react';
 
 import {renderWithContext} from 'tests/react_testing_utils';

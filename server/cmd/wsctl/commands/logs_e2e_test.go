@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"bytes"
@@ -47,7 +45,7 @@ func (c *queriedClient) QueryLogs(ctx context.Context, page, perPage int, filter
 	return c.Client.QueryLogs(ctx, page, perPage, filter)
 }
 
-func (s *MmctlE2ETestSuite) TestlogsCmdF() {
+func (s *WSCTLE2ETestSuite) TestlogsCmdF() {
 	s.SetupTestHelper().InitBasic(s.T())
 
 	// logMarker writes a message only this test logs, and waits until the log file holds it

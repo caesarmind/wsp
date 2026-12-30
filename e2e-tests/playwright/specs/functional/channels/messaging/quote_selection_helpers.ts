@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator} from '@playwright/test';
+﻿import type {Locator} from '@playwright/test';
 
 /**
  * Selects `phrase` inside the given post message by dragging the mouse over it, like a user does,

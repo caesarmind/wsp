@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {execFile} from 'node:child_process';
+﻿import {execFile} from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import {promisify} from 'node:util';

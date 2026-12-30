@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 test('team selector should not be visible if user belongs to only one team', async ({pw}) => {
     // # Create a user with only one team

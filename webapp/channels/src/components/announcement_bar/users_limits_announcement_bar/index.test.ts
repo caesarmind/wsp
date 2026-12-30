@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {shouldShowCriticalBanner, shouldShowWarningBanner} from './index';
+﻿import {shouldShowCriticalBanner, shouldShowWarningBanner} from './index';
 import type {ShouldShowingUserLimitsAnnouncementBarProps} from './index';
 
 describe('shouldShowCriticalBanner', () => {

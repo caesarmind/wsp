@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Fixed seed data shared across separate upgrade-from and upgrade-to processes (see `seeder`).
+﻿// Fixed seed data shared across separate upgrade-from and upgrade-to processes (see `seeder`).
 
 import fs from 'node:fs';
 import path from 'node:path';

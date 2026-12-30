@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {FormattedMessage} from 'react-intl';
 
 import RequestButton from 'components/admin_console/request_button/request_button';

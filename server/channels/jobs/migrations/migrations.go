@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package migrations
+﻿package migrations
 
 import (
 	"net/http"

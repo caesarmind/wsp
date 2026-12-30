@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective Sync Job Details modal shows per-team added/removed counts and the mass-removal warning
  * @reference WS-69100
  */

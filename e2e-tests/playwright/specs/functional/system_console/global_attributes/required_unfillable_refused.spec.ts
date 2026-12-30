@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * A channel attribute can't be Required while channel creators can't set its
  * value: new channels would be created without it, so the server refuses the
  * save and the System Console shows why.

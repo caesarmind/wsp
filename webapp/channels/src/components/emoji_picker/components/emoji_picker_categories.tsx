@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo} from 'react';
+﻿import React, {memo} from 'react';
 import type {KeyboardEvent} from 'react';
 
 import type {EmojiCategory} from '@workspace/types/emojis';

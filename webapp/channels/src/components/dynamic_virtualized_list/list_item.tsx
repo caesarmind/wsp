@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ReactNode} from 'react';
+﻿import type {ReactNode} from 'react';
 import React, {memo, useLayoutEffect, useRef} from 'react';
 
 import {roundItemHeight} from './item_height';

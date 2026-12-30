@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getName} from 'country-list';
+﻿import {getName} from 'country-list';
 import React from 'react';
 import {useIntl} from 'react-intl';
 

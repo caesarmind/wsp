@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ScheduledPost} from '@workspace/types/schedule_post';
+﻿import type {ScheduledPost} from '@workspace/types/schedule_post';
 
 import {PostTypes} from 'utils/constants';
 

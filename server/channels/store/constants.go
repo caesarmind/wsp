@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package store
+﻿package store
 
 const (
 	ChannelExistsError = "store.sql_channel.save_channel.exists.app_error"

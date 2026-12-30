@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {IntlShape} from 'react-intl';
+﻿import type {IntlShape} from 'react-intl';
 import {defineMessages} from 'react-intl';
 
 import type {ScheduledPostErrorCode} from '@workspace/types/schedule_post';

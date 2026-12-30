@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyField} from '@workspace/types/properties';
+﻿import type {PropertyField} from '@workspace/types/properties';
 
 import {GeneralTypes} from 'workspace-redux/action_types';
 import {Client4} from 'workspace-redux/client';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Entry point for the Interactive Messages framework.
+﻿// Entry point for the Interactive Messages framework.
 //
 // Reads a post's props, detects the payload format, runs the Translation Layer,
 // and renders the result via the Block Renderer. Action dispatch delegates to

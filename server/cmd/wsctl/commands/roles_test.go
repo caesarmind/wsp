@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -15,7 +13,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestMakeAdminCmd() {
+func (s *WSCTLUnitTestSuite) TestMakeAdminCmd() {
 	s.Run("Add admin privileges to user", func() {
 		printer.Clean()
 
@@ -119,7 +117,7 @@ func (s *MmctlUnitTestSuite) TestMakeAdminCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestMakeMemberCmd() {
+func (s *WSCTLUnitTestSuite) TestMakeMemberCmd() {
 	s.Run("Remove admin privileges for admin", func() {
 		printer.Clean()
 

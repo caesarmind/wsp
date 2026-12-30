@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // PostAttributesPropertyGroupName is the property group for generic post attributes. Core Post
 // Attributes live in the access_control group instead.

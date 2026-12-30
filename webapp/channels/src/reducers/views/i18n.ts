@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {combineReducers} from 'redux';
+﻿import {combineReducers} from 'redux';
 
 import {ActionTypes} from 'utils/constants';
 

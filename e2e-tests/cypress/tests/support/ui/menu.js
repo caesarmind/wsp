@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const SYSTEM_CONSOLE_MAIN_MENU = 'System Console Menu';
+﻿const SYSTEM_CONSOLE_MAIN_MENU = 'System Console Menu';
 
 function openMenu(name, item) {
     const menu = () => cy.findByRole('button', {name}).should('be.visible');

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package cache
+﻿package cache
 
 import (
 	"context"

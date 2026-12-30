@@ -1,4 +1,4 @@
-// Copyright 2017 The Sqlite Authors. All rights reserved.
+﻿// Copyright 2017 The Sqlite Authors. All rights reserved.
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
@@ -470,8 +470,6 @@ func (s *stmt) Close() (err error) {
 }
 
 // Exec executes a query that doesn't return rows, such as an INSERT or UPDATE.
-//
-//
 // Deprecated: Drivers should implement StmtExecContext instead (or
 // additionally).
 func (s *stmt) Exec(args []driver.Value) (driver.Result, error) { //TODO StmtExecContext

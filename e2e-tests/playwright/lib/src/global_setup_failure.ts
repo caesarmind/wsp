@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as fs from 'node:fs';
+﻿import * as fs from 'node:fs';
 import * as path from 'node:path';
 
 /**

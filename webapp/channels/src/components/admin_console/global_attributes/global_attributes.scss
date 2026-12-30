@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-.GlobalAttributes__root {
+﻿.GlobalAttributes__root {
     // AdminHeader is normally a fixed 64px single-line bar (see _admin-console.scss's
     // `height: 64px; flex: 0 0 64px;`); this page needs a second line for the subtitle,
     // so it grows to the design spec's 90px instead. `height: auto` is required here —

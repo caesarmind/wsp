@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Imported first by every script, to choose the repository it works on before
+﻿// Imported first by every script, to choose the repository it works on before
 // lib/catalogs.mjs reads that repository's i18n/config.json:
 //
 //   --project <path>  another project the pipeline translates, such as a

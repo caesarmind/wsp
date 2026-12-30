@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package pluginapi_test
+﻿package pluginapi_test
 
 import (
 	"github.com/workspace/workspace/server/public/model"

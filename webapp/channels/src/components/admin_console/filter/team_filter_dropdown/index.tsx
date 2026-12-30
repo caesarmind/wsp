@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {connect, type ConnectedProps} from 'react-redux';
+﻿import {connect, type ConnectedProps} from 'react-redux';
 
 import {getTeams, searchTeams} from 'workspace-redux/actions/teams';
 

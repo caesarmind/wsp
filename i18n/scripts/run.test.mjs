@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Each test drives the scripts as a translation run would, in a throwaway git
+﻿// Each test drives the scripts as a translation run would, in a throwaway git
 // repository holding only the files they read.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

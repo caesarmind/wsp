@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Asserts that an item in the channel sidebar is not unread.
+﻿// Asserts that an item in the channel sidebar is not unread.
 export function beRead(items: JQuery<HTMLElement>) {
     expect(items).to.have.length(1);
     expect(items[0].className).to.not.match(/unread-title/);

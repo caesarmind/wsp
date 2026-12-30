@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getCurrentUser, getCurrentUserId} from 'workspace-redux/selectors/entities/common';
+﻿import {getCurrentUser, getCurrentUserId} from 'workspace-redux/selectors/entities/common';
 import {getCurrentTeamId, getTeam} from 'workspace-redux/selectors/entities/teams';
 
 import {getTeamRedirectChannelIfIsAccesible} from 'actions/global_actions';

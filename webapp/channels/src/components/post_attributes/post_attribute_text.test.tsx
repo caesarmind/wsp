@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {FieldType, PropertyField, PropertyValue} from '@workspace/types/properties';
 import type {DeepPartial} from '@workspace/types/utilities';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Store} from 'redux';
+﻿import type {Store} from 'redux';
 
 import store from 'stores/redux_store';
 

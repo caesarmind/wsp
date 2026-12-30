@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package wsapi
+﻿package wsapi
 
 import (
 	"net/http"

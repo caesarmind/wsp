@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useState} from 'react';
+﻿import {useState} from 'react';
 import {useDispatch} from 'react-redux';
 
 import type {Channel} from '@workspace/types/channels';

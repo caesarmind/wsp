@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {installIsolatedFrameFirewall, resetIsolatedFrameFirewall} from 'utils/isolated_frame_firewall';
+﻿import {installIsolatedFrameFirewall, resetIsolatedFrameFirewall} from 'utils/isolated_frame_firewall';
 
 import {publishedIsolatedFrameUtils} from './published_isolated_frames';
 

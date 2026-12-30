@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * E2E tests for WS-64357 in the Membership Policy editor.
  *
  * A rule value containing a quote character (e.g. the apostrophe in

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import MuiPopover from '@mui/material/Popover';
+﻿import MuiPopover from '@mui/material/Popover';
 import React, {useCallback, useEffect, useRef} from 'react';
 import {defineMessages, FormattedMessage, useIntl} from 'react-intl';
 import type {MessageDescriptor} from 'react-intl';

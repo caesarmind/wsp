@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {LockProfileFieldsSetting} from '@workspace/types/config';
+﻿import type {LockProfileFieldsSetting} from '@workspace/types/config';
 import type {MemberInviteProfile} from '@workspace/types/teams';
 import type {UserProfile} from '@workspace/types/users';
 

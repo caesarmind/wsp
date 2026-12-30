@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {createSelector} from 'workspace-redux/selectors/create_selector';
+﻿import {createSelector} from 'workspace-redux/selectors/create_selector';
 import {
     isCollapsedThreadsEnabled,
 } from 'workspace-redux/selectors/entities/preferences';

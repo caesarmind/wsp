@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PopoverOrigin} from '@mui/material/Popover';
+﻿import type {PopoverOrigin} from '@mui/material/Popover';
 import {useCallback, useState} from 'react';
 
 // Keeps the host popover mounted while Compass plays its scale-and-fade exit.

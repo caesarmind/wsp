@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import {ShortcutKeyVariant} from '@workspace/shared/components/shortcut_key';
 

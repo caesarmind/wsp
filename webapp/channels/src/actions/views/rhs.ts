@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import debounce from 'lodash/debounce';
+﻿import debounce from 'lodash/debounce';
 import type {AnyAction} from 'redux';
 import {batchActions} from 'redux-batched-actions';
 

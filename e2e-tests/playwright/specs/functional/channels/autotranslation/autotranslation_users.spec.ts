@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {
+﻿import {
     disableAutotranslationConfig,
     enableAutotranslationConfig,
     enableChannelAutotranslation,

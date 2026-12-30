@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ServerError} from './errors';
+﻿import type {ServerError} from './errors';
 import type {UserProfile} from './users';
 import type {RelationOneToOne} from './utilities';
 

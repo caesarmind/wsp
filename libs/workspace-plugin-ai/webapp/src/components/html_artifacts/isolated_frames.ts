@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Any frame can post a message to the Workspace window, and every `message`
 // listener there receives it: the artifact's sandbox does not stop it. On

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // EntitiesDisabledError is the AppError id returned by the entity registration
 // API when the feature is off. A plugin that sees it keeps its own behavior.

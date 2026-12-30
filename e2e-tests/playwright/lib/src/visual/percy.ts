@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import percySnapshot from '@percy/playwright';
+﻿import percySnapshot from '@percy/playwright';
 
 import {testConfig} from '@/test_config';
 import type {TestArgs} from '@/types';

@@ -1,5 +1,4 @@
-﻿// See LICENSE.txt for license information.
-package commands
+﻿package commands
 
 import (
 	"github.com/spf13/cobra"
@@ -7,7 +6,7 @@ import (
 	"github.com/workspace/workspace/server/v8/cmd/wsctl/printer"
 )
 
-func (s *MmctlUnitTestSuite) TestVersionCmd() {
+func (s *WSCTLUnitTestSuite) TestVersionCmd() {
 	printer.Clean()
 	printer.SetFormat(printer.FormatPlain)
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {WebSocketMessages} from '@workspace/client';
+﻿import type {WebSocketMessages} from '@workspace/client';
 
 import {PostTypes} from 'workspace-redux/action_types';
 import {getCurrentUserId} from 'workspace-redux/selectors/entities/users';

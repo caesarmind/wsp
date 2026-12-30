@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-type Point = {
+﻿type Point = {
     height: number;
     width: number;
 };

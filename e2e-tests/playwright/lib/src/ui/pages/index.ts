@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import ChannelsPage from './channels';
+﻿import ChannelsPage from './channels';
 import CustomEmojiPage from './custom_emoji';
 import KeycloakLoginPage from './keycloak_login';
 import LandingLoginPage from './landing_login';

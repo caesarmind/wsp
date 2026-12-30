@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 
 import TrialBenefitsModalStepMore from './trial_benefits_modal_step_more';
 

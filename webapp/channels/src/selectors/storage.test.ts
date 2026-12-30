@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import * as Selectors from 'selectors/storage';
+﻿import * as Selectors from 'selectors/storage';
 
 import type {GlobalState} from 'types/store';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-const config = {
+﻿const config = {
     presets: [
         ['@babel/preset-env', {
             targets: {

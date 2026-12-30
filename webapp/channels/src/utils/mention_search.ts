@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {UserMentionKey} from 'workspace-redux/selectors/entities/users';
+﻿import type {UserMentionKey} from 'workspace-redux/selectors/entities/users';
 
 import {ID_PATH_REGEX} from 'utils/path';
 import {getCurrentMomentForTimezone} from 'utils/timezone';

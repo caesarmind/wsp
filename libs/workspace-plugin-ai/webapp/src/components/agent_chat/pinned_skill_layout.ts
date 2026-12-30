@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // A pinned skill is an index into the prompts, or 'more' for the "+N" chip.
 export type PinnedSkillEntry = number | 'more';

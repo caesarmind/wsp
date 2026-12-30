@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MessageAttachment} from './message_attachments';
+﻿import type {MessageAttachment} from './message_attachments';
 import type {IDMappedObjects} from './utilities';
 
 export type IncomingWebhook = {

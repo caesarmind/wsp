@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import AdminDefinition from './admin_definition';
+﻿import AdminDefinition from './admin_definition';
 import type {AdminDefinitionSettingInput} from './types';
 
 describe('AdminDefinition - DCR Redirect URI Allowlist', () => {

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect, useState} from 'react';
+﻿import {useEffect, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 
 import type {Subscription} from '@workspace/types/cloud';

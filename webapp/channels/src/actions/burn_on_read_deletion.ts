@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {PostTypes} from 'workspace-redux/action_types';
+﻿import {PostTypes} from 'workspace-redux/action_types';
 import {forceLogoutIfNecessary} from 'workspace-redux/actions/helpers';
 import {Client4} from 'workspace-redux/client';
 import {getPost} from 'workspace-redux/selectors/entities/posts';

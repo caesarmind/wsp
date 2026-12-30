@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -15,7 +13,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestBotCreateCmd() {
+func (s *WSCTLUnitTestSuite) TestBotCreateCmd() {
 	s.Run("Should create a bot", func() {
 		printer.Clean()
 
@@ -152,7 +150,7 @@ func (s *MmctlUnitTestSuite) TestBotCreateCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestBotUpdateCmd() {
+func (s *WSCTLUnitTestSuite) TestBotUpdateCmd() {
 	s.Run("Should update a bot", func() {
 		printer.Clean()
 
@@ -242,7 +240,7 @@ func (s *MmctlUnitTestSuite) TestBotUpdateCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestBotListCmd() {
+func (s *WSCTLUnitTestSuite) TestBotListCmd() {
 	s.Run("Should list correctly all", func() {
 		printer.Clean()
 		botArg := "a-bot"
@@ -442,7 +440,7 @@ func (s *MmctlUnitTestSuite) TestBotListCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestBotDisableCmd() {
+func (s *WSCTLUnitTestSuite) TestBotDisableCmd() {
 	s.Run("Should disable a bot", func() {
 		printer.Clean()
 
@@ -522,7 +520,7 @@ func (s *MmctlUnitTestSuite) TestBotDisableCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestBotEnableCmd() {
+func (s *WSCTLUnitTestSuite) TestBotEnableCmd() {
 	s.Run("Should enable a bot", func() {
 		printer.Clean()
 
@@ -602,7 +600,7 @@ func (s *MmctlUnitTestSuite) TestBotEnableCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestBotAssignCmd() {
+func (s *WSCTLUnitTestSuite) TestBotAssignCmd() {
 	s.Run("Should assign a bot", func() {
 		printer.Clean()
 

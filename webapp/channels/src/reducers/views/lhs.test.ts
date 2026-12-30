@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {TeamTypes} from 'workspace-redux/action_types';
+﻿import {TeamTypes} from 'workspace-redux/action_types';
 
 import lhsReducer from 'reducers/views/lhs';
 

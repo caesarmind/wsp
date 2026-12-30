@@ -1,3 +1,1 @@
-﻿// See LICENSE.txt for license information.
-
-export {default} from './channel_popout';
+﻿export {default} from './channel_popout';

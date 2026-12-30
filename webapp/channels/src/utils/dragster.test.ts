@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import dragster from './dragster';
+﻿import dragster from './dragster';
 
 describe('utils.dragster', () => {
     let div: HTMLElement;

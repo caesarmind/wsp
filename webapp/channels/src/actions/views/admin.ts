@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ServerError} from '@workspace/types/errors';
+﻿import type {ServerError} from '@workspace/types/errors';
 import type {UserReportOptions, UserReport, UserReportFilter} from '@workspace/types/reports';
 
 import {logError} from 'workspace-redux/actions/errors';

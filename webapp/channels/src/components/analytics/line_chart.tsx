@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChartOptions} from 'chart.js';
+﻿import type {ChartOptions} from 'chart.js';
 import Chart from 'chart.js/auto';
 import deepEqual from 'fast-deep-equal';
 import React, {type JSX} from 'react';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ReactNode} from 'react';
+﻿import type {ReactNode} from 'react';
 import React, {useEffect} from 'react';
 
 import {isGuest} from 'workspace-redux/utils/user_utils';

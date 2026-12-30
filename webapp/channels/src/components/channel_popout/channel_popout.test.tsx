@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {MemoryRouter, Route} from 'react-router-dom';
 
 import {fetchMyCategories} from 'workspace-redux/actions/channel_categories';

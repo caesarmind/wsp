@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Boolean function to check if a server version is greater than another.
  *
  * currentVersion: The server version being checked

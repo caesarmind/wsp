@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective E2E tests for Team Settings - Access Tab discoverability (Public/Private cards)
  * @reference WS-69100
  */

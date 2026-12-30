@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {memo, type JSX} from 'react';
+﻿import React, {memo, type JSX} from 'react';
 import {useIntl} from 'react-intl';
 
 import {EyeOutlineIcon} from '@workspace/compass-icons/components';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build e2e
+﻿//go:build e2e
 
 package commands
 

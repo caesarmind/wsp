@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// release_lifecycle_generator adds the release lifecycle entry for a new version to
+﻿// release_lifecycle_generator adds the release lifecycle entry for a new version to
 // public/model/version_lifecycle.go, with its EOL date and ESR status set by the release cadence.
 package main
 

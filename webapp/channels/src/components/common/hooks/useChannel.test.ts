@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import nock from 'nock';
+﻿import nock from 'nock';
 import * as ReactRedux from 'react-redux';
 
 import {Client4} from 'workspace-redux/client';

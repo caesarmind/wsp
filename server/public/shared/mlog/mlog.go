@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package mlog provides a simple wrapper around Logr.
+﻿// Package mlog provides a simple wrapper around Logr.
 package mlog
 
 import (

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Custom formatjs formatter for src/i18n/en.json
  *
  * Each entry pairs the `defaultMessage` with a `description` explaining where

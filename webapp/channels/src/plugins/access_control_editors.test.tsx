@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {Suspense} from 'react';
+﻿import React, {Suspense} from 'react';
 
 import type {CELEditorProps} from 'components/admin_console/access_control/editors/cel_editor/editor';
 import type {TableEditorProps} from 'components/admin_console/access_control/editors/table_editor/table_editor';

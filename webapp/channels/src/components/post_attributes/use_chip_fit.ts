@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState} from 'react';
+﻿import {useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState} from 'react';
 import {flushSync} from 'react-dom';
 
 import {useLatest} from 'hooks/useLatest';

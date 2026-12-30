@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package httpservice
+﻿package httpservice
 
 import (
 	"net/http"

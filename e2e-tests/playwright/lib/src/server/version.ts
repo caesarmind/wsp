@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {execFile} from 'node:child_process';
+﻿import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 
 import {restartWorkspaceContainer} from '../containers/stack';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentType} from 'react';
+﻿import type {ComponentType} from 'react';
 import type {MessageDescriptor} from 'react-intl';
 
 import type {EmojiCategory, Emoji, SystemEmoji, CustomEmoji} from '@workspace/types/emojis';

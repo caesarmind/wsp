@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback} from 'react';
+﻿import React, {useCallback} from 'react';
 import {useIntl} from 'react-intl';
 
 import ConfirmModal from 'components/confirm_modal';

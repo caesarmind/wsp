@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useCallback, useEffect, useMemo, useState} from 'react';
+﻿import {useCallback, useEffect, useMemo, useState} from 'react';
 
 import {assignmentFallbackLabels, computeAssignmentPrefetch} from './assignment_prefetch';
 import {clearPropertyFieldOptionWalk, pageAllAccessControlFieldOptions} from './page_all_access_control_field_options';

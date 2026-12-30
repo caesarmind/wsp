@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Store} from 'redux';
+﻿import type {Store} from 'redux';
 
 import type {UserAutocomplete} from '@workspace/types/autocomplete';
 import type {Channel} from '@workspace/types/channels';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {type AxiosResponse} from 'axios';
+﻿import {type AxiosResponse} from 'axios';
 
 import type {ChainableT} from '../types';
 

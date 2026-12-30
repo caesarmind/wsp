@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import AbstractOAuthApp from 'components/integrations/abstract_oauth_app';
 

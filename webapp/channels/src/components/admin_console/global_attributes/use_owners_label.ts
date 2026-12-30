@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {defineMessages, useIntl} from 'react-intl';
+﻿import {defineMessages, useIntl} from 'react-intl';
 import {shallowEqual, useSelector} from 'react-redux';
 
 import type {PropertyField} from '@workspace/types/properties';

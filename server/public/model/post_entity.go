@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // PostEntity is one detected occurrence in a post message. Start and End are
 // UTF-16 code unit offsets into Post.Message, which is how the web and mobile

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * @objective The team membership rules section (and its Advanced editor) is hidden when the
  *            TeamMembershipAccessControl feature flag is off, even with ABAC enabled.
  * @reference WS-71104

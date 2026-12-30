@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Helper function to create dialog base structure
+﻿// Helper function to create dialog base structure
 function createDialog(triggerId, webhookBaseUrl, dialogConfig) {
     const baseDialog = {
         trigger_id: triggerId,

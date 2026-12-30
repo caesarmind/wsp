@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build unit
+﻿//go:build unit
 
 package commands
 
@@ -10,6 +8,6 @@ import (
 	"github.com/stretchr/testify/suite"
 )
 
-func TestMmctlUnitSuite(t *testing.T) {
-	suite.Run(t, new(MmctlUnitTestSuite))
+func TestWSCTLUnitSuite(t *testing.T) {
+	suite.Run(t, new(WSCTLUnitTestSuite))
 }

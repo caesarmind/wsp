@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {ChannelTypes, TeamTypes, UserTypes} from 'workspace-redux/action_types';
+﻿import {ChannelTypes, TeamTypes, UserTypes} from 'workspace-redux/action_types';
 
 import {ActionTypes} from 'utils/constants';
 

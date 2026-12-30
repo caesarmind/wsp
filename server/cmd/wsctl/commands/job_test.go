@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -13,7 +11,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlUnitTestSuite) TestListJobsCmdF() {
+func (s *WSCTLUnitTestSuite) TestListJobsCmdF() {
 	s.Run("no jobs found", func() {
 		printer.Clean()
 		var mockJobs []*model.Job
@@ -184,7 +182,7 @@ func (s *MmctlUnitTestSuite) TestListJobsCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestUpdateJobCmdF() {
+func (s *WSCTLUnitTestSuite) TestUpdateJobCmdF() {
 	s.Run("update job status", func() {
 		printer.Clean()
 		id := model.NewId()
@@ -203,7 +201,7 @@ func (s *MmctlUnitTestSuite) TestUpdateJobCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCreateJobCmdF() {
+func (s *WSCTLUnitTestSuite) TestCreateJobCmdF() {
 	s.Run("create job with data", func() {
 		printer.Clean()
 		data := map[string]string{"batch_size": "1000"}
@@ -268,7 +266,7 @@ func (s *MmctlUnitTestSuite) TestCreateJobCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestJobTypeCompletionF() {
+func (s *WSCTLUnitTestSuite) TestJobTypeCompletionF() {
 	s.Run("suggests creatable job types for the first argument", func() {
 		suggestions, directive := jobTypeCompletionF(&cobra.Command{}, []string{}, "")
 		s.Equal(cobra.ShellCompDirectiveNoFileComp, directive)
@@ -282,7 +280,7 @@ func (s *MmctlUnitTestSuite) TestJobTypeCompletionF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestShowJobCmdF() {
+func (s *WSCTLUnitTestSuite) TestShowJobCmdF() {
 	s.Run("show job", func() {
 		printer.Clean()
 		id := model.NewId()
@@ -310,7 +308,7 @@ func (s *MmctlUnitTestSuite) TestShowJobCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCancelJobCmdF() {
+func (s *WSCTLUnitTestSuite) TestCancelJobCmdF() {
 	s.Run("cancel job", func() {
 		printer.Clean()
 		id := model.NewId()

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 import {useIntl} from 'react-intl';
 
 type Props = React.HTMLAttributes<HTMLSpanElement>;

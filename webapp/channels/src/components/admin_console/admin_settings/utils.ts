@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AdminConfig, EnvironmentConfig} from '@workspace/types/config';
+﻿import type {AdminConfig, EnvironmentConfig} from '@workspace/types/config';
 
 function getConfigValue(config: AdminConfig | Partial<EnvironmentConfig>, path: string) {
     const pathParts = path.split('.');

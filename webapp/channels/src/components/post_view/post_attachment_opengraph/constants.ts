@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// These values are passed into post_attachment_opengraph.scss as CSS variables on the
+﻿// These values are passed into post_attachment_opengraph.scss as CSS variables on the
 // .PostAttachmentOpenGraph element so that the JS and CSS layout values can't drift apart.
 export const OPEN_GRAPH_THUMBNAIL_SIZE = 80;
 export const OPEN_GRAPH_MAX_IMAGE_WIDTH = 392;

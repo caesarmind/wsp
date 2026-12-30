@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {MMReduxAction} from 'workspace-redux/action_types';
+﻿import type {MMReduxAction} from 'workspace-redux/action_types';
 import {ErrorTypes} from 'workspace-redux/action_types';
 
 export default ((state: Array<{error: any; displayable?: boolean; date: string}> = [], action: MMReduxAction) => {

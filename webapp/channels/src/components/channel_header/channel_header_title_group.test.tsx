@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import ChannelHeaderTitleGroup from 'components/channel_header/channel_header_title_group';
 

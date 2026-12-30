@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MessageDescriptor} from 'react-intl';
+﻿import type {MessageDescriptor} from 'react-intl';
 
 import type {Channel} from '@workspace/types/channels';
 

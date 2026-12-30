@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Package report builds a shareable health report from rendered findings, and renders it as a
+﻿// Package report builds a shareable health report from rendered findings, and renders it as a
 // self-contained HTML file or as Markdown. The server and wsctl, including wsctl offline with a
 // Support Packet, build their reports here so they group, sort and label findings the same way.
 package report

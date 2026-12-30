@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getUtcOffsetForTimeZone} from './timezone';
+﻿import {getUtcOffsetForTimeZone} from './timezone';
 
 describe('getUtcOffsetForTimeZone', () => {
     afterEach(() => {

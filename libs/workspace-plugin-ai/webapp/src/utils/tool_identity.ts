@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // Canonical tool identity helpers shared by the tool cards and the renderer
 // registry. Identity is derived from server origin + bare name so a call

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {NameMappedPropertyFields, PropertyValue} from '@workspace/types/properties';
+﻿import type {NameMappedPropertyFields, PropertyValue} from '@workspace/types/properties';
 
 export function getSyntheticPropertyFields(groupId: string): NameMappedPropertyFields {
     return {

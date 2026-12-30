@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect, test} from '@workspace/playwright-lib';
+﻿import {expect, test} from '@workspace/playwright-lib';
 
 // NOTE: No global afterAll disabling content flagging here. A global afterAll
 // that writes shared server config races with reviewer-* tests running in a

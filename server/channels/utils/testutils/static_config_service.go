@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package testutils
+﻿package testutils
 
 import (
 	"crypto/ecdsa"

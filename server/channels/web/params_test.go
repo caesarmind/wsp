@@ -1,5 +1,4 @@
-﻿// See LICENSE.txt for license information.
-package web
+﻿package web
 
 import (
 	"math"

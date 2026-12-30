@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {useIntl} from 'react-intl';
 
 import {Button, type ButtonAppearance, type ButtonEmphasis} from '@workspace/compass-ui/components/button';

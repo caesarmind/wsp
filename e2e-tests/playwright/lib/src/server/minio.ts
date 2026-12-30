@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Client as MinioClient} from 'minio';
+﻿import {Client as MinioClient} from 'minio';
 import {test} from '@playwright/test';
 
 import {MINIO_ACCESS_KEY, MINIO_ALIAS, MINIO_BUCKET, MINIO_PORT, MINIO_SECRET_KEY} from '../containers/constants';

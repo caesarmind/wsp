@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const fakeDate = (expected: Date): () => void => {
+﻿export const fakeDate = (expected: Date): () => void => {
     const OGDate = Date;
 
     // If any Date or number is passed to the constructor

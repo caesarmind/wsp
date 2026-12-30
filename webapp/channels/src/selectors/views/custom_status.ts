@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import moment from 'moment-timezone';
+﻿import moment from 'moment-timezone';
 
 import type {UserCustomStatus} from '@workspace/types/users';
 import {CustomStatusDuration} from '@workspace/types/users';

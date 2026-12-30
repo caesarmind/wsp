@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect, useRef} from 'react';
+﻿import {useEffect, useRef} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 import type {Action} from 'redux';
 import type {ThunkAction} from 'redux-thunk';

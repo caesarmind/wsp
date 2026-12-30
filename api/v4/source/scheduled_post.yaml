@@ -1,4 +1,4 @@
-  /api/v4/posts/schedule:
+﻿/api/v4/posts/schedule:
     post:
       tags:
         - scheduled_post

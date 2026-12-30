@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {LocationDescriptor} from 'history';
+﻿import type {LocationDescriptor} from 'history';
 import {useCallback, useEffect, useMemo, useState} from 'react';
 import {useDispatch, useSelector} from 'react-redux';
 

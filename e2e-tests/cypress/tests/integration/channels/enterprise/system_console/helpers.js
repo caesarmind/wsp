@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import accessRules from '@/fixtures/system-roles-console-access';
+﻿import accessRules from '@/fixtures/system-roles-console-access';
 import disabledTests from '@/fixtures/console-example-inputs';
 import * as TIMEOUTS from '@/fixtures/timeouts';
 

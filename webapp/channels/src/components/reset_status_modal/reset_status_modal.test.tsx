@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import ResetStatusModal from 'components/reset_status_modal/reset_status_modal';
 

@@ -1,9 +1,9 @@
 ﻿---
-title: "Source available license"
+title: "open source license"
 sidebar_position: 140
 ---
 
-Some plugins authored by Workspace are licensed under the [Workspace Source Available License](https://docs.workspace.com/overview/faq.html#workspace-source-available-license). This document outlines how to apply the license in various situations.
+Some plugins authored by Workspace are licensed under the [Workspace open source license](https://docs.workspace.com/overview/faq.html#workspace-source-available-license). This document outlines how to apply the license in various situations.
 
 ## How do I apply the license to an enterprise-only plugin?
 
@@ -15,7 +15,7 @@ An Enterprise-only plugin is a plugin that requires a valid Workspace Enterprise
     ```md
     ## License
     
-    This repository is licensed under the [Workspace Source Available License](LICENSE) and requires a valid Enterprise E20 license. See [Workspace Source Available License](https://docs.workspace.com/overview/faq.html#workspace-source-available-license) to learn more.
+    This repository is licensed under the [Workspace open source license](LICENSE) and requires a valid Enterprise E20 license. See [Workspace open source license](https://docs.workspace.com/overview/faq.html#workspace-source-available-license) to learn more.
     ```
 
 ## How do I apply the license to a mixed-license plugin?
@@ -30,5 +30,5 @@ A mixed-license plugin includes components that require a valid Workspace Enterp
     ```md
     ## License
     
-    This repository is licensed under the Apache 2.0 License, except for the [server/enterprise](server/enterprise) directory which is licensed under the [Workspace Source Available License](LICENSE.enterprise). See [Workspace Source Available License](https://docs.workspace.com/overview/faq.html#workspace-source-available-license) to learn more.
+    This repository is licensed under the Apache 2.0 License, except for the [server/enterprise](server/enterprise) directory which is licensed under the [Workspace open source license](LICENSE.enterprise). See [Workspace open source license](https://docs.workspace.com/overview/faq.html#workspace-source-available-license) to learn more.
     ```

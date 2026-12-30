@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MarketplacePlugin} from '@workspace/types/marketplace';
+﻿import type {MarketplacePlugin} from '@workspace/types/marketplace';
 
 import marketplaceReducer from 'reducers/views/marketplace';
 

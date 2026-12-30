@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package model
+﻿package model
 
 // MaskingFieldAccessMode indicates how a property field's literal values are
 // exposed to a given caller under attribute value masking rules.

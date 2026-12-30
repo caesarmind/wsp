@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {defineMessages, useIntl} from 'react-intl';
 
 import {TrashCanOutlineIcon} from '@workspace/compass-icons/components';

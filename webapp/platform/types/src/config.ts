@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ContentFlaggingEvent, NotificationTarget} from './content_flagging';
+﻿import type {ContentFlaggingEvent, NotificationTarget} from './content_flagging';
 
 export type LockProfileFieldsSetting = 'none' | 'name_and_username' | 'all';
 

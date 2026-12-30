@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Client4} from '@workspace/client';
+﻿import type {Client4} from '@workspace/client';
 import type {Channel} from '@workspace/types/channels';
 import type {Page} from '@playwright/test';
 import type {PropertyField} from '@workspace/types/properties';

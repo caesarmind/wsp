@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChainableT} from '../../types';
+﻿import type {ChainableT} from '../../types';
 
 function uiGetPostTextBox(option = {exist: true}): ChainableT<JQuery> {
     if (option.exist) {

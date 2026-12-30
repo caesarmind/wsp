@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {waitFor, screen, within} from '@testing-library/react';
+﻿import {waitFor, screen, within} from '@testing-library/react';
 import React from 'react';
 import '@testing-library/jest-dom';
 

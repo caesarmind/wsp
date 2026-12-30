@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentType, ReactElement, ReactNode} from 'react';
+﻿import type {ComponentType, ReactElement, ReactNode} from 'react';
 
 import type {Post} from '@workspace/types/posts';
 

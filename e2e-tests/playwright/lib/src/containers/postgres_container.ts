@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {PostgreSqlContainer} from '@testcontainers/postgresql';
+﻿import {PostgreSqlContainer} from '@testcontainers/postgresql';
 import type {StartedPostgreSqlContainer} from '@testcontainers/postgresql';
 import {Wait} from 'testcontainers';
 import type {StartedNetwork} from 'testcontainers';

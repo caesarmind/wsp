@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MenuItemProps as MuiMenuItemProps} from '@mui/material/MenuItem';
+﻿import type {MenuItemProps as MuiMenuItemProps} from '@mui/material/MenuItem';
 import classNames from 'classnames';
 import React from 'react';
 import {defineMessages, useIntl} from 'react-intl';

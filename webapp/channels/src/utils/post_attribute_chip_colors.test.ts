@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {resolveOptionChipColors} from 'utils/property_option_colors';
+﻿import {resolveOptionChipColors} from 'utils/property_option_colors';
 
 import {chipColorStyle, getOptionsChipColors, getPostAttributeChipColors} from './post_attribute_chip_colors';
 

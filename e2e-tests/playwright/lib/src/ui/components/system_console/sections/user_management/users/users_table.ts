@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {expect} from '@playwright/test';
+﻿import {expect} from '@playwright/test';
 import type {Locator, Page} from '@playwright/test';
 
 import {UserActionMenu} from './user_action_menu';

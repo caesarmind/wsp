@@ -1,10 +1,4 @@
-
-
-
-
-
-
-Network Working Group                                         M. Crispin
+﻿Network Working Group                                         M. Crispin
 Request for Comments: 3501                      University of Washington
 Obsoletes: 2060                                               March 2003
 Category: Standards Track

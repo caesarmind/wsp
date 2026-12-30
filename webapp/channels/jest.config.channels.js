@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/** @type {import('jest').Config} */
+﻿/** @type {import('jest').Config} */
 
 const baseConfig = require('./jest.config.js');
 

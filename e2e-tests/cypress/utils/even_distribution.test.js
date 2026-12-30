@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getTestFilesIdentifier} from './even_distribution';
+﻿import {getTestFilesIdentifier} from './even_distribution';
 
 describe('getTestFilesIdentifier', () => {
     it('should return expected output', () => {

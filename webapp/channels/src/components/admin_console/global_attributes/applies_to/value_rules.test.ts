@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PropertyBoundsRule, PropertyFieldMutability} from '@workspace/types/properties';
+﻿import type {PropertyBoundsRule, PropertyFieldMutability} from '@workspace/types/properties';
 
 import {DEFAULT_VALUE_RULES, buildValueRulesPayload, parseValueRules, withoutRankRules} from './value_rules';
 import type {ChangeChoice, LimitChoice} from './value_rules';

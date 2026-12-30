@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // CI-facing half of the editor-contract drift tripwire: the same
 // assignability assertions as probe.ts, but against the committed snapshot

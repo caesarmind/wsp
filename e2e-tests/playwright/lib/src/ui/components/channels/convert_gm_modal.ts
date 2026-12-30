@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Locator} from '@playwright/test';
+﻿import type {Locator} from '@playwright/test';
 import {expect} from '@playwright/test';
 
 import RequiredAttributesForm from './required_attributes_form';

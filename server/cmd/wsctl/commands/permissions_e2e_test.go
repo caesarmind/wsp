@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"github.com/workspace/workspace/server/public/model"
@@ -11,7 +9,7 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func (s *MmctlE2ETestSuite) TestShowRoleCmd() {
+func (s *WSCTLE2ETestSuite) TestShowRoleCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	s.RunForAllClients("MM-T3928 Should allow all users to see a role", func(c client.Client) {
@@ -33,7 +31,7 @@ func (s *MmctlE2ETestSuite) TestShowRoleCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestAddPermissionsCmd() {
+func (s *WSCTLE2ETestSuite) TestAddPermissionsCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	role, appErr := s.th.App.GetRoleByName(s.th.Context, model.SystemUserRoleId)
@@ -69,7 +67,7 @@ func (s *MmctlE2ETestSuite) TestAddPermissionsCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestRemovePermissionsCmd() {
+func (s *WSCTLE2ETestSuite) TestRemovePermissionsCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 
 	role, appErr := s.th.App.GetRoleByName(s.th.Context, model.SystemUserRoleId)

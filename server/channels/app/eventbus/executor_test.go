@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package eventbus
+﻿package eventbus
 
 import (
 	"encoding/json"

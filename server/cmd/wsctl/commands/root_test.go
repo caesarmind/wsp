@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"bytes"
@@ -109,7 +107,7 @@ func TestRunOtherErrorsPrinted(t *testing.T) {
 	}
 }
 
-func (s *MmctlUnitTestSuite) TestArgumentsHaveWhitespaceTrimmed() {
+func (s *WSCTLUnitTestSuite) TestArgumentsHaveWhitespaceTrimmed() {
 	arguments := []string{"value_1", "value_2"}
 	lineEndings := []string{"\n", "\r", "\r\n"}
 	prettyNames := []string{"-n", "-r", "-r-n"}

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package app
+﻿package app
 
 const (
 	// Different types of mentions ordered by their priority from lowest to highest

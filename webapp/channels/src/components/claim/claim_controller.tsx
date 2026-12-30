@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 import {Route, Switch} from 'react-router-dom';
 
 import type {AuthChangeResponse} from '@workspace/types/users';

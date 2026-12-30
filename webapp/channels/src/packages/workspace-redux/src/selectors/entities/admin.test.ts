@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {LogLevelEnum, LogNodeKey} from '@workspace/types/admin';
+﻿import {LogLevelEnum, LogNodeKey} from '@workspace/types/admin';
 import type {LogObject} from '@workspace/types/admin';
 import type {GlobalState} from '@workspace/types/store';
 

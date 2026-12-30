@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 export const LLM_BOT_REPLY_DEBOUNCE_TIMEOUT_MS = 1000;
 

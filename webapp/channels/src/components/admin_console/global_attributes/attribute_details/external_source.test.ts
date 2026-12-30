@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {
+﻿import {
     NO_EXTERNAL_SOURCE_LINKS,
     conflictingExternalSources,
     externalSourceLinksFromField,

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useCallback, useEffect} from 'react';
+﻿import React, {useCallback, useEffect} from 'react';
 import styled from 'styled-components';
 
 import type {ChannelBookmark} from '@workspace/types/channel_bookmarks';

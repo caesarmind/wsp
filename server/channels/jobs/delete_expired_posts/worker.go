@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package delete_expired_posts
+﻿package delete_expired_posts
 
 import (
 	"encoding/json"

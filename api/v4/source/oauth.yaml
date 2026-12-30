@@ -1,4 +1,4 @@
-﻿  /api/v4/oauth/apps:
+﻿/api/v4/oauth/apps:
     post:
       tags:
         - OAuth

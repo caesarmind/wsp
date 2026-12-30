@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {PreferenceType} from '@workspace/types/preferences';
+﻿import type {PreferenceType} from '@workspace/types/preferences';
 
 import {PreferenceTypes} from 'workspace-redux/action_types';
 import {Client4} from 'workspace-redux/client';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Each test changes a branch, and checks what check_changes.mjs says about it:
+﻿// Each test changes a branch, and checks what check_changes.mjs says about it:
 // a finished translation run, a hand edit on a translations/* branch, and a
 // branch outside a translation run, such as master.
 import assert from 'node:assert/strict';

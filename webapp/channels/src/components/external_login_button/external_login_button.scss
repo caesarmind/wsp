@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-@use 'utils/mixins';
+﻿@use 'utils/mixins';
 
 .external-login-button {
     @include mixins.secondary-button;

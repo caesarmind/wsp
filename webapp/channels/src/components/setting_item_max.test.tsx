@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import ReactSelect from 'react-select';
 import CreatableReactSelect from 'react-select/creatable';
 

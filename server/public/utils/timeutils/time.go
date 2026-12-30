@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package timeutils
+﻿package timeutils
 
 import (
 	"time"

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {AuthorType, ReleaseStage} from '@workspace/types/marketplace';
+﻿import {AuthorType, ReleaseStage} from '@workspace/types/marketplace';
 import type {MarketplaceApp, MarketplacePlugin} from '@workspace/types/marketplace';
 
 import {

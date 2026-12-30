@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {duration, expect, test} from '@workspace/playwright-lib';
+﻿import {duration, expect, test} from '@workspace/playwright-lib';
 
 /**
  * @objective Verify typing in the middle of the message box leaves the cursor there instead of jumping to the end.

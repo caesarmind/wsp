@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {InlineEntityType} from './constants';
+﻿import type {InlineEntityType} from './constants';
 import {InlineEntityTypes} from './constants';
 
 export type ParsedInlineEntity = {

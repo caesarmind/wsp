@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import path from 'path';
+﻿import path from 'path';
 
 import * as TIMEOUTS from '@/fixtures/timeouts';
 

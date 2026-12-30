@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export default class DelayedAction {
+﻿export default class DelayedAction {
     private action: () => void;
     private timer: number;
 

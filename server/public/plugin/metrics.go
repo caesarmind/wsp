@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package plugin
+﻿package plugin
 
 type metricsInterface interface {
 	ObservePluginHookDuration(pluginID, hookName string, success bool, elapsed float64)

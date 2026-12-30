@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-//go:build e2e
+﻿//go:build e2e
 
 package commands
 
@@ -17,7 +15,7 @@ import (
 
 // setupChannelAttributesHelper builds a helper with the channel attribute flags
 // on from the start: the property routes are registered at startup.
-func (s *MmctlE2ETestSuite) setupChannelAttributesHelper() {
+func (s *WSCTLE2ETestSuite) setupChannelAttributesHelper() {
 	s.SetupTestHelperWithConfig(func(cfg *model.Config) {
 		cfg.FeatureFlags.ChannelAttributes = true
 		cfg.FeatureFlags.ChannelAttributesRequired = true
@@ -29,7 +27,7 @@ func (s *MmctlE2ETestSuite) setupChannelAttributesHelper() {
 // service, which unlike the API accepts a required field while active channels
 // still lack a value. It returns the field and its option IDs by name. A
 // required field applies to every channel, so each one lives for one subtest.
-func (s *MmctlE2ETestSuite) createChannelAttribute(fieldType model.PropertyFieldType, level model.PermissionLevel, required bool, optionNames ...string) (*model.PropertyField, map[string]string) {
+func (s *WSCTLE2ETestSuite) createChannelAttribute(fieldType model.PropertyFieldType, level model.PermissionLevel, required bool, optionNames ...string) (*model.PropertyField, map[string]string) {
 	s.T().Helper()
 
 	group, appErr := s.th.App.GetPropertyGroup(s.th.Context, model.AccessControlPropertyGroupName)
@@ -71,7 +69,7 @@ func (s *MmctlE2ETestSuite) createChannelAttribute(fieldType model.PropertyField
 
 // channelAttributeValue returns the raw value the channel holds for the field,
 // read through the app so the check doesn't depend on the client under test.
-func (s *MmctlE2ETestSuite) channelAttributeValue(channelID, fieldID string) json.RawMessage {
+func (s *WSCTLE2ETestSuite) channelAttributeValue(channelID, fieldID string) json.RawMessage {
 	s.T().Helper()
 
 	group, appErr := s.th.App.GetPropertyGroup(s.th.Context, model.AccessControlPropertyGroupName)
@@ -89,7 +87,7 @@ func (s *MmctlE2ETestSuite) channelAttributeValue(channelID, fieldID string) jso
 	return values[0].Value
 }
 
-func (s *MmctlE2ETestSuite) newChannelAttributeCreateCmd(name string, attributes ...string) *cobra.Command {
+func (s *WSCTLE2ETestSuite) newChannelAttributeCreateCmd(name string, attributes ...string) *cobra.Command {
 	s.T().Helper()
 
 	cmd := newTestCmd(s.T(), ChannelCreateCmd)
@@ -102,7 +100,7 @@ func (s *MmctlE2ETestSuite) newChannelAttributeCreateCmd(name string, attributes
 	return cmd
 }
 
-func (s *MmctlE2ETestSuite) newChannelAttributeModifyCmd(attributes ...string) *cobra.Command {
+func (s *WSCTLE2ETestSuite) newChannelAttributeModifyCmd(attributes ...string) *cobra.Command {
 	s.T().Helper()
 
 	cmd := newTestCmd(s.T(), ModifyChannelCmd)
@@ -113,7 +111,7 @@ func (s *MmctlE2ETestSuite) newChannelAttributeModifyCmd(attributes ...string) *
 	return cmd
 }
 
-func (s *MmctlE2ETestSuite) newChannelAttributeUnarchiveCmd(attributes ...string) *cobra.Command {
+func (s *WSCTLE2ETestSuite) newChannelAttributeUnarchiveCmd(attributes ...string) *cobra.Command {
 	s.T().Helper()
 
 	cmd := newTestCmd(s.T(), UnarchiveChannelCmd)
@@ -123,7 +121,7 @@ func (s *MmctlE2ETestSuite) newChannelAttributeUnarchiveCmd(attributes ...string
 	return cmd
 }
 
-func (s *MmctlE2ETestSuite) newChannelAttributeSetCmd(attributes ...string) *cobra.Command {
+func (s *WSCTLE2ETestSuite) newChannelAttributeSetCmd(attributes ...string) *cobra.Command {
 	s.T().Helper()
 
 	cmd := newTestCmd(s.T(), ChannelAttributesSetCmd)
@@ -133,7 +131,7 @@ func (s *MmctlE2ETestSuite) newChannelAttributeSetCmd(attributes ...string) *cob
 	return cmd
 }
 
-func (s *MmctlE2ETestSuite) TestChannelAttributeValues() {
+func (s *WSCTLE2ETestSuite) TestChannelAttributeValues() {
 	s.setupChannelAttributesHelper()
 	adminLevel := model.PermissionLevelAdmin
 	memberLevel := model.PermissionLevelMember
@@ -321,7 +319,7 @@ func (s *MmctlE2ETestSuite) TestChannelAttributeValues() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestModifyChannelAttributeValues() {
+func (s *WSCTLE2ETestSuite) TestModifyChannelAttributeValues() {
 	s.setupChannelAttributesHelper()
 	adminLevel := model.PermissionLevelAdmin
 
@@ -379,7 +377,7 @@ func (s *MmctlE2ETestSuite) TestModifyChannelAttributeValues() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestUnarchiveChannelAttributeValues() {
+func (s *WSCTLE2ETestSuite) TestUnarchiveChannelAttributeValues() {
 	s.setupChannelAttributesHelper()
 	adminLevel := model.PermissionLevelAdmin
 
@@ -465,7 +463,7 @@ func (s *MmctlE2ETestSuite) TestUnarchiveChannelAttributeValues() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestChannelAttributeValuesFlagOff() {
+func (s *WSCTLE2ETestSuite) TestChannelAttributeValuesFlagOff() {
 	s.SetupTestHelperWithConfig(func(cfg *model.Config) {
 		cfg.FeatureFlags.ChannelAttributes = false
 		cfg.FeatureFlags.ChannelAttributesRequired = false

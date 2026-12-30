@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {CloudUsage} from '@workspace/types/cloud';
+﻿import type {CloudUsage} from '@workspace/types/cloud';
 
 import type {MMReduxAction} from 'workspace-redux/action_types';
 import {CloudTypes} from 'workspace-redux/action_types';

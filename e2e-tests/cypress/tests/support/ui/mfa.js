@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import authenticator from 'authenticator';
+﻿import authenticator from 'authenticator';
 
 import * as TIMEOUTS from '../../fixtures/timeouts';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, screen} from '@testing-library/react';
+﻿import {act, screen} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import {Editor as TiptapEditor} from '@tiptap/core';
 import type {Editor} from '@tiptap/react';

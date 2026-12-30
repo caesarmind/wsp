@@ -1,5 +1,4 @@
 ﻿// Copyright (c) 2023-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
 
 // 0 means unbounded (index all posts). undefined stored days means the
 // index predates this setting (upgrade) — do not nag.

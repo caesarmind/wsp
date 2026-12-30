@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-chai.use((chai: Chai.ChaiStatic) => {
+﻿chai.use((chai: Chai.ChaiStatic) => {
     // Chai assertion context has dynamic 'this' binding
     function assertIsFoo(this: any, {exactStyles = true} = {}) {
         // eslint-disable-next-line no-underscore-dangle

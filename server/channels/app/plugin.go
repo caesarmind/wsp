@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package app
+﻿package app
 
 import (
 	"cmp"
@@ -1072,7 +1070,7 @@ func (ch *Channels) processPrepackagedPlugin(pluginPath *pluginSignaturePath) (*
 
 var transitionallyPrepackagedPlugins = []string{
 	"antivirus",
-	"focalboard",
+	"Boards",
 	"workspace-autolink",
 	"com.workspace.aws-sns",
 	"com.workspace.confluence",

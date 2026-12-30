@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * Detects redundant System Console isDisabled conditions that are already
  * implied by a parent config setting dependency.
  *

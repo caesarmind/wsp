@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 import path from 'node:path';
 
 import {expect, test} from '@workspace/playwright-lib';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {type JSX} from 'react';
+﻿import React, {type JSX} from 'react';
 import {createPortal} from 'react-dom';
 import type {IntlShape} from 'react-intl';
 

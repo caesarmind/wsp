@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package rules
+﻿package rules
 
 import (
 	_ "github.com/workspace/workspace/server/v8/platform/shared/healthcheck/rules/auth"

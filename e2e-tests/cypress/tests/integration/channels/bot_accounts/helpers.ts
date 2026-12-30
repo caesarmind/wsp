@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Team} from '@workspace/types/teams';
+﻿import type {Team} from '@workspace/types/teams';
 
 import * as TIMEOUTS from '@/fixtures/timeouts';
 import {getRandomId} from '@/utils';

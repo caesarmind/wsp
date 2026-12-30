@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import LocalStorageStore, {getPenultimateChannelNameKey} from 'stores/local_storage_store';
+﻿import LocalStorageStore, {getPenultimateChannelNameKey} from 'stores/local_storage_store';
 
 describe('stores/LocalStorageStore', () => {
     test('should persist previous team id per user', () => {

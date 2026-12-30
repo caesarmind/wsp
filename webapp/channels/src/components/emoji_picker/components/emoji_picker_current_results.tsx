@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import throttle from 'lodash/throttle';
+﻿import throttle from 'lodash/throttle';
 import React, {forwardRef, memo, useCallback, useEffect, useMemo, useRef} from 'react';
 import {useSelector} from 'react-redux';
 import AutoSizer from 'react-virtualized-auto-sizer';

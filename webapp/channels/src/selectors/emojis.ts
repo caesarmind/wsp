@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {RecentEmojiData} from '@workspace/types/emojis';
+﻿import type {RecentEmojiData} from '@workspace/types/emojis';
 
 import {createSelector} from 'workspace-redux/selectors/create_selector';
 import {getCustomEmojisByName} from 'workspace-redux/selectors/entities/emojis';

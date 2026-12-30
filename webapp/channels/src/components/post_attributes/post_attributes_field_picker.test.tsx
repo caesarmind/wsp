@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import userEvent from '@testing-library/user-event';
+﻿import userEvent from '@testing-library/user-event';
 import type {ComponentType} from 'react';
 import React from 'react';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {FileInfo, FilesState} from '@workspace/types/files';
+﻿import type {FileInfo, FilesState} from '@workspace/types/files';
 import type {Post} from '@workspace/types/posts';
 
 import {ChannelTypes, SearchTypes} from 'workspace-redux/action_types';

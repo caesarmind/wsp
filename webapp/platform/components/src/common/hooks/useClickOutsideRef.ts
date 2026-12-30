@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {MutableRefObject} from 'react';
+﻿import type {MutableRefObject} from 'react';
 import {useEffect} from 'react';
 
 export function useClickOutsideRef(ref: MutableRefObject<HTMLElement | null>, handler: (event: MouseEvent) => void): void {

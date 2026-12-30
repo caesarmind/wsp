@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {test, expect, requireSubpathServer} from '@workspace/playwright-lib';
+﻿import {test, expect, requireSubpathServer} from '@workspace/playwright-lib';
 
 test.describe('Subpath - login cookie path', {tag: '@subpath'}, () => {
     let subpathBaseURL: string;

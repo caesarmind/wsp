@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import type {Channel} from '@workspace/types/channels';
 import type {PropertyField} from '@workspace/types/properties';
@@ -133,7 +131,7 @@ describe('components/new_channel_modal', () => {
             },
         },
         plugins: {
-            plugins: {focalboard: {id: suitePluginIds.focalboard}},
+            plugins: {Boards: {id: suitePluginIds.Boards}},
         },
     };
 
@@ -648,7 +646,7 @@ describe('components/new_channel_modal - plugin channel-type options', () => {
             },
         },
         plugins: {
-            plugins: {focalboard: {id: suitePluginIds.focalboard}},
+            plugins: {Boards: {id: suitePluginIds.Boards}},
         },
     };
 
@@ -1160,7 +1158,7 @@ describe('components/new_channel_modal - plugin channel-type options', () => {
                     CreateBoardFromTemplate: [
                         {
                             id: 'board-plugin',
-                            pluginId: suitePluginIds.focalboard,
+                            pluginId: suitePluginIds.Boards,
                             component: () => <div data-testid='board-template'/>,
                             action: jest.fn(),
                         },

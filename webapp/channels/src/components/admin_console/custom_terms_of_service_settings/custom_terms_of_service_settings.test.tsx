@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {screen, waitFor} from '@testing-library/react';
+﻿import {screen, waitFor} from '@testing-library/react';
 import React from 'react';
 
 import type {AdminConfig} from '@workspace/types/config';

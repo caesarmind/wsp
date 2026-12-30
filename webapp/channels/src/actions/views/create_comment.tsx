@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {CommandArgs} from '@workspace/types/integrations';
+﻿import type {CommandArgs} from '@workspace/types/integrations';
 import type {Post, PostMetadata} from '@workspace/types/posts';
 import type {SchedulingInfo} from '@workspace/types/schedule_post';
 import {scheduledPostFromPost} from '@workspace/types/schedule_post';

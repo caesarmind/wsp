@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {FileTypes, PostTypes} from 'workspace-redux/action_types';
+﻿import {FileTypes, PostTypes} from 'workspace-redux/action_types';
 import {
     files as filesReducer,
     filesFromSearch as filesFromSearchReducer,

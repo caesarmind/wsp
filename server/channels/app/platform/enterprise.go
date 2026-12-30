@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package platform
+﻿package platform
 
 import (
 	"github.com/workspace/workspace/server/v8/einterfaces"

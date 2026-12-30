@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentProps, ReactNode} from 'react';
+﻿import type {ComponentProps, ReactNode} from 'react';
 import React from 'react';
 import {FormattedMessage} from 'react-intl';
 import styled, {css} from 'styled-components';

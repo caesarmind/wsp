@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type React from 'react';
+﻿import type React from 'react';
 
 // Generic, context-agnostic settings schema primitives shared by every
 // declarative plugin settings surface. Each context builds on top of these by

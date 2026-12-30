@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 import {defineMessages} from 'react-intl';
 
 import type {GlobalAttributeSource} from '@workspace/types/global_attributes';

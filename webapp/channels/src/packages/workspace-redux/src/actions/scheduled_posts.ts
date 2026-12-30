@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ScheduledPost} from '@workspace/types/schedule_post';
+﻿import type {ScheduledPost} from '@workspace/types/schedule_post';
 
 import {ScheduledPostTypes} from 'workspace-redux/action_types';
 import {logError} from 'workspace-redux/actions/errors';

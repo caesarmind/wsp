@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useId} from 'react';
+﻿import React, {useId} from 'react';
 import {defineMessages, useIntl} from 'react-intl';
 
 import type {PropertyField} from '@workspace/types/properties';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {act, waitFor} from '@testing-library/react';
+﻿import {act, waitFor} from '@testing-library/react';
 import {createElement} from 'react';
 import {useStore} from 'react-redux';
 

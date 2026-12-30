@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Dispatch, AnyAction} from 'redux';
+﻿import type {Dispatch, AnyAction} from 'redux';
 
 import type {Channel, ChannelMembership, ChannelMessageCount} from '@workspace/types/channels';
 import type {Post} from '@workspace/types/posts';

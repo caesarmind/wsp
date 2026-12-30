@@ -1,4 +1,4 @@
-﻿  /api/v4/cloud/limits:
+﻿/api/v4/cloud/limits:
     get:
       tags:
         - cloud

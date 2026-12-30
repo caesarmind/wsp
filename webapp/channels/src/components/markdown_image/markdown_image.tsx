@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {PureComponent} from 'react';
+﻿import React, {PureComponent} from 'react';
 import type {KeyboardEvent, MouseEvent} from 'react';
 
 import type {Post, PostImage} from '@workspace/types/posts';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ChannelMembership} from '@workspace/types/channels';
+﻿import type {ChannelMembership} from '@workspace/types/channels';
 import type {Post} from '@workspace/types/posts';
 import type {TeamMembership} from '@workspace/types/teams';
 import type {UserProfile} from '@workspace/types/users';

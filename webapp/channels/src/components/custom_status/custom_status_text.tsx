@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState} from 'react';
+﻿import React, {useState} from 'react';
 import {useSelector} from 'react-redux';
 
 import {WithTooltip} from '@workspace/shared/components/tooltip';

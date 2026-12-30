@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"os"
@@ -47,7 +45,7 @@ func configForLdap(th *api4.TestHelper) {
 	th.App.Srv().SetLicense(model.NewTestLicense("ldap"))
 }
 
-func (s *MmctlE2ETestSuite) TestLdapSyncCmd() {
+func (s *WSCTLE2ETestSuite) TestLdapSyncCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	configForLdap(s.th)
 
@@ -84,7 +82,7 @@ func (s *MmctlE2ETestSuite) TestLdapSyncCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestLdapIDMigrateCmd() {
+func (s *WSCTLE2ETestSuite) TestLdapIDMigrateCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	configForLdap(s.th)
 	s.th.App.UpdateConfig(func(cfg *model.Config) { *cfg.LdapSettings.IdAttribute = "uid" })
@@ -127,7 +125,7 @@ func (s *MmctlE2ETestSuite) TestLdapIDMigrateCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestLdapJobListCmd() {
+func (s *WSCTLE2ETestSuite) TestLdapJobListCmd() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	configForLdap(s.th)
 
@@ -192,7 +190,7 @@ func (s *MmctlE2ETestSuite) TestLdapJobListCmd() {
 	})
 }
 
-func (s *MmctlE2ETestSuite) TestLdapJobShowCmdF() {
+func (s *WSCTLE2ETestSuite) TestLdapJobShowCmdF() {
 	s.SetupEnterpriseTestHelper().InitBasic(s.T())
 	configForLdap(s.th)
 

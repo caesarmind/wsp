@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import base from './configs/base.js';
+﻿import base from './configs/base.js';
 import react from './configs/react.js';
 import rules from './rules/index.js';
 

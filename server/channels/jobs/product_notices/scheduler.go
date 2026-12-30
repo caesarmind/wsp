@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package product_notices
+﻿package product_notices
 
 import (
 	"time"

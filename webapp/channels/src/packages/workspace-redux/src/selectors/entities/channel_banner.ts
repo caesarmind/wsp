@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import {channelBannerEnabled} from '@workspace/types/channels';
+﻿import {channelBannerEnabled} from '@workspace/types/channels';
 import type {GlobalState} from '@workspace/types/store';
 
 import {General} from 'workspace-redux/constants';

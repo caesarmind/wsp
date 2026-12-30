@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {readFile} from 'node:fs/promises';
+﻿import {readFile} from 'node:fs/promises';
 
 import {duration, expect, test} from '@workspace/playwright-lib';
 

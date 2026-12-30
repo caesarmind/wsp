@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import noDispatchGetState from './no-dispatch-getstate.js';
+﻿import noDispatchGetState from './no-dispatch-getstate.js';
 import noRedundantAdminConfigDeps from './no-redundant-admin-config-deps.js';
 import useExternalLink from './use-external-link.js';
 

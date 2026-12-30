@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {Draggable} from '@hello-pangea/dnd';
+﻿import {Draggable} from '@hello-pangea/dnd';
 import classNames from 'classnames';
 import React, {useState} from 'react';
 import type {AnimationEvent, ReactNode} from 'react';

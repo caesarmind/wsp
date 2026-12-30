@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -18,7 +16,7 @@ import (
 	gomock "go.uber.org/mock/gomock"
 )
 
-func (s *MmctlUnitTestSuite) TestComplianceExportListCmdF() {
+func (s *WSCTLUnitTestSuite) TestComplianceExportListCmdF() {
 	s.Run("list default pagination", func() {
 		s.SetupTest() // Reset mocks before test
 		printer.Clean()
@@ -121,7 +119,7 @@ func (s *MmctlUnitTestSuite) TestComplianceExportListCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestComplianceExportShowCmdF() {
+func (s *WSCTLUnitTestSuite) TestComplianceExportShowCmdF() {
 	s.Run("show job successfully", func() {
 		s.SetupTest() // Reset mocks before test
 		printer.Clean()
@@ -167,7 +165,7 @@ func (s *MmctlUnitTestSuite) TestComplianceExportShowCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestComplianceExportCancelCmdF() {
+func (s *WSCTLUnitTestSuite) TestComplianceExportCancelCmdF() {
 	s.Run("cancel job successfully", func() {
 		s.SetupTest() // Reset mocks before test
 		printer.Clean()
@@ -231,7 +229,7 @@ func (s *MmctlUnitTestSuite) TestComplianceExportCancelCmdF() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestComplianceExportDownloadCmdF() {
+func (s *WSCTLUnitTestSuite) TestComplianceExportDownloadCmdF() {
 	mockJob := &model.Job{
 		Id:       model.NewId(),
 		CreateAt: model.GetMillis(),

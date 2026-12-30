@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {AppBinding} from '@workspace/types/apps';
+﻿import type {AppBinding} from '@workspace/types/apps';
 
 import {AppBindingLocations} from 'workspace-redux/constants/apps';
 import {createSelector} from 'workspace-redux/selectors/create_selector';

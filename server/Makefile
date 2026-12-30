@@ -11,7 +11,6 @@ endif
 
 
 define LICENSE_HEADER
-// See LICENSE.txt for license information.
 
 endef
 
@@ -46,17 +45,17 @@ COVERAGE_FLAG = -coverprofile=cover.out -covermode=atomic
 endif
 
 # wsctl
-MMCTL_BUILD_TAGS =
-MMCTL_TESTFLAGS ?= -timeout 30m
-MMCTL_PKG = github.com/workspace/workspace/server/v8/cmd/wsctl/commands
-MMCTL_BUILD_DATE = $(shell date -u +'%Y-%m-%dT%H:%M:%SZ')
-MMCTL_GIT_COMMIT = $(shell git rev-parse HEAD)
-MMCTL_GIT_TREE_STATE = $(shell if [ -n "$$(git status --porcelain 2>/dev/null)" ]; then echo "dirty"; else echo "clean"; fi)
-MMCTL_COMMIT_DATE = $(shell TZ=UTC git log -1 --date=format-local:'%Y-%m-%dT%H:%M:%SZ' --format='%cd' 2>/dev/null || echo "dev")
-MMCTL_LDFLAGS += -X "$(MMCTL_PKG).buildDate=$(MMCTL_BUILD_DATE)"
-MMCTL_LDFLAGS += -X "$(MMCTL_PKG).gitCommit=$(MMCTL_GIT_COMMIT)"
-MMCTL_LDFLAGS += -X "$(MMCTL_PKG).gitTreeState=$(MMCTL_GIT_TREE_STATE)"
-MMCTL_LDFLAGS += -X "$(MMCTL_PKG).commitDate=$(MMCTL_COMMIT_DATE)"
+WSCTL_BUILD_TAGS =
+WSCTL_TESTFLAGS ?= -timeout 30m
+WSCTL_PKG = github.com/workspace/workspace/server/v8/cmd/wsctl/commands
+WSCTL_BUILD_DATE = $(shell date -u +'%Y-%m-%dT%H:%M:%SZ')
+WSCTL_GIT_COMMIT = $(shell git rev-parse HEAD)
+WSCTL_GIT_TREE_STATE = $(shell if [ -n "$$(git status --porcelain 2>/dev/null)" ]; then echo "dirty"; else echo "clean"; fi)
+WSCTL_COMMIT_DATE = $(shell TZ=UTC git log -1 --date=format-local:'%Y-%m-%dT%H:%M:%SZ' --format='%cd' 2>/dev/null || echo "dev")
+WSCTL_LDFLAGS += -X "$(WSCTL_PKG).buildDate=$(WSCTL_BUILD_DATE)"
+WSCTL_LDFLAGS += -X "$(WSCTL_PKG).gitCommit=$(WSCTL_GIT_COMMIT)"
+WSCTL_LDFLAGS += -X "$(WSCTL_PKG).gitTreeState=$(WSCTL_GIT_TREE_STATE)"
+WSCTL_LDFLAGS += -X "$(WSCTL_PKG).commitDate=$(WSCTL_COMMIT_DATE)"
 
 # Enterprise
 BUILD_ENTERPRISE_DIR ?= ../../enterprise
@@ -65,8 +64,8 @@ BUILD_ENTERPRISE_READY = false
 BUILD_TYPE_NAME = team
 BUILD_HASH_ENTERPRISE = none
 ifneq ($(wildcard $(BUILD_ENTERPRISE_DIR)/.),)
-	MMCTL_TESTFLAGS += -ldflags '-X "$(MMCTL_PKG).EnableEnterpriseTests=true" -X "github.com/workspace/workspace/server/public/model.BuildEnterpriseReady=true"'
-	MMCTL_BUILD_TAGS += enterprise
+	WSCTL_TESTFLAGS += -ldflags '-X "$(WSCTL_PKG).EnableEnterpriseTests=true" -X "github.com/workspace/workspace/server/public/model.BuildEnterpriseReady=true"'
+	WSCTL_BUILD_TAGS += enterprise
 
   ifeq ($(BUILD_ENTERPRISE),true)
 	BUILD_ENTERPRISE_READY = true
@@ -119,7 +118,7 @@ GO ?= go
 
 ifeq ($(FIPS_ENABLED),true)
 	BUILD_TAGS += requirefips
-	MMCTL_BUILD_TAGS += requirefips
+	WSCTL_BUILD_TAGS += requirefips
 endif
 
 DELVE ?= dlv
@@ -154,7 +153,7 @@ DIST_PATH_WIN=$(DIST_ROOT)/windows/workspace
 
 # Packages lists
 TE_PACKAGES=$(shell $(GO) list ./public/...) $(shell $(GO) list ./... | grep -vE 'server/v8/cmd/wsctl')
-MMCTL_PACKAGES=$(shell $(GO) list ./... | grep -E 'server/v8/cmd/wsctl')
+WSCTL_PACKAGES=$(shell $(GO) list ./... | grep -E 'server/v8/cmd/wsctl')
 
 TEMPLATES_DIR=templates
 
@@ -325,7 +324,7 @@ prepackaged-plugins: ## Populate the prepackaged-plugins directory.
 .PHONY: prepackaged-binaries
 prepackaged-binaries: ## Populate the prepackaged-binaries to the bin directory
 ifeq ($(shell test -f bin/wsctl && printf "yes"),yes)
-	@echo "MMCTL already exists in bin/wsctl, not compiling."
+	@echo "WSCTL already exists in bin/wsctl, not compiling."
 else
 	$(MAKE) wsctl-build
 endif
@@ -682,7 +681,7 @@ test-wsctl-unit: export GOTESTSUM_JUNITFILE := $(GOTESTSUM_JUNITFILE)
 test-wsctl-unit: export GOTESTSUM_JSONFILE := $(GOTESTSUM_JSONFILE)
 test-wsctl-unit: check-prereqs-enterprise gotestsum
 	@echo Running wsctl unit tests
-	$(GOBIN)/gotestsum --packages="$(MMCTL_PACKAGES)" -- -tags 'unit $(MMCTL_BUILD_TAGS)' $(MMCTL_TESTFLAGS)
+	$(GOBIN)/gotestsum --packages="$(WSCTL_PACKAGES)" -- -tags 'unit $(WSCTL_BUILD_TAGS)' $(WSCTL_TESTFLAGS)
 
 .PHONY: test-wsctl-e2e
 test-wsctl-e2e: export GOTESTSUM_FORMAT := $(GOTESTSUM_FORMAT)
@@ -690,7 +689,7 @@ test-wsctl-e2e: export GOTESTSUM_JUNITFILE := $(GOTESTSUM_JUNITFILE)
 test-wsctl-e2e: export GOTESTSUM_JSONFILE := $(GOTESTSUM_JSONFILE)
 test-wsctl-e2e: check-prereqs-enterprise gotestsum start-docker
 	@echo Running wsctl e2e tests
-	$(GOBIN)/gotestsum --packages="$(MMCTL_PACKAGES)" -- -tags 'e2e $(MMCTL_BUILD_TAGS)' $(MMCTL_TESTFLAGS)
+	$(GOBIN)/gotestsum --packages="$(WSCTL_PACKAGES)" -- -tags 'e2e $(WSCTL_BUILD_TAGS)' $(WSCTL_TESTFLAGS)
 
 .PHONY: test-wsctl
 test-wsctl: export GOTESTSUM_FORMAT := $(GOTESTSUM_FORMAT)
@@ -698,7 +697,7 @@ test-wsctl: export GOTESTSUM_JUNITFILE := $(GOTESTSUM_JUNITFILE)
 test-wsctl: export GOTESTSUM_JSONFILE := $(GOTESTSUM_JSONFILE)
 test-wsctl: check-prereqs-enterprise gotestsum start-docker
 	@echo Running all wsctl tests
-	$(GOBIN)/gotestsum --packages="$(MMCTL_PACKAGES)" -- -tags 'unit e2e $(MMCTL_BUILD_TAGS)' $(MMCTL_TESTFLAGS)
+	$(GOBIN)/gotestsum --packages="$(WSCTL_PACKAGES)" -- -tags 'unit e2e $(WSCTL_BUILD_TAGS)' $(WSCTL_TESTFLAGS)
 
 .PHONY: test-wsctl-coverage
 test-wsctl-coverage: export GOTESTSUM_FORMAT := $(GOTESTSUM_FORMAT)
@@ -706,7 +705,7 @@ test-wsctl-coverage: export GOTESTSUM_JUNITFILE := $(GOTESTSUM_JUNITFILE)
 test-wsctl-coverage: export GOTESTSUM_JSONFILE := $(GOTESTSUM_JSONFILE)
 test-wsctl-coverage: check-prereqs-enterprise gotestsum start-docker
 	@echo Running all wsctl tests with coverage
-	$(GOBIN)/gotestsum --packages="$(MMCTL_PACKAGES)" -- -tags 'unit e2e $(MMCTL_BUILD_TAGS)' -coverprofile=wsctlcover.out $(MMCTL_TESTFLAGS)
+	$(GOBIN)/gotestsum --packages="$(WSCTL_PACKAGES)" -- -tags 'unit e2e $(WSCTL_BUILD_TAGS)' -coverprofile=wsctlcover.out $(WSCTL_TESTFLAGS)
 	$(GO) tool cover -html=wsctlcover.out
 
 .PHONY: validate-go-version
@@ -1093,7 +1092,7 @@ endif
 
 .PHONY: wsctl-build
 wsctl-build: setup-go-work ## Compiles and generates the wsctl binary
-	$(GO) build $(GOFLAGS) -trimpath -ldflags '$(MMCTL_LDFLAGS)' -o bin/wsctl ./cmd/wsctl
+	$(GO) build $(GOFLAGS) -trimpath -ldflags '$(WSCTL_LDFLAGS)' -o bin/wsctl ./cmd/wsctl
 
 .PHONY: wsctl-docs
 wsctl-docs: setup-go-work ## Generate the wsctl docs

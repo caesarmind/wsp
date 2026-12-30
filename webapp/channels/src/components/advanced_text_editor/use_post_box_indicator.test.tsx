@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {DateTime} from 'luxon';
+﻿import {DateTime} from 'luxon';
 import React from 'react';
 
 import type {DeepPartial} from '@workspace/types/utilities';

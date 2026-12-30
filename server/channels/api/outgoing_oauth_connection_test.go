@@ -1,5 +1,4 @@
-﻿// See LICENSE.txt for license information.
-package api4
+﻿package api4
 
 import (
 	"bytes"

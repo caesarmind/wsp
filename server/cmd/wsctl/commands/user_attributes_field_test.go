@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"context"
@@ -14,7 +12,7 @@ import (
 	"go.uber.org/mock/gomock"
 )
 
-func (s *MmctlUnitTestSuite) TestCPAFieldListCmd() {
+func (s *WSCTLUnitTestSuite) TestCPAFieldListCmd() {
 	s.Run("Should list all CPA fields with plain text output format", func() {
 		printer.Clean()
 		printer.SetFormat(printer.FormatPlain)
@@ -191,7 +189,7 @@ func (s *MmctlUnitTestSuite) TestCPAFieldListCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCPAFieldCreateCmd() {
+func (s *WSCTLUnitTestSuite) TestCPAFieldCreateCmd() {
 	s.Run("Should successfully create text field with name and type only", func() {
 		printer.Clean()
 		printer.SetFormat(printer.FormatPlain)
@@ -430,7 +428,7 @@ func (s *MmctlUnitTestSuite) TestCPAFieldCreateCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCPAFieldEditCmd() {
+func (s *WSCTLUnitTestSuite) TestCPAFieldEditCmd() {
 	s.Run("Should successfully update field name with --name flag", func() {
 		printer.Clean()
 		printer.SetFormat(printer.FormatPlain)
@@ -901,7 +899,7 @@ func (s *MmctlUnitTestSuite) TestCPAFieldEditCmd() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestCPAFieldDeleteCmd() {
+func (s *WSCTLUnitTestSuite) TestCPAFieldDeleteCmd() {
 	s.Run("Should successfully delete field with --confirm flag", func() {
 		printer.Clean()
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import exif2css from 'exif2css';
+﻿import exif2css from 'exif2css';
 
 import * as UserAgent from '@workspace/shared/utils/user_agent';
 import type {ClientConfig} from '@workspace/types/config';

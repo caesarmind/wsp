@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {isValidPassword} from './password';
+﻿import {isValidPassword} from './password';
 
 describe('isValidPassword', () => {
     test('Minimum length enforced', () => {

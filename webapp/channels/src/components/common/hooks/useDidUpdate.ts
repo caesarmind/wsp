@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Disable consistent return since the effectCallback allows for non consistent returns.
+﻿// Disable consistent return since the effectCallback allows for non consistent returns.
 /* eslint-disable consistent-return */
 
 import {useEffect, useRef} from 'react';

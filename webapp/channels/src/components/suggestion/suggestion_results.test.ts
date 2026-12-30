@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import cloneDeep from 'lodash/cloneDeep';
+﻿import cloneDeep from 'lodash/cloneDeep';
 
 import type {SuggestionResults} from 'components/suggestion/suggestion_results';
 

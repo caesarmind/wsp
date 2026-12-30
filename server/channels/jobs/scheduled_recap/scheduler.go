@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package scheduled_recap
+﻿package scheduled_recap
 
 import (
 	"time"

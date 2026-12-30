@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Plugin-registered callbacks (matchers, placeholder transforms, …) run on the render path. A
+﻿// Plugin-registered callbacks (matchers, placeholder transforms, …) run on the render path. A
 // throwing callback is recovered from, but only the first throw per plugin is logged so a broken
 // plugin is diagnosable without spamming the console on every render. `subject`/`outcome` tailor the
 // message to the callback kind (default: a matcher treated as a no-match).

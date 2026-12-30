@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export type ClassificationLevel = {
+﻿export type ClassificationLevel = {
     id: string;
     name: string;
     color: string;

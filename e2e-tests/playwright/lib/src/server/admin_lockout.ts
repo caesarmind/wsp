@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {getAdminClient} from './init';
+﻿import {getAdminClient} from './init';
 import {clearAdminLockout} from './lockout';
 import {PlaywrightClient4} from './playwright_client';
 

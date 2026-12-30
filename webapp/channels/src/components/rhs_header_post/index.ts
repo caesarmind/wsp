@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {ComponentProps} from 'react';
+﻿import type {ComponentProps} from 'react';
 import {connect} from 'react-redux';
 
 import {setThreadFollow} from 'workspace-redux/actions/threads';

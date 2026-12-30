@@ -1,7 +1,4 @@
-﻿// Copyright (c) 2015-present Workspace, Inc. All Rights Reserved.
-// See LICENSE.txt for license information.
-
-import type {ClientLicense, ClientConfig} from '@workspace/types/config';
+﻿import type {ClientLicense, ClientConfig} from '@workspace/types/config';
 import type {ScheduledPost, ScheduledPostsState} from '@workspace/types/schedule_post';
 import {isRecurringScheduledPost} from '@workspace/types/schedule_post';
 import type {GlobalState} from '@workspace/types/store';

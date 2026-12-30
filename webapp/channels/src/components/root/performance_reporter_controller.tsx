@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useEffect} from 'react';
+﻿import {useEffect} from 'react';
 import {useStore} from 'react-redux';
 
 import {Client4} from 'workspace-redux/client';

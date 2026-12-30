@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import cn from 'classnames';
+﻿import cn from 'classnames';
 import React, {useMemo, memo} from 'react';
 
 import type {FileInfo} from '@workspace/types/files';

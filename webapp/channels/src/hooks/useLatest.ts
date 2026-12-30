@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import {useLayoutEffect, useRef} from 'react';
+﻿import {useLayoutEffect, useRef} from 'react';
 
 /**
  * Returns a ref that always holds the latest value.

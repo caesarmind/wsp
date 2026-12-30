@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-package commands
+﻿package commands
 
 import (
 	"archive/zip"
@@ -77,14 +75,14 @@ func healthTestCommand(includeResolved, includeMuted bool) *cobra.Command {
 	return cmd
 }
 
-func (s *MmctlUnitTestSuite) printedHealthFindings() string {
+func (s *WSCTLUnitTestSuite) printedHealthFindings() string {
 	s.Require().Len(printer.GetLines(), 1)
 	output, ok := printer.GetLines()[0].(string)
 	s.Require().True(ok)
 	return output
 }
 
-func (s *MmctlUnitTestSuite) TestHealthCheckCmd() {
+func (s *WSCTLUnitTestSuite) TestHealthCheckCmd() {
 	lastSeen := time.Now().Add(-5 * time.Minute)
 
 	s.Run("default view shows firing and unknown findings only", func() {
@@ -214,7 +212,7 @@ func healthTestJob(status string, createAt int64) *model.Job {
 	return &model.Job{Id: model.NewId(), Type: model.JobTypeHealthCheck, Status: status, CreateAt: createAt}
 }
 
-func (s *MmctlUnitTestSuite) TestHealthRun() {
+func (s *WSCTLUnitTestSuite) TestHealthRun() {
 	saved := healthRunPollInterval
 	healthRunPollInterval = time.Millisecond
 	s.T().Cleanup(func() { healthRunPollInterval = saved })
@@ -345,7 +343,7 @@ func (s *MmctlUnitTestSuite) TestHealthRun() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestHealthPrintFindings() {
+func (s *WSCTLUnitTestSuite) TestHealthPrintFindings() {
 	lastSeen := time.Date(2026, time.September, 24, 14, 2, 0, 0, time.Local)
 	evaluated := "Last checked: " + lastSeen.Format("2006-01-02 15:04 MST") + " (38 minutes ago)"
 	opts := report.Options{GeneratedAt: lastSeen.Add(38 * time.Minute)}
@@ -583,7 +581,7 @@ func healthTestPacketConfig() string {
 	return string(b)
 }
 
-func (s *MmctlUnitTestSuite) writeHealthTestPacket(files map[string]string) string {
+func (s *WSCTLUnitTestSuite) writeHealthTestPacket(files map[string]string) string {
 	path := filepath.Join(s.T().TempDir(), "packet.zip")
 	f, err := os.Create(path)
 	s.Require().NoError(err)
@@ -601,7 +599,7 @@ func (s *MmctlUnitTestSuite) writeHealthTestPacket(files map[string]string) stri
 	return path
 }
 
-func (s *MmctlUnitTestSuite) healthPacketTestCommand(path string, includeResolved, includeMuted bool) *cobra.Command {
+func (s *WSCTLUnitTestSuite) healthPacketTestCommand(path string, includeResolved, includeMuted bool) *cobra.Command {
 	cmd := newTestCmd(s.T(), HealthCheckCmd)
 	s.Require().NoError(cmd.Flags().Set("packet", path))
 	s.Require().NoError(cmd.Flags().Set("include-resolved", strconv.FormatBool(includeResolved)))
@@ -634,7 +632,7 @@ func serveLatestRelease(t testing.TB, handler http.HandlerFunc) *atomic.Int32 {
 
 // healthTestBehindVersions returns a supported regular release and a latest release two minors
 // past the newest line in the table, so VERSION_BEHIND fires whatever today's date.
-func (s *MmctlUnitTestSuite) healthTestBehindVersions() (running, latest string) {
+func (s *WSCTLUnitTestSuite) healthTestBehindVersions() (running, latest string) {
 	table := model.ReleaseLifecycles()
 	i := slices.IndexFunc(table, func(l model.ReleaseLifecycle) bool { return !l.ESR && time.Now().Before(l.EOLDate) })
 	s.Require().NotEqual(-1, i, "model.ReleaseLifecycles has no supported regular release")
@@ -642,7 +640,7 @@ func (s *MmctlUnitTestSuite) healthTestBehindVersions() (running, latest string)
 	return table[i].MajorMinor + ".0", fmt.Sprintf("%d.%d.0", major, minor+2)
 }
 
-func (s *MmctlUnitTestSuite) runHealthPacketJSON(packetPath string) []*model.HealthFinding {
+func (s *WSCTLUnitTestSuite) runHealthPacketJSON(packetPath string) []*model.HealthFinding {
 	printer.Clean()
 	printer.SetFormat(printer.FormatJSON)
 	cmd := newTestCmd(s.T(), HealthCheckCmd)
@@ -662,7 +660,7 @@ func healthTestFinding(findings []*model.HealthFinding, code string) *model.Heal
 	return nil
 }
 
-func (s *MmctlUnitTestSuite) TestHealthCheckPacket() {
+func (s *WSCTLUnitTestSuite) TestHealthCheckPacket() {
 	serveLatestRelease(s.T(), healthTestRelease("v12.4.0"))
 	packetPath := s.writeHealthTestPacket(healthTestPacketFiles())
 	evaluatedAt := time.UnixMilli(healthTestPacketGeneratedAt).Format("2006-01-02 15:04 MST")
@@ -1035,7 +1033,7 @@ Couldn't run
 	})
 }
 
-func (s *MmctlUnitTestSuite) healthTestCommand(command *cobra.Command, flags ...string) *cobra.Command {
+func (s *WSCTLUnitTestSuite) healthTestCommand(command *cobra.Command, flags ...string) *cobra.Command {
 	cmd := newTestCmd(s.T(), command)
 	cmd.SetContext(context.Background())
 	for i := 0; i < len(flags); i += 2 {
@@ -1044,7 +1042,7 @@ func (s *MmctlUnitTestSuite) healthTestCommand(command *cobra.Command, flags ...
 	return cmd
 }
 
-func (s *MmctlUnitTestSuite) TestHealthExport() {
+func (s *WSCTLUnitTestSuite) TestHealthExport() {
 	serveLatestRelease(s.T(), healthTestRelease("v12.4.0"))
 	lastSeen := time.Now().Add(-5 * time.Minute)
 	exportList := func() *model.HealthFindingList {
@@ -1215,7 +1213,7 @@ func (s *MmctlUnitTestSuite) TestHealthExport() {
 	})
 }
 
-func (s *MmctlUnitTestSuite) TestHealthExportRejectedInput() {
+func (s *WSCTLUnitTestSuite) TestHealthExportRejectedInput() {
 	s.Run("--json", func() {
 		printer.Clean()
 		printer.SetFormat(printer.FormatJSON)

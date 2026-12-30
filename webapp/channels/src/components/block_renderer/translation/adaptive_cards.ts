@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// Microsoft Adaptive Cards (`props.cards`) → mm_blocks
+﻿// Microsoft Adaptive Cards (`props.cards`) → mm_blocks
 
 import type {
     MmBlock,

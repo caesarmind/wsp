@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const aiPluginId = 'workspace-ai';
+﻿export const aiPluginId = 'workspace-ai';
 export const appsPluginId = 'com.workspace.apps';
 export const callsPluginId = 'com.workspace.calls';
 export const npsPluginId = 'com.workspace.nps';

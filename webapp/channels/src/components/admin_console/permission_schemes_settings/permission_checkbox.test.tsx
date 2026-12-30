@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React from 'react';
+﻿import React from 'react';
 
 import PermissionCheckbox from 'components/admin_console/permission_schemes_settings/permission_checkbox';
 

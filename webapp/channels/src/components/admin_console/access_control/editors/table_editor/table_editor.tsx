@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import React, {useState, useEffect, useCallback, useMemo, type JSX} from 'react';
+﻿import React, {useState, useEffect, useCallback, useMemo, type JSX} from 'react';
 import {FormattedMessage, useIntl} from 'react-intl';
 
 import type {AccessControlTestResult, AccessControlVisualAST} from '@workspace/types/access_control';

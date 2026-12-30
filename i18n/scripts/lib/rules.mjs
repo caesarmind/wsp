@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-// The rules a new or changed translation has to pass before it lands.
+﻿// The rules a new or changed translation has to pass before it lands.
 //
 // ICU messages, the webapp's and any other surface whose format is icu, go
 // through webapp/channels/scripts/icu_rules.mjs, the same code check_icu.mjs runs

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-/**
+﻿/**
  * System Console — applying an attribute to channels.
  *
  * The Channels resource row writes the channel keys onto a linked channel field,

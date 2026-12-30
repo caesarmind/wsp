@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {PublishedModalId} from '@workspace/shared/types/global';
+﻿import type {PublishedModalId} from '@workspace/shared/types/global';
 
 import {ActionTypes, ModalIdentifiers} from 'utils/constants';
 

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-export const measurePerformance = (name, upperLimit, callback, reset, runs = 6) => {
+﻿export const measurePerformance = (name, upperLimit, callback, reset, runs = 6) => {
     return cy.window().its('performance').then((performance) => {
         const durations = [];
 

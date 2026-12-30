@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import range from 'lodash/range';
+﻿import range from 'lodash/range';
 import React from 'react';
 
 import {GroupSource, PluginGroupSourcePrefix} from '@workspace/types/groups';

@@ -1,6 +1,4 @@
-﻿// See LICENSE.txt for license information.
-
-import type {Page} from '@playwright/test';
+﻿import type {Page} from '@playwright/test';
 
 export type SizeObservation = {width: number; height: number; at: number};
 export type SizeWatcher = {
